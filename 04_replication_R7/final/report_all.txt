@@ -1,0 +1,104 @@
+PERIOD F rows 1219392 feasible with regret above 1: 1.18%
+[main] fixed-penalty regret (PRIMARY), 73 weeks
+  Q1 Ridge+margin - Ridge      -0.1608  95% CI [-0.1938, -0.1267]  4-week-block CI [-0.1941, -0.1286]  median -0.1436  p 2.5e-13  Holm 7.4e-13  weeks better/worse 62/11  significant
+  Q2 Ridge+margin - Ridge+cut  +0.0089  95% CI [-0.0044, +0.0213]  4-week-block CI [-0.0062, +0.0224]  median +0.0074  p 0.012  Holm 0.012  weeks better/worse 25/47  significant (within +/-0.05)
+  Q3 anchored SPO+ - LSTM PtO  +0.0352  95% CI [+0.0181, +0.0539]  4-week-block CI [+0.0158, +0.0560]  median +0.0193  p 0.00084  Holm 0.0017  weeks better/worse 28/45  significant
+[main] paper's strict regret, 73 weeks
+  Q1 Ridge+margin - Ridge      -0.8135  95% CI [-1.4505, -0.2879]  4-week-block CI [-1.5078, -0.2789]  median -0.2246  p 3.5e-09  Holm 1e-08  weeks better/worse 60/13  significant
+  Q2 Ridge+margin - Ridge+cut  +0.0949  95% CI [+0.0181, +0.2268]  4-week-block CI [+0.0139, +0.2260]  median +0.0258  p 0.00076  Holm 0.00076  weeks better/worse 28/44  significant
+  Q3 anchored SPO+ - LSTM PtO  +0.1912  95% CI [-0.0234, +0.4246]  4-week-block CI [-0.0183, +0.4154]  median +0.0530  p 7.5e-05  Holm 0.00015  weeks better/worse 21/52  significant
+
+                    fixed R  strict R  cap met %  finish h  co2 vs truth % (mean of ratios)
+arm                                                                                        
+truth/raw             0.325     0.385     92.584     7.754                            0.000
+ridge/cut             0.444     1.428     79.051     9.388                            2.269
+ridge/margin          0.453     1.523     78.206     9.539                            2.613
+pto/cut               0.488     2.002     74.705     9.778                            3.215
+pto/margin            0.488     1.969     74.763     9.959                            2.972
+persistence/margin    0.525     2.287     67.562     8.951                            8.216
+persistence/cut       0.533     2.686     65.189     8.518                           10.307
+ridge/raw             0.614     2.337     53.280     8.130                            9.357
+pto/raw               0.663     3.202     47.526     8.365                           11.800
+spo_l1/raw            0.698     3.393     42.298     8.232                           16.172
+persistence/raw       0.715     3.660     39.681     7.231                           24.001
+spo_l0/raw            0.903     4.475     13.850     5.402                           65.226
+
+By delay, workflow group and season (secondary, no tests): mean weekly fixed-penalty difference
+  delay  0 h   Q1 -0.230  Q2 +0.012  Q3 +0.037
+  delay  6 h   Q1 -0.173  Q2 +0.005  Q3 +0.031
+  delay 24 h   Q1 -0.079  Q2 +0.010  Q3 +0.037
+  slack 0.05   Q1 -0.148  Q2 +0.011  Q3 +0.028
+  slack 0.10   Q1 -0.159  Q2 +0.011  Q3 +0.035
+  slack 0.15   Q1 -0.175  Q2 +0.005  Q3 +0.043
+  leave one workflow out, range: [(np.float64(-0.164), np.float64(-0.158)), (np.float64(0.007), np.float64(0.009)), (np.float64(0.035), np.float64(0.036))]
+
+other arms against LSTM PtO, fixed penalty
+{'persistence/cut': -0.13, 'persistence/margin': -0.138, 'persistence/raw': 0.052, 'pto/cut': -0.175, 'pto/margin': -0.174, 'pto/raw': 0.0, 'ridge/cut': -0.219, 'ridge/margin': -0.21, 'ridge/raw': -0.049, 'spo_l0/raw': 0.24, 'spo_l1/raw': 0.035, 'truth/raw': -0.338}
+
+[four (secondary)] fixed-penalty regret, 73 weeks
+  Q1 Ridge+margin - Ridge      -0.1285  95% CI [-0.1618, -0.0966]  4-week-block CI [-0.1672, -0.0929]  median -0.1348  p 1.9e-10  Holm 3.7e-10  weeks better/worse 56/17  
+  Q2 Ridge+margin - Ridge+cut  +0.0201  95% CI [+0.0110, +0.0291]  4-week-block CI [+0.0105, +0.0297]  median +0.0153  p 1.2e-10  Holm 3.7e-10  weeks better/worse 7/61  
+  Q3 anchored SPO+ - LSTM PtO  +0.0353  95% CI [+0.0227, +0.0487]  4-week-block CI [+0.0217, +0.0501]  median +0.0291  p 2.6e-06  Holm 2.6e-06  weeks better/worse 24/49  
+[four (secondary)] paper's strict regret, 73 weeks
+  Q1 Ridge+margin - Ridge      -0.3325  95% CI [-0.5463, -0.1618]  4-week-block CI [-0.5472, -0.1568]  median -0.1506  p 3.6e-11  Holm 1.1e-10  weeks better/worse 58/15  
+  Q2 Ridge+margin - Ridge+cut  +0.0316  95% CI [+0.0151, +0.0492]  4-week-block CI [+0.0144, +0.0509]  median +0.0147  p 2.9e-07  Holm 5.8e-07  weeks better/worse 11/57  
+  Q3 anchored SPO+ - LSTM PtO  +0.0930  95% CI [+0.0532, +0.1406]  4-week-block CI [+0.0517, +0.1396]  median +0.0296  p 6.1e-07  Holm 6.1e-07  weeks better/worse 19/54  
+   cap met %: {'persistence/cut': 87.4, 'persistence/margin': 89.7, 'persistence/raw': 53.1, 'pto/cut': 93.5, 'pto/margin': 92.8, 'pto/raw': 69.5, 'ridge/cut': 94.9, 'ridge/margin': 94.6, 'ridge/raw': 72.7, 'spo_l0/raw': 41.4, 'spo_l1/raw': 64.2, 'truth/raw': 89.3}
+
+[oc394 (secondary)] fixed-penalty regret, 73 weeks
+  Q1 Ridge+margin - Ridge      -0.1577  95% CI [-0.1918, -0.1236]  4-week-block CI [-0.1927, -0.1254]  median -0.1474  p 7.9e-13  Holm 2.4e-12  weeks better/worse 62/11  
+  Q2 Ridge+margin - Ridge+cut  +0.0145  95% CI [+0.0029, +0.0258]  4-week-block CI [+0.0010, +0.0271]  median +0.0113  p 0.00052  Holm 0.001  weeks better/worse 22/50  
+  Q3 anchored SPO+ - LSTM PtO  +0.0266  95% CI [+0.0116, +0.0424]  4-week-block CI [+0.0086, +0.0453]  median +0.0144  p 0.0016  Holm 0.0016  weeks better/worse 24/49  
+[oc394 (secondary)] paper's strict regret, 73 weeks
+  Q1 Ridge+margin - Ridge      -0.7951  95% CI [-1.4249, -0.2797]  4-week-block CI [-1.4855, -0.2703]  median -0.2048  p 2.7e-08  Holm 8.2e-08  weeks better/worse 57/16  
+  Q2 Ridge+margin - Ridge+cut  +0.1043  95% CI [+0.0297, +0.2341]  4-week-block CI [+0.0288, +0.2296]  median +0.0244  p 1.4e-05  Holm 2.9e-05  weeks better/worse 22/50  
+  Q3 anchored SPO+ - LSTM PtO  +0.1582  95% CI [-0.0669, +0.4039]  4-week-block CI [-0.0302, +0.3698]  median +0.0280  p 0.0041  Holm 0.0041  weeks better/worse 24/49  
+   cap met %: {'persistence/cut': 64.6, 'persistence/margin': 66.9, 'persistence/raw': 39.3, 'pto/cut': 74.0, 'pto/margin': 74.1, 'pto/raw': 46.5, 'ridge/cut': 78.9, 'ridge/margin': 77.4, 'ridge/raw': 52.9, 'spo_l0/raw': 13.8, 'spo_l1/raw': 42.3, 'truth/raw': 92.6}
+
+[oc860 (secondary)] fixed-penalty regret, 73 weeks
+  Q1 Ridge+margin - Ridge      -0.1594  95% CI [-0.1937, -0.1259]  4-week-block CI [-0.1919, -0.1291]  median -0.1503  p 2.2e-13  Holm 6.5e-13  weeks better/worse 61/12  
+  Q2 Ridge+margin - Ridge+cut  +0.0070  95% CI [-0.0058, +0.0190]  4-week-block CI [-0.0075, +0.0200]  median +0.0078  p 0.044  Holm 0.088  weeks better/worse 27/45  
+  Q3 anchored SPO+ - LSTM PtO  +0.0214  95% CI [+0.0038, +0.0391]  4-week-block CI [+0.0010, +0.0438]  median +0.0035  p 0.068  Holm 0.088  weeks better/worse 30/43  
+[oc860 (secondary)] paper's strict regret, 73 weeks
+  Q1 Ridge+margin - Ridge      -0.8103  95% CI [-1.4443, -0.3024]  4-week-block CI [-1.4772, -0.2869]  median -0.2120  p 1.9e-09  Holm 5.6e-09  weeks better/worse 59/14  
+  Q2 Ridge+margin - Ridge+cut  +0.0918  95% CI [+0.0150, +0.2267]  4-week-block CI [+0.0113, +0.2248]  median +0.0195  p 0.0018  Holm 0.0036  weeks better/worse 25/47  
+  Q3 anchored SPO+ - LSTM PtO  +0.2684  95% CI [-0.0403, +0.6454]  4-week-block CI [-0.0374, +0.6248]  median +0.0330  p 0.007  Holm 0.007  weeks better/worse 25/48  
+   cap met %: {'persistence/cut': 65.4, 'persistence/margin': 67.7, 'persistence/raw': 40.0, 'pto/cut': 73.9, 'pto/margin': 74.8, 'pto/raw': 48.0, 'ridge/cut': 79.1, 'ridge/margin': 78.4, 'ridge/raw': 53.7, 'spo_l0/raw': 18.2, 'spo_l1/raw': 45.1, 'truth/raw': 92.7}
+
+[only_50Hertz (secondary)] fixed-penalty regret, 73 weeks
+  Q1 Ridge+margin - Ridge      +0.0879  95% CI [+0.0509, +0.1288]  4-week-block CI [+0.0443, +0.1345]  median +0.0302  p 1.2e-05  Holm 3.7e-05  weeks better/worse 21/51  
+  Q2 Ridge+margin - Ridge+cut  -0.0046  95% CI [-0.0123, +0.0006]  4-week-block CI [-0.0115, +0.0001]  median +0.0000  p 0.02  Holm 0.041  weeks better/worse 34/14  
+  Q3 anchored SPO+ - LSTM PtO  -0.0092  95% CI [-0.0198, +0.0016]  4-week-block CI [-0.0207, +0.0019]  median -0.0042  p 0.11  Holm 0.11  weeks better/worse 41/32  
+[only_50Hertz (secondary)] paper's strict regret, 73 weeks
+  Q1 Ridge+margin - Ridge      +4.4533  95% CI [+0.5708, +9.3593]  4-week-block CI [+0.5671, +8.9355]  median +0.0000  p 0.32  Holm 0.95  weeks better/worse 36/36  
+  Q2 Ridge+margin - Ridge+cut  +0.0504  95% CI [-0.0472, +0.1627]  4-week-block CI [-0.0447, +0.1832]  median +0.0000  p 0.39  Holm 0.95  weeks better/worse 30/18  
+  Q3 anchored SPO+ - LSTM PtO  -0.6352  95% CI [-4.8438, +3.3729]  4-week-block CI [-4.7778, +3.6133]  median -0.0099  p 0.94  Holm 0.95  weeks better/worse 37/36  
+   cap met %: {'persistence/cut': 76.5, 'persistence/margin': 76.3, 'persistence/raw': 72.7, 'pto/cut': 80.2, 'pto/margin': 80.6, 'pto/raw': 78.8, 'ridge/cut': 82.1, 'ridge/margin': 82.5, 'ridge/raw': 80.8, 'spo_l0/raw': 64.8, 'spo_l1/raw': 78.0, 'truth/raw': 99.2}
+
+[only_Amprion (secondary)] fixed-penalty regret, 73 weeks
+  Q1 Ridge+margin - Ridge      +0.0638  95% CI [+0.0349, +0.0953]  4-week-block CI [+0.0331, +0.0956]  median +0.0233  p 4.4e-06  Holm 1.3e-05  weeks better/worse 17/55  
+  Q2 Ridge+margin - Ridge+cut  -0.0015  95% CI [-0.0053, +0.0012]  4-week-block CI [-0.0059, +0.0013]  median +0.0000  p 0.77  Holm 1  weeks better/worse 22/16  
+  Q3 anchored SPO+ - LSTM PtO  +0.0034  95% CI [-0.0085, +0.0153]  4-week-block CI [-0.0093, +0.0160]  median +0.0041  p 0.51  Holm 1  weeks better/worse 33/40  
+[only_Amprion (secondary)] paper's strict regret, 73 weeks
+  Q1 Ridge+margin - Ridge      +4.4181  95% CI [+0.2438, +11.5305]  4-week-block CI [+0.1817, +12.4366]  median +0.0372  p 0.0019  Holm 0.0057  weeks better/worse 19/53  
+  Q2 Ridge+margin - Ridge+cut  +0.1824  95% CI [+0.0073, +0.4863]  4-week-block CI [+0.0107, +0.4681]  median +0.0000  p 0.6  Holm 0.66  weeks better/worse 21/17  
+  Q3 anchored SPO+ - LSTM PtO  -1.7330  95% CI [-5.8781, +1.3317]  4-week-block CI [-5.7955, +1.3590]  median +0.0431  p 0.33  Holm 0.66  weeks better/worse 32/41  
+   cap met %: {'persistence/cut': 77.9, 'persistence/margin': 78.2, 'persistence/raw': 73.3, 'pto/cut': 80.4, 'pto/margin': 80.4, 'pto/raw': 79.4, 'ridge/cut': 83.7, 'ridge/margin': 83.6, 'ridge/raw': 82.6, 'spo_l0/raw': 66.6, 'spo_l1/raw': 78.8, 'truth/raw': 99.2}
+
+[only_TransnetBW (secondary)] fixed-penalty regret, 73 weeks
+  Q1 Ridge+margin - Ridge      +0.1300  95% CI [+0.0898, +0.1734]  4-week-block CI [+0.0877, +0.1772]  median +0.0421  p 2.1e-08  Holm 6.2e-08  weeks better/worse 17/56  
+  Q2 Ridge+margin - Ridge+cut  +0.0001  95% CI [-0.0035, +0.0030]  4-week-block CI [-0.0034, +0.0034]  median +0.0000  p 0.027  Holm 0.054  weeks better/worse 18/26  
+  Q3 anchored SPO+ - LSTM PtO  +0.0005  95% CI [-0.0098, +0.0111]  4-week-block CI [-0.0103, +0.0105]  median -0.0027  p 0.94  Holm 0.94  weeks better/worse 38/35  
+[only_TransnetBW (secondary)] paper's strict regret, 73 weeks
+  Q1 Ridge+margin - Ridge      -0.2371  95% CI [-0.7304, +0.1740]  4-week-block CI [-0.7089, +0.1452]  median -0.1397  p 0.034  Holm 0.068  weeks better/worse 45/28  
+  Q2 Ridge+margin - Ridge+cut  +0.2072  95% CI [+0.0862, +0.3618]  4-week-block CI [+0.0773, +0.3660]  median +0.0000  p 3.5e-05  Holm 0.00011  weeks better/worse 14/30  
+  Q3 anchored SPO+ - LSTM PtO  +1.8533  95% CI [-1.7302, +6.8394]  4-week-block CI [-1.8510, +6.6146]  median +0.0610  p 0.33  Holm 0.33  weeks better/worse 32/41  
+   cap met %: {'persistence/cut': 80.9, 'persistence/margin': 81.1, 'persistence/raw': 73.3, 'pto/cut': 83.0, 'pto/margin': 82.8, 'pto/raw': 76.6, 'ridge/cut': 86.2, 'ridge/margin': 85.6, 'ridge/raw': 81.3, 'spo_l0/raw': 47.9, 'spo_l1/raw': 76.1, 'truth/raw': 98.5}
+
+[uk (secondary)] fixed-penalty regret, 73 weeks
+  Q1 Ridge+margin - Ridge      +0.0513  95% CI [+0.0283, +0.0795]  4-week-block CI [+0.0265, +0.0832]  median +0.0123  p 2.4e-06  Holm 4.7e-06  weeks better/worse 17/53  
+  Q2 Ridge+margin - Ridge+cut  +0.0002  95% CI [-0.0010, +0.0016]  4-week-block CI [-0.0011, +0.0018]  median +0.0000  p 0.79  Holm 0.79  weeks better/worse 9/12  
+[uk (secondary)] paper's strict regret, 73 weeks
+  Q1 Ridge+margin - Ridge      +9.6938  95% CI [+1.8656, +19.8231]  4-week-block CI [+0.6226, +23.0410]  median +0.0026  p 0.081  Holm 0.16  weeks better/worse 27/43  
+  Q2 Ridge+margin - Ridge+cut  +0.0103  95% CI [-0.0361, +0.0622]  4-week-block CI [-0.0405, +0.0723]  median +0.0000  p 0.41  Holm 0.41  weeks better/worse 8/13  
+   cap met %: {'persistence/cut': 70.9, 'persistence/margin': 71.6, 'persistence/raw': 65.5, 'pto/cut': 68.0, 'pto/margin': 68.1, 'pto/raw': 68.5, 'ridge/cut': 78.5, 'ridge/margin': 78.4, 'ridge/raw': 78.0, 'truth/raw': 99.2}

@@ -1,0 +1,506 @@
+{
+ "experiment": "R5-E flip audit + A/B",
+ "n_windows": 64,
+ "topologies": [
+  "diamond",
+  "wide",
+  "chain",
+  "layered"
+ ],
+ "gammas": [
+  0.05,
+  0.1,
+  0.15
+ ],
+ "decision_rule": "CarbonAwareHEFT(0.5), budget from true window",
+ "process_A_vs_B": {
+  "lstm_pto": {
+   "cpu_fp64_1t": {
+    "sha_A": "4f14bcd0fb37acaa9b7ee365239f0c0107ff0b791a41cd7f55e681928d21ca6c",
+    "sha_B": "4f14bcd0fb37acaa9b7ee365239f0c0107ff0b791a41cd7f55e681928d21ca6c",
+    "match": true,
+    "arrays_identical": true
+   },
+   "cpu_fp32_1t": {
+    "sha_A": "e419e6f2ccb3c9c345eda8612bce7adacc511bb08b8a8672560fc5bf9218b26f",
+    "sha_B": "e419e6f2ccb3c9c345eda8612bce7adacc511bb08b8a8672560fc5bf9218b26f",
+    "match": true,
+    "arrays_identical": true
+   },
+   "cpu_fp64_mt": {
+    "sha_A": "4f14bcd0fb37acaa9b7ee365239f0c0107ff0b791a41cd7f55e681928d21ca6c",
+    "sha_B": "4f14bcd0fb37acaa9b7ee365239f0c0107ff0b791a41cd7f55e681928d21ca6c",
+    "match": true,
+    "arrays_identical": true
+   },
+   "cpu_fp32_mt": {
+    "sha_A": "e419e6f2ccb3c9c345eda8612bce7adacc511bb08b8a8672560fc5bf9218b26f",
+    "sha_B": "e419e6f2ccb3c9c345eda8612bce7adacc511bb08b8a8672560fc5bf9218b26f",
+    "match": true,
+    "arrays_identical": true
+   },
+   "cuda_fp32": {
+    "sha_A": "57306729316793f5b2cdedae69d019e4fec4ba9979c19e353c2e498ae4c647a2",
+    "sha_B": "57306729316793f5b2cdedae69d019e4fec4ba9979c19e353c2e498ae4c647a2",
+    "match": true,
+    "arrays_identical": true
+   },
+   "cuda_tf32": {
+    "sha_A": "76f0556d02e369296381e24ce33d201c0ef1f802fc18327b6eb02274d6a353e5",
+    "sha_B": "76f0556d02e369296381e24ce33d201c0ef1f802fc18327b6eb02274d6a353e5",
+    "match": true,
+    "arrays_identical": true
+   },
+   "cuda_bf16": {
+    "sha_A": "284773348f0c0d623246357b26663f3991dd2accc99adc9e435e0ca11788e51e",
+    "sha_B": "284773348f0c0d623246357b26663f3991dd2accc99adc9e435e0ca11788e51e",
+    "match": true,
+    "arrays_identical": true
+   },
+   "cuda_fp16": {
+    "sha_A": "358b0c376d59c426dccaea9726fad942db9d0cbf7c21cf1bf83bf4ed3bcb3b64",
+    "sha_B": "358b0c376d59c426dccaea9726fad942db9d0cbf7c21cf1bf83bf4ed3bcb3b64",
+    "match": true,
+    "arrays_identical": true
+   }
+  },
+  "patchtf_pto": {
+   "cpu_fp64_1t": {
+    "sha_A": "239e3330462d7b7b42ca0d1329bd55b8121b15bb625db1b46b5bd30e330242b3",
+    "sha_B": "239e3330462d7b7b42ca0d1329bd55b8121b15bb625db1b46b5bd30e330242b3",
+    "match": true,
+    "arrays_identical": true
+   },
+   "cpu_fp32_1t": {
+    "sha_A": "580211920420ad6109b50014c1fc85e5330afa6523f8f15f05f30ca8f711db23",
+    "sha_B": "580211920420ad6109b50014c1fc85e5330afa6523f8f15f05f30ca8f711db23",
+    "match": true,
+    "arrays_identical": true
+   },
+   "cpu_fp64_mt": {
+    "sha_A": "239e3330462d7b7b42ca0d1329bd55b8121b15bb625db1b46b5bd30e330242b3",
+    "sha_B": "239e3330462d7b7b42ca0d1329bd55b8121b15bb625db1b46b5bd30e330242b3",
+    "match": true,
+    "arrays_identical": true
+   },
+   "cpu_fp32_mt": {
+    "sha_A": "fd46f7d5e5071c3d09f658069a91b1264972103425f8d7ea3ef6690b73896ab0",
+    "sha_B": "fd46f7d5e5071c3d09f658069a91b1264972103425f8d7ea3ef6690b73896ab0",
+    "match": true,
+    "arrays_identical": true
+   },
+   "cuda_fp32": {
+    "sha_A": "e3d01e7539964a338b57587f694fe09cdee83fd0eb6f21cecea8715aa138e740",
+    "sha_B": "e3d01e7539964a338b57587f694fe09cdee83fd0eb6f21cecea8715aa138e740",
+    "match": true,
+    "arrays_identical": true
+   },
+   "cuda_tf32": {
+    "sha_A": "c10807914994a1239cc2ce28504601218bf2112604919ea4e14673251ed26544",
+    "sha_B": "c10807914994a1239cc2ce28504601218bf2112604919ea4e14673251ed26544",
+    "match": true,
+    "arrays_identical": true
+   },
+   "cuda_bf16": {
+    "sha_A": "f3c534241cc52d6eb4679ca6f57ae7ca9b6917f516abe54b263d248ccb03fee8",
+    "sha_B": "f3c534241cc52d6eb4679ca6f57ae7ca9b6917f516abe54b263d248ccb03fee8",
+    "match": true,
+    "arrays_identical": true
+   },
+   "cuda_fp16": {
+    "sha_A": "617a62c7e67c1b1f2f0f5b96f385a3246d1de4fdf2b69a027adf722172f25a3f",
+    "sha_B": "617a62c7e67c1b1f2f0f5b96f385a3246d1de4fdf2b69a027adf722172f25a3f",
+    "match": true,
+    "arrays_identical": true
+   }
+  },
+  "tcn_pto": {
+   "cpu_fp64_1t": {
+    "sha_A": "82a4b842dcfbdc41b9a4efda82663940ca2ae6b4557e3e3504d1eae5bd96c59a",
+    "sha_B": "82a4b842dcfbdc41b9a4efda82663940ca2ae6b4557e3e3504d1eae5bd96c59a",
+    "match": true,
+    "arrays_identical": true
+   },
+   "cpu_fp32_1t": {
+    "sha_A": "2eb4f9b2d28094e61730891c42bbbdcec80c706bafa241fd92c2dbe4d94d09bf",
+    "sha_B": "2eb4f9b2d28094e61730891c42bbbdcec80c706bafa241fd92c2dbe4d94d09bf",
+    "match": true,
+    "arrays_identical": true
+   },
+   "cpu_fp64_mt": {
+    "sha_A": "82a4b842dcfbdc41b9a4efda82663940ca2ae6b4557e3e3504d1eae5bd96c59a",
+    "sha_B": "82a4b842dcfbdc41b9a4efda82663940ca2ae6b4557e3e3504d1eae5bd96c59a",
+    "match": true,
+    "arrays_identical": true
+   },
+   "cpu_fp32_mt": {
+    "sha_A": "2eb4f9b2d28094e61730891c42bbbdcec80c706bafa241fd92c2dbe4d94d09bf",
+    "sha_B": "2eb4f9b2d28094e61730891c42bbbdcec80c706bafa241fd92c2dbe4d94d09bf",
+    "match": true,
+    "arrays_identical": true
+   },
+   "cuda_fp32": {
+    "sha_A": "6c43eec58df6c49b2124177a139843e5d229f9c1db432c11f7fcba13c0b57c5a",
+    "sha_B": "6c43eec58df6c49b2124177a139843e5d229f9c1db432c11f7fcba13c0b57c5a",
+    "match": true,
+    "arrays_identical": true
+   },
+   "cuda_tf32": {
+    "sha_A": "8cd871bebdc80e0c3964baa9b4865b10c5291738d273cabf4eb4e46eb2385aa5",
+    "sha_B": "8cd871bebdc80e0c3964baa9b4865b10c5291738d273cabf4eb4e46eb2385aa5",
+    "match": true,
+    "arrays_identical": true
+   },
+   "cuda_bf16": {
+    "sha_A": "3972ccc88b2e668856b8a62c3ea0dad6e89cd9160ba8411d1e2f3117e1cd2040",
+    "sha_B": "3972ccc88b2e668856b8a62c3ea0dad6e89cd9160ba8411d1e2f3117e1cd2040",
+    "match": true,
+    "arrays_identical": true
+   },
+   "cuda_fp16": {
+    "sha_A": "d0545d78e767c013d95ced28fb2ebb1b70e8e9614c5fd91e18e9303329a72bee",
+    "sha_B": "d0545d78e767c013d95ced28fb2ebb1b70e8e9614c5fd91e18e9303329a72bee",
+    "match": true,
+    "arrays_identical": true
+   }
+  }
+ },
+ "flip_audit": {
+  "lstm_pto": {
+   "abs_1e-12": {
+    "worker_tie_rule": [
+     "lexicographic_compare"
+    ],
+    "modes": {
+     "cpu_fp64_1t": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cpu_fp32_1t": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cpu_fp64_mt": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cpu_fp32_mt": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cuda_fp32": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cuda_tf32": {
+      "n_workflows": 768,
+      "flips": 35,
+      "flip_rate_pct": 4.557291666666667,
+      "feasibility_changes": 0
+     },
+     "cuda_bf16": {
+      "n_workflows": 768,
+      "flips": 229,
+      "flip_rate_pct": 29.817708333333332,
+      "feasibility_changes": 2
+     },
+     "cuda_fp16": {
+      "n_workflows": 768,
+      "flips": 53,
+      "flip_rate_pct": 6.901041666666667,
+      "feasibility_changes": 0
+     }
+    }
+   },
+   "rel_tol_1e-09": {
+    "worker_tie_rule": [
+     "lex_pairwise"
+    ],
+    "modes": {
+     "cpu_fp64_1t": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cpu_fp32_1t": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cpu_fp64_mt": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cpu_fp32_mt": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cuda_fp32": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cuda_tf32": {
+      "n_workflows": 768,
+      "flips": 35,
+      "flip_rate_pct": 4.557291666666667,
+      "feasibility_changes": 0
+     },
+     "cuda_bf16": {
+      "n_workflows": 768,
+      "flips": 229,
+      "flip_rate_pct": 29.817708333333332,
+      "feasibility_changes": 2
+     },
+     "cuda_fp16": {
+      "n_workflows": 768,
+      "flips": 53,
+      "flip_rate_pct": 6.901041666666667,
+      "feasibility_changes": 0
+     }
+    }
+   }
+  },
+  "patchtf_pto": {
+   "abs_1e-12": {
+    "worker_tie_rule": [
+     "lexicographic_compare"
+    ],
+    "modes": {
+     "cpu_fp64_1t": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cpu_fp32_1t": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cpu_fp64_mt": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cpu_fp32_mt": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cuda_fp32": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cuda_tf32": {
+      "n_workflows": 768,
+      "flips": 58,
+      "flip_rate_pct": 7.552083333333333,
+      "feasibility_changes": 1
+     },
+     "cuda_bf16": {
+      "n_workflows": 768,
+      "flips": 371,
+      "flip_rate_pct": 48.307291666666664,
+      "feasibility_changes": 7
+     },
+     "cuda_fp16": {
+      "n_workflows": 768,
+      "flips": 80,
+      "flip_rate_pct": 10.416666666666666,
+      "feasibility_changes": 0
+     }
+    }
+   },
+   "rel_tol_1e-09": {
+    "worker_tie_rule": [
+     "lex_pairwise"
+    ],
+    "modes": {
+     "cpu_fp64_1t": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cpu_fp32_1t": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cpu_fp64_mt": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cpu_fp32_mt": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cuda_fp32": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cuda_tf32": {
+      "n_workflows": 768,
+      "flips": 58,
+      "flip_rate_pct": 7.552083333333333,
+      "feasibility_changes": 1
+     },
+     "cuda_bf16": {
+      "n_workflows": 768,
+      "flips": 371,
+      "flip_rate_pct": 48.307291666666664,
+      "feasibility_changes": 7
+     },
+     "cuda_fp16": {
+      "n_workflows": 768,
+      "flips": 80,
+      "flip_rate_pct": 10.416666666666666,
+      "feasibility_changes": 0
+     }
+    }
+   }
+  },
+  "tcn_pto": {
+   "abs_1e-12": {
+    "worker_tie_rule": [
+     "lexicographic_compare"
+    ],
+    "modes": {
+     "cpu_fp64_1t": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cpu_fp32_1t": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cpu_fp64_mt": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cpu_fp32_mt": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cuda_fp32": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cuda_tf32": {
+      "n_workflows": 768,
+      "flips": 39,
+      "flip_rate_pct": 5.078125,
+      "feasibility_changes": 3
+     },
+     "cuda_bf16": {
+      "n_workflows": 768,
+      "flips": 371,
+      "flip_rate_pct": 48.307291666666664,
+      "feasibility_changes": 11
+     },
+     "cuda_fp16": {
+      "n_workflows": 768,
+      "flips": 92,
+      "flip_rate_pct": 11.979166666666666,
+      "feasibility_changes": 3
+     }
+    }
+   },
+   "rel_tol_1e-09": {
+    "worker_tie_rule": [
+     "lex_pairwise"
+    ],
+    "modes": {
+     "cpu_fp64_1t": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cpu_fp32_1t": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cpu_fp64_mt": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cpu_fp32_mt": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cuda_fp32": {
+      "n_workflows": 768,
+      "flips": 0,
+      "flip_rate_pct": 0.0,
+      "feasibility_changes": 0
+     },
+     "cuda_tf32": {
+      "n_workflows": 768,
+      "flips": 39,
+      "flip_rate_pct": 5.078125,
+      "feasibility_changes": 3
+     },
+     "cuda_bf16": {
+      "n_workflows": 768,
+      "flips": 371,
+      "flip_rate_pct": 48.307291666666664,
+      "feasibility_changes": 11
+     },
+     "cuda_fp16": {
+      "n_workflows": 768,
+      "flips": 92,
+      "flip_rate_pct": 11.979166666666666,
+      "feasibility_changes": 3
+     }
+    }
+   }
+  }
+ }
+}

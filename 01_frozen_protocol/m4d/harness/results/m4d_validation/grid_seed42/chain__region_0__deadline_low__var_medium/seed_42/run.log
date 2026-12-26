@@ -1,0 +1,9 @@
+M4D moderator harness validation run
+scenario_id=chain__region_0__deadline_low__var_medium
+seed=42
+forecast_condition=perfect_information (c_hat=c)
+deadline_tightness=0.189189189189
+V_c=0.0177777777778
+mean_CI=220
+CarbonLGMH decoder_evaluations=1020
+confirmatory_inference_performed=false

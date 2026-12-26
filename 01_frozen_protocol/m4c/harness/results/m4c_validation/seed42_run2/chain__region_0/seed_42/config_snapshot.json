@@ -1,0 +1,230 @@
+{
+  "milestone": "M4C_CONFIRMATORY_HARNESS",
+  "status": "FROZEN_PRECONFIRMATORY",
+  "scientific_design": {
+    "research_question": "RQ3",
+    "statistical_unit": "scenario_block",
+    "workflow_families": [
+      "chain",
+      "fork_join",
+      "diamond",
+      "wide",
+      "mixed"
+    ],
+    "carbon_regions": [
+      0,
+      1,
+      2
+    ],
+    "scenario_block_count": 15,
+    "replications_per_block": 30,
+    "replication_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71
+    ],
+    "scenario_generation_seed": 42,
+    "deadline_regime": "medium",
+    "forecast_condition": "perfect_information",
+    "forecast_equals_truth": true,
+    "methods": [
+      "CarbonLGMH",
+      "Greedy-CA-ST"
+    ],
+    "scenario_blocks": [
+      {
+        "id": "chain__region_0",
+        "workflow_family": "chain",
+        "carbon_region": 0,
+        "carbon_profile": "flat"
+      },
+      {
+        "id": "chain__region_1",
+        "workflow_family": "chain",
+        "carbon_region": 1,
+        "carbon_profile": "diurnal"
+      },
+      {
+        "id": "chain__region_2",
+        "workflow_family": "chain",
+        "carbon_region": 2,
+        "carbon_profile": "highvar"
+      },
+      {
+        "id": "fork_join__region_0",
+        "workflow_family": "fork_join",
+        "carbon_region": 0,
+        "carbon_profile": "flat"
+      },
+      {
+        "id": "fork_join__region_1",
+        "workflow_family": "fork_join",
+        "carbon_region": 1,
+        "carbon_profile": "diurnal"
+      },
+      {
+        "id": "fork_join__region_2",
+        "workflow_family": "fork_join",
+        "carbon_region": 2,
+        "carbon_profile": "highvar"
+      },
+      {
+        "id": "diamond__region_0",
+        "workflow_family": "diamond",
+        "carbon_region": 0,
+        "carbon_profile": "flat"
+      },
+      {
+        "id": "diamond__region_1",
+        "workflow_family": "diamond",
+        "carbon_region": 1,
+        "carbon_profile": "diurnal"
+      },
+      {
+        "id": "diamond__region_2",
+        "workflow_family": "diamond",
+        "carbon_region": 2,
+        "carbon_profile": "highvar"
+      },
+      {
+        "id": "wide__region_0",
+        "workflow_family": "wide",
+        "carbon_region": 0,
+        "carbon_profile": "flat"
+      },
+      {
+        "id": "wide__region_1",
+        "workflow_family": "wide",
+        "carbon_region": 1,
+        "carbon_profile": "diurnal"
+      },
+      {
+        "id": "wide__region_2",
+        "workflow_family": "wide",
+        "carbon_region": 2,
+        "carbon_profile": "highvar"
+      },
+      {
+        "id": "mixed__region_0",
+        "workflow_family": "mixed",
+        "carbon_region": 0,
+        "carbon_profile": "flat"
+      },
+      {
+        "id": "mixed__region_1",
+        "workflow_family": "mixed",
+        "carbon_region": 1,
+        "carbon_profile": "diurnal"
+      },
+      {
+        "id": "mixed__region_2",
+        "workflow_family": "mixed",
+        "carbon_region": 2,
+        "carbon_profile": "highvar"
+      }
+    ]
+  },
+  "search_budget": {
+    "population_size": 30,
+    "iterations": 33,
+    "decoder_evaluations": 1020,
+    "fail_closed": true,
+    "source_artifact": "artifacts/m4b_calibration/M4B_SEARCH_BUDGET_LOCK.json",
+    "source_sha256": "db9a3b3e1fba91f2960533d278b192496f0d46f2783452ea4d58fef0361ae542"
+  },
+  "carbonlgmh_fixed_parameters": {
+    "rho_G": 0.3,
+    "rho_L": 0.2,
+    "rho_J": 0.5,
+    "beta_L": 1.5,
+    "gamma_L": 0.2,
+    "kappa_G": 0.5,
+    "rho_T": 0.05,
+    "epsilon": 0.05,
+    "max_initial_attempts": 20000,
+    "initial_tau_distribution": "Beta(1,8)",
+    "reference_directions": [
+      [
+        0.7,
+        0.1,
+        0.1,
+        0.1
+      ],
+      [
+        0.1,
+        0.7,
+        0.1,
+        0.1
+      ],
+      [
+        0.1,
+        0.1,
+        0.7,
+        0.1
+      ],
+      [
+        0.1,
+        0.1,
+        0.1,
+        0.7
+      ]
+    ]
+  },
+  "evaluation": {
+    "truth_recompute": true,
+    "truth_budget_filter": true,
+    "normalization": "analytic_frozen_bounds",
+    "hypervolume_reference_eta": 0.01,
+    "nHV_definition": "HV(F_true; r_HV) / (1 + eta)^4",
+    "carbonlgmh_reported_schedule": "minimum_truth_carbon_member_of_truth_feasible_archive_with_deterministic_ties",
+    "greedy_reported_schedule": "single_frozen_Greedy-CA-ST_schedule",
+    "preference_regret": {
+      "output_field": "L_pref",
+      "compute_in_m4c": false,
+      "output_value": null,
+      "status": "DEFERRED_NO_FROZEN_SCALABLE_REFERENCE_ORACLE_IN_HANDOFF",
+      "preserve_truth_archive": true,
+      "reason": "The supplied M3 oracle is explicitly tiny-instance exhaustive only; v4.1-FRZ requires a high-budget/certified reference with a reported approximation gap. M4C must not invent that scientific reference during confirmatory harness construction."
+    }
+  },
+  "output": {
+    "default_root": "results/m4c_confirmatory",
+    "one_csv_per_method": true,
+    "preserve_carbonlgmh_truth_archive": true,
+    "refuse_overwrite": true,
+    "deterministic_column_order": true
+  },
+  "provenance": {
+    "m4b_lock_sha256": "db9a3b3e1fba91f2960533d278b192496f0d46f2783452ea4d58fef0361ae542",
+    "m4b_equal_eval_csv_sha256": "6a6af348f1594fb2ca2d6077fd345f1c24a8ccd37355c0abffa5e1cd100f2b3b",
+    "m4b_calibration_report_sha256": "95d252a24355cc59fab0aea8bb119163ecb019efe101c412289291fddbb5fa89",
+    "handoff_readme_sha256": "10703e8a3ed6876db4ec96756c211a34d334cb522584380abaf792108980f97f"
+  }
+}

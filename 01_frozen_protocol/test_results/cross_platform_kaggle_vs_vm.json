@@ -1,0 +1,22 @@
+{
+ "models_compared": 491,
+ "model_family_pairs": 2455,
+ "bit_identical_model_family_pairs": 761,
+ "abs_dh1": {
+  "median": 0.0002651374185522609,
+  "p95": 0.0021456292768226907,
+  "max": 0.005024284580708201,
+  "mean_signed": 1.745014294664672e-05
+ },
+ "abs_dh5": {
+  "median": 0.0007659300419540216,
+  "p95": 0.008374897771954243,
+  "max": 0.0183593277784371,
+  "mean_signed": 1.3976258053666089e-05
+ },
+ "windows_differing_of_52": {
+  "median": 13.0,
+  "max": 38
+ },
+ "note": "d = Kaggle(T4) - VM(H200 MIG); same code 9400430, same oracle, same checkpoints. VM is the single primary platform."
+}

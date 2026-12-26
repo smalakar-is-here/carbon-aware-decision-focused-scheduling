@@ -1,0 +1,36 @@
+PERIOD F rows 1219392 feasible with regret above 1: 1.18%
+[main] fixed-penalty regret (PRIMARY), 73 weeks
+  Q1 Ridge+margin - Ridge      -0.1608  95% CI [-0.1938, -0.1267]  4-week-block CI [-0.1941, -0.1286]  median -0.1436  p 2.5e-13  Holm 7.4e-13  weeks better/worse 62/11  significant
+  Q2 Ridge+margin - Ridge+cut  +0.0089  95% CI [-0.0044, +0.0213]  4-week-block CI [-0.0062, +0.0224]  median +0.0074  p 0.012  Holm 0.012  weeks better/worse 25/47  significant (within +/-0.05)
+  Q3 anchored SPO+ - LSTM PtO  +0.0352  95% CI [+0.0181, +0.0539]  4-week-block CI [+0.0158, +0.0560]  median +0.0193  p 0.00084  Holm 0.0017  weeks better/worse 28/45  significant
+[main] paper's strict regret, 73 weeks
+  Q1 Ridge+margin - Ridge      -0.8135  95% CI [-1.4505, -0.2879]  4-week-block CI [-1.5078, -0.2789]  median -0.2246  p 3.5e-09  Holm 1e-08  weeks better/worse 60/13  significant
+  Q2 Ridge+margin - Ridge+cut  +0.0949  95% CI [+0.0181, +0.2268]  4-week-block CI [+0.0139, +0.2260]  median +0.0258  p 0.00076  Holm 0.00076  weeks better/worse 28/44  significant
+  Q3 anchored SPO+ - LSTM PtO  +0.1912  95% CI [-0.0234, +0.4246]  4-week-block CI [-0.0183, +0.4154]  median +0.0530  p 7.5e-05  Holm 0.00015  weeks better/worse 21/52  significant
+
+                    fixed R  strict R  cap met %  finish h  co2 vs truth % (mean of ratios)
+arm                                                                                        
+truth/raw             0.325     0.385     92.584     7.754                            0.000
+ridge/cut             0.444     1.428     79.051     9.388                            2.269
+ridge/margin          0.453     1.523     78.206     9.539                            2.613
+pto/cut               0.488     2.002     74.705     9.778                            3.215
+pto/margin            0.488     1.969     74.763     9.959                            2.972
+persistence/margin    0.525     2.287     67.562     8.951                            8.216
+persistence/cut       0.533     2.686     65.189     8.518                           10.307
+ridge/raw             0.614     2.337     53.280     8.130                            9.357
+pto/raw               0.663     3.202     47.526     8.365                           11.800
+spo_l1/raw            0.698     3.393     42.298     8.232                           16.172
+persistence/raw       0.715     3.660     39.681     7.231                           24.001
+spo_l0/raw            0.903     4.475     13.850     5.402                           65.226
+
+By delay, workflow group and season (secondary, no tests): mean weekly fixed-penalty difference
+  delay  0 h   Q1 -0.230  Q2 +0.012  Q3 +0.037
+  delay  6 h   Q1 -0.173  Q2 +0.005  Q3 +0.031
+  delay 24 h   Q1 -0.079  Q2 +0.010  Q3 +0.037
+  slack 0.05   Q1 -0.148  Q2 +0.011  Q3 +0.028
+  slack 0.10   Q1 -0.159  Q2 +0.011  Q3 +0.035
+  slack 0.15   Q1 -0.175  Q2 +0.005  Q3 +0.043
+  leave one workflow out, range: [(np.float64(-0.164), np.float64(-0.158)), (np.float64(0.007), np.float64(0.009)), (np.float64(0.035), np.float64(0.036))]
+
+other arms against LSTM PtO, fixed penalty
+{'persistence/cut': -0.13, 'persistence/margin': -0.138, 'persistence/raw': 0.052, 'pto/cut': -0.175, 'pto/margin': -0.174, 'pto/raw': 0.0, 'ridge/cut': -0.219, 'ridge/margin': -0.21, 'ridge/raw': -0.049, 'spo_l0/raw': 0.24, 'spo_l1/raw': 0.035, 'truth/raw': -0.338}

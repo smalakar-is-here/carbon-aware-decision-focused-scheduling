@@ -1,0 +1,114 @@
+{
+  "audit": "M4D final source audit",
+  "inspected_callable_apis": {
+    "CarbonLGMH": "optimization.carbonlgmh_scheduler.CarbonLGMHScheduler(scenario, config, seed, reference_directions).run()",
+    "decoder": "scheduler.frozen_decoder.decode(z, scenario)",
+    "Greedy-CA-ST": "baselines.greedy_ca_st.greedy_ca_st(scenario)",
+    "scenario_generator": "experiments.scenario_suite.build_scenario(workflow_family, carbon_region, seed, deadline_regime, carbon_profile, perfect_forecast)",
+    "constraint_checker": "scheduler.state.check_constraints(schedule, scenario, forecast, partial)",
+    "truth_objectives": [
+      "evaluation.objectives.direct_f1",
+      "evaluation.objectives.direct_f2",
+      "evaluation.objectives.direct_f3",
+      "evaluation.objectives.direct_f4"
+    ],
+    "normalization": "evaluation.normalization.normalize(values, scenario)",
+    "nHV": "evaluation.confirmatory_metrics.normalized_hypervolume(points, eta)"
+  },
+  "core_files": [
+    {
+      "file": "experiments/scenario_suite.py",
+      "m4c_source_sha256": "adff446c1f2fa830326618742649795613c8b9c821815fe986028fc89321d295",
+      "m4d_package_sha256": "adff446c1f2fa830326618742649795613c8b9c821815fe986028fc89321d295",
+      "unchanged": true
+    },
+    {
+      "file": "baselines/greedy_ca_st.py",
+      "m4c_source_sha256": "70a76853e50d96d321b38cefedfba00cef57e2865d466fe5acb110fe627bff55",
+      "m4d_package_sha256": "70a76853e50d96d321b38cefedfba00cef57e2865d466fe5acb110fe627bff55",
+      "unchanged": true
+    },
+    {
+      "file": "optimization/carbonlgmh_scheduler.py",
+      "m4c_source_sha256": "ecf583a83b32aca1689cfb9b12c4f6516d0487d6658be17a6c4b48a7539b54d7",
+      "m4d_package_sha256": "ecf583a83b32aca1689cfb9b12c4f6516d0487d6658be17a6c4b48a7539b54d7",
+      "unchanged": true
+    },
+    {
+      "file": "scheduler/frozen_decoder.py",
+      "m4c_source_sha256": "705d4a7c7d2cc0866ea4c9c051dfd51ddc8b9f5be431e3b6b1373e64e7a7d033",
+      "m4d_package_sha256": "705d4a7c7d2cc0866ea4c9c051dfd51ddc8b9f5be431e3b6b1373e64e7a7d033",
+      "unchanged": true
+    },
+    {
+      "file": "scheduler/state.py",
+      "m4c_source_sha256": "09b07643d8b6fda78a517c324224778656449f7ac6e2dfcc455a3cd30c6abd40",
+      "m4d_package_sha256": "09b07643d8b6fda78a517c324224778656449f7ac6e2dfcc455a3cd30c6abd40",
+      "unchanged": true
+    },
+    {
+      "file": "evaluation/objectives.py",
+      "m4c_source_sha256": "9927fe262daa9e1f7e4edceb7c3c2f0ab548cea611fec414a191c5e586cc5b54",
+      "m4d_package_sha256": "9927fe262daa9e1f7e4edceb7c3c2f0ab548cea611fec414a191c5e586cc5b54",
+      "unchanged": true
+    },
+    {
+      "file": "evaluation/normalization.py",
+      "m4c_source_sha256": "5ea493c3ab144c86f06faffdcc34d18bd488d9dd0bb369532548a2d5f8762307",
+      "m4d_package_sha256": "5ea493c3ab144c86f06faffdcc34d18bd488d9dd0bb369532548a2d5f8762307",
+      "unchanged": true
+    },
+    {
+      "file": "evaluation/confirmatory_metrics.py",
+      "m4c_source_sha256": "95a889d396be94447a97a9e27f88f60cca9a97b214042c977a8f77c02c4452a9",
+      "m4d_package_sha256": "95a889d396be94447a97a9e27f88f60cca9a97b214042c977a8f77c02c4452a9",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/m4c_confirmatory.py",
+      "m4c_source_sha256": "d1e9e0cc30e10049472152884f857f1e92a5b0657bdebe9f5320ce86d1fec048",
+      "m4d_package_sha256": "d1e9e0cc30e10049472152884f857f1e92a5b0657bdebe9f5320ce86d1fec048",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/m4c_confirmatory_config.json",
+      "m4c_source_sha256": "be86c394d7ab7bf5c947f8c570accb6bfd8880e07157414b5986a1725a16fc62",
+      "m4d_package_sha256": "be86c394d7ab7bf5c947f8c570accb6bfd8880e07157414b5986a1725a16fc62",
+      "unchanged": true
+    },
+    {
+      "file": "experiments/m4c_output_schema.json",
+      "m4c_source_sha256": "025167cc7f8b51d94e98b656a8c0c4c192af0167f82743a3813ef6a637769d14",
+      "m4d_package_sha256": "025167cc7f8b51d94e98b656a8c0c4c192af0167f82743a3813ef6a637769d14",
+      "unchanged": true
+    }
+  ],
+  "all_core_unchanged": true,
+  "new_m4d_files": [
+    "experiments/m4d_scenarios.py",
+    "experiments/m4d_moderator.py",
+    "experiments/m4d_analysis.py",
+    "experiments/m4d_moderator_config.json",
+    "experiments/m4d_moderator_config.lock.json",
+    "experiments/m4d_moderator_grid.csv",
+    "experiments/m4d_output_schema.json",
+    "tests/test_m4d_moderator.py"
+  ],
+  "final_checks": {
+    "locked_budget_enforced_30x33_1020": true,
+    "moderator_grid_exact_135_cells": true,
+    "one_cell_one_seed_paired_runner": true,
+    "perfect_information_c_hat_equals_c_both_methods": true,
+    "identical_constraints_and_scenario_fingerprint_for_methods": true,
+    "greedy_implementation_not_weakened_and_byte_identical": true,
+    "m4c_results_used_for_hyperparameter_or_regime_tuning": false,
+    "machine_readable_outputs": true,
+    "same_seed_reproducibility_verified": true,
+    "m4c_evidence_hash_verified_and_separate_output_roots": true,
+    "h3_h4_inference_performed": false,
+    "full_m4d_campaign_performed": false
+  },
+  "scheduler_logic_duplicated": false,
+  "greedy_logic_duplicated": false,
+  "note": "M4D adds only controlled moderator construction, orchestration, output/provenance, and analysis-design preparation. Scheduling and truth-evaluation cores are reused unchanged."
+}

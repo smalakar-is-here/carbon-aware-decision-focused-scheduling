@@ -1,0 +1,262 @@
+{
+  "milestone": "M4D_MODERATOR_HARNESS",
+  "status": "FROZEN_PRECAMPAIGN",
+  "scientific_design": {
+    "research_questions": [
+      "H3",
+      "H4"
+    ],
+    "hypotheses": {
+      "H3": "Metaheuristic advantage over greedy increases with deadline tightness.",
+      "H4": "Metaheuristic advantage over greedy increases with carbon-intensity variance."
+    },
+    "statistical_unit": "scenario_block = workflow_family x carbon_region x deadline_regime x variability_regime",
+    "repeated_measurement_unit": "seed_within_scenario_block",
+    "workflow_families": [
+      "chain",
+      "fork_join",
+      "diamond",
+      "wide",
+      "mixed"
+    ],
+    "carbon_regions": [
+      0,
+      1,
+      2
+    ],
+    "legacy_carbon_profiles": {
+      "0": "flat",
+      "1": "diurnal",
+      "2": "highvar"
+    },
+    "base_scenario_blocks": 15,
+    "scenario_generation_seed": 42,
+    "replications_per_cell": 30,
+    "replication_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71
+    ],
+    "forecast_condition": "perfect_information",
+    "forecast_equals_truth": true,
+    "methods": [
+      "CarbonLGMH",
+      "Greedy-CA-ST"
+    ],
+    "moderator_grid": {
+      "deadline_levels": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "variability_levels": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "cells_per_base_block": 9,
+      "total_cells": 135,
+      "full_campaign_paired_runs": 4050,
+      "full_campaign_method_rows": 8100
+    },
+    "blocking_unit": "base_scenario_block = workflow_family x carbon_region"
+  },
+  "deadline_tightness": {
+    "parameter": "T_tight",
+    "definition": "critical_path_slots / common_deadline_slots",
+    "direction": "larger means tighter",
+    "legacy_slack_ratio_definition": "(common_deadline_slots - critical_path_slots) / critical_path_slots",
+    "preserved_factors": [
+      "workflow topology",
+      "processing times",
+      "task demands",
+      "machines",
+      "resources",
+      "carbon trace",
+      "horizon",
+      "carbon budget"
+    ],
+    "levels": {
+      "low": {
+        "legacy_regime": "loose",
+        "slack_slots": 30
+      },
+      "medium": {
+        "legacy_regime": "medium",
+        "slack_slots": 24
+      },
+      "high": {
+        "legacy_regime": "tight",
+        "slack_slots": 12
+      }
+    },
+    "deadline_rule": "all task deadlines = min(horizon, critical_path_slots + slack_slots)",
+    "medium_matches_m4c_deadline_regime": true
+  },
+  "carbon_variability": {
+    "parameter": "V_c",
+    "definition": "mean_k Var_t(c[k,t] / c_CI_max)",
+    "ci_max": 450.0,
+    "mean_CI_target": 220.0,
+    "mean_matching_rule": "Exact global mean matching at 220 gCO2e/kWh in every M4D cell. Legacy per-physical-region mean offsets are preserved after recentering. mean_CI is logged as a balance diagnostic, not estimated as a covariate because it is constant by design.",
+    "profile_generation_rule": "For the selected legacy carbon profile (flat/diurnal/highvar), take each physical-region temporal deviation from its own mean, standardize to zero mean and unit variance, then scale by the declared variability sigma and recenter to the common mean target plus the legacy spatial offset. The legacy flat trace has zero temporal variance, so a deterministic 24-hour sinusoid with physical-region phase offsets is the predeclared unit-variance fallback template.",
+    "levels": {
+      "low": {
+        "sigma_g_per_kwh": 0.0
+      },
+      "medium": {
+        "sigma_g_per_kwh": 60.0
+      },
+      "high": {
+        "sigma_g_per_kwh": 100.0
+      }
+    },
+    "expected_V_c": {
+      "low": 0.0,
+      "medium": 0.017777777777777778,
+      "high": 0.04938271604938271
+    },
+    "mean_tolerance": 1e-10,
+    "bounds_rule": "No clipping is permitted; generated CI must remain within [20, 450] so variance and mean are not silently distorted.",
+    "preserved_factors": [
+      "workflow",
+      "machines",
+      "resources",
+      "horizon",
+      "deadlines within a deadline cell",
+      "hard constraints",
+      "carbon budget"
+    ]
+  },
+  "search_budget": {
+    "population_size": 30,
+    "iterations": 33,
+    "decoder_evaluations": 1020,
+    "fail_closed": true,
+    "source_artifact": "artifacts/m4b_calibration/M4B_SEARCH_BUDGET_LOCK.json",
+    "source_sha256": "db9a3b3e1fba91f2960533d278b192496f0d46f2783452ea4d58fef0361ae542"
+  },
+  "carbonlgmh_fixed_parameters": {
+    "rho_G": 0.3,
+    "rho_L": 0.2,
+    "rho_J": 0.5,
+    "beta_L": 1.5,
+    "gamma_L": 0.2,
+    "kappa_G": 0.5,
+    "rho_T": 0.05,
+    "epsilon": 0.05,
+    "max_initial_attempts": 20000,
+    "initial_tau_distribution": "Beta(1,8)",
+    "reference_directions": [
+      [
+        0.7,
+        0.1,
+        0.1,
+        0.1
+      ],
+      [
+        0.1,
+        0.7,
+        0.1,
+        0.1
+      ],
+      [
+        0.1,
+        0.1,
+        0.7,
+        0.1
+      ],
+      [
+        0.1,
+        0.1,
+        0.1,
+        0.7
+      ]
+    ]
+  },
+  "evaluation": {
+    "truth_recompute": true,
+    "truth_budget_filter": true,
+    "normalization": "analytic_frozen_bounds",
+    "hypervolume_reference_eta": 0.01,
+    "nHV_definition": "HV(F_true; r_HV) / (1 + eta)^4",
+    "carbonlgmh_reported_schedule": "minimum_truth_carbon_member_of_truth_feasible_archive_with_deterministic_ties",
+    "greedy_reported_schedule": "single_frozen_Greedy-CA-ST_schedule",
+    "preference_regret": {
+      "output_field": "L_pref",
+      "compute_in_m4c": false,
+      "output_value": null,
+      "status": "DEFERRED_NO_FROZEN_SCALABLE_REFERENCE_ORACLE_IN_HANDOFF",
+      "preserve_truth_archive": true,
+      "reason": "M4D retains the M4C limitation: no new preference oracle is invented during moderator-harness construction.",
+      "compute_in_m4d": false
+    }
+  },
+  "analysis_harness": {
+    "response": "deltaE = truth_carbon(Greedy-CA-ST) - truth_carbon(CarbonLGMH)",
+    "conceptual_model": "deltaE ~ beta0 + betaT*T_tight + betaV*V_c + betaTV*T_tight*V_c + controls + random effects + error",
+    "fixed_effect_controls": [
+      "workflow_family",
+      "carbon_region"
+    ],
+    "random_effects_plan": [
+      "random intercept for base_scenario_block_id",
+      "crossed random intercept for seed if supported by the chosen mixed-model implementation"
+    ],
+    "prepared_only": true,
+    "fit_during_harness_validation": false,
+    "p_values_during_harness_validation": false,
+    "matched_balance_diagnostics": [
+      "mean_CI"
+    ]
+  },
+  "output": {
+    "default_root": "results/m4d_moderator",
+    "validation_root": "results/m4d_validation",
+    "one_csv_per_method": true,
+    "preserve_carbonlgmh_truth_archive": true,
+    "refuse_overwrite": true,
+    "deterministic_column_order": true,
+    "m4c_roots_forbidden": [
+      "results/m4c_confirmatory",
+      "results/m4c_validation"
+    ]
+  },
+  "provenance": {
+    "m4b_lock_sha256": "db9a3b3e1fba91f2960533d278b192496f0d46f2783452ea4d58fef0361ae542",
+    "m4c_harness_zip_sha256": "dc4ea33342bed2f4d57991f57a11246ef8f5dc3bd4dc38ce0083f5b179d76a6a",
+    "m4c_paired_450_sha256": "7ccc676206d01d90afb51718a5883f35d7fd4b9bf95887e1e01b51a3b4ac816c",
+    "m4c_final_report_sha256": "4c0745736610bdf4b8295ba09fc3baca9c67d58bf56918e83e78f2f32a719dba",
+    "m4c_block_summary_sha256": "147ca131dbf40f70184f0e71e3bf8e28ea2c9a13be1f941a18b6731d8769943f",
+    "m4c_profile_summary_sha256": "b6d65a950fbcbb7332b2a48fd8236e4f15d4eba4b643d406bca40a83e69094f3",
+    "m4c_immutable_manifest_sha256": "f88fbb3b6410dcf75c08f4653ae09c30dfdbf146675f9b16d0d584c0316d3609",
+    "m4c_evidence_policy": "read_only_hash_verified"
+  }
+}

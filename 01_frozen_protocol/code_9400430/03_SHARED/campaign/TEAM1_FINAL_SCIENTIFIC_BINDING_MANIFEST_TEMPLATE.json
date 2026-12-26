@@ -1,0 +1,48 @@
+{
+  "H_compatibility": {
+    "compatible": null,
+    "evidence": null,
+    "requested_forecast_horizon_steps": 24,
+    "requested_history_steps": 24
+  },
+  "N_train": null,
+  "artifact": "TEAM1_FINAL_SCIENTIFIC_BINDING_MANIFEST",
+  "c_max": {
+    "definition": null,
+    "fixed_before_test_evaluation": null,
+    "numeric_value": null,
+    "source_evidence": null,
+    "unit": "gCO2e/kWh"
+  },
+  "calibration_split_sha256": null,
+  "chronology": {
+    "checkpoint_validation": null,
+    "common_support_end_utc": null,
+    "common_support_start_utc": null,
+    "sigma_calibration": null,
+    "strictly_chronological_nonoverlap_verified": null,
+    "test": null,
+    "train": null
+  },
+  "derived_dataset_sha256": {
+    "BB": null,
+    "BY": null,
+    "NW": null
+  },
+  "feature_order": null,
+  "preprocessing": null,
+  "provenance_manifest_sha256": null,
+  "reconstruction_status": null,
+  "region_index_order": null,
+  "slot_duration_hours": null,
+  "source_identity": {
+    "co2map_data_qc_package_sha256": null,
+    "doi": "10.5281/zenodo.13987372",
+    "filename": "co2map_2020-2024-07.zip",
+    "final_data_gate_status": null,
+    "provider_md5": "037e347dc7b7439d14e577f548d73c1f",
+    "raw_sha256": null
+  },
+  "split_manifest_sha256": null,
+  "status": "TEMPLATE_NOT_FILLED"
+}

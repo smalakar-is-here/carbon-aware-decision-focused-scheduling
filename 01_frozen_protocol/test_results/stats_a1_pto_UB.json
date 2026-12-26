@@ -1,0 +1,67 @@
+{
+  "H1": {
+    "cluster_bootstrap_95ci_mean_difference": [
+      -0.0003515327604278268,
+      0.0003016972908040062
+    ],
+    "comparator": "RQ1_SINGLE_OBJECTIVE_DFL_FIXED_RHO",
+    "endpoint": "h1_expected_regret",
+    "holm_adjusted_p": 0.511016845703125,
+    "mean_block_difference": -1.2813818905357691e-05,
+    "mean_paired_difference": -1.2813818905357713e-05,
+    "median_block_difference": 6.595342005449635e-05,
+    "median_paired_difference": -0.00019095331478479957,
+    "n_blocks": 15,
+    "n_run_pairs": 450,
+    "rank_biserial_block": 0.0,
+    "raw_p_one_sided_wilcoxon": 0.511016845703125,
+    "supported": false,
+    "treatment": "RQ1_PARETO_DFL_HV"
+  },
+  "H5": {
+    "cluster_bootstrap_95ci_mean_difference": [
+      -0.0005816436695693525,
+      0.00011406517464468695
+    ],
+    "comparator": "RQ2_PARETO_DFL_FIXED_RHO",
+    "endpoint": "h5_worst_case_regret",
+    "holm_adjusted_p": 0.12054443359375,
+    "mean_block_difference": -0.00025436498506694363,
+    "mean_paired_difference": -0.0002543649850669436,
+    "median_block_difference": -0.0004882900228133008,
+    "median_paired_difference": -3.268220919549342e-05,
+    "n_blocks": 15,
+    "n_run_pairs": 450,
+    "rank_biserial_block": -0.4666666666666667,
+    "raw_p_one_sided_wilcoxon": 0.060272216796875,
+    "supported": false,
+    "treatment": "RQ2_PREFERENCE_AWARE_PARETO_DFL"
+  },
+  "RQ1_secondary_RMSE_PTO": {
+    "cluster_bootstrap_95ci_mean_difference": [
+      -0.00014391771396190676,
+      0.0008525936234361188
+    ],
+    "comparator": "RMSE_PTO_IDENTICAL_DOWNSTREAM",
+    "confirmatory_decision": false,
+    "endpoint": "h1_expected_regret",
+    "mean_block_difference": 0.0003539387710764253,
+    "mean_paired_difference": 0.00035393877107642524,
+    "median_block_difference": 0.00022015159496629026,
+    "median_paired_difference": 0.00029405941505260616,
+    "n_blocks": 15,
+    "n_run_pairs": 450,
+    "rank_biserial_block": 0.4,
+    "raw_p_one_sided_wilcoxon": null,
+    "treatment": "RQ1_PARETO_DFL_HV"
+  },
+  "multiplicity": {
+    "alpha": 0.05,
+    "family": [
+      "H1",
+      "H5"
+    ],
+    "method": "Holm"
+  },
+  "status": "PASS_ANALYSIS_EXECUTED_ON_AUTHORIZED_CAMPAIGN"
+}

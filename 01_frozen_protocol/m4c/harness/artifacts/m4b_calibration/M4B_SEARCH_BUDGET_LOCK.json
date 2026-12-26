@@ -1,0 +1,29 @@
+{
+  "milestone": "M4B_SEARCH_BUDGET_LOCK",
+  "status": "LOCKED_FOR_CONFIRMATORY_USE",
+  "calibration_design": {
+    "workflows": ["chain", "diamond", "wide"],
+    "regions": [0, 1, 2],
+    "seeds": [42, 43, 44],
+    "total_runs_per_budget": 9,
+    "perfect_forecast": true,
+    "objective": "deltaE = greedy_truth_carbon - min_truth_carbon_in_hybrid_archive",
+    "equal_decoder_evaluation_budget": 1020
+  },
+  "candidate_budgets": [
+    {"population": 10, "iterations": 101, "decoder_evaluations": 1020},
+    {"population": 20, "iterations": 50, "decoder_evaluations": 1020},
+    {"population": 30, "iterations": 33, "decoder_evaluations": 1020}
+  ],
+  "selected": {
+    "population": 30,
+    "iterations": 33,
+    "decoder_evaluations": 1020,
+    "reason": "On 27 matched equal-budget calibration runs, 30x33 had the least-negative mean deltaE and median among the three equal-evaluation candidates, while also having the lowest mean wall time among the tested configurations. This choice is locked before confirmatory evaluation outcomes are collected."
+  },
+  "confirmatory_policy": {
+    "do_not_retune_after_seeing_confirmatory_results": true,
+    "downstream_baselines_use_same_decoder_evaluation_budget_where_applicable": true,
+    "calibration_is_not_a_confirmatory_result": true
+  }
+}

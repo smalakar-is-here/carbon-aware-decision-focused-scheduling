@@ -1,0 +1,48 @@
+{
+  "config_sha256": "91892d0dd96dc088f642e9c8c611e7aaf46b525cee308b2238cf54d7a56e493d",
+  "full_m4d_campaign_performed": false,
+  "inference_performed": false,
+  "m4c_immutable_evidence_verified": true,
+  "method_result_fingerprints": {
+    "CarbonLGMH": "3873b40b4311959bf6ca23b3d2d53f8879a36be86475651c052a1f51e22a540b",
+    "Greedy-CA-ST": "a4d65c7762d3d8202dcd055f5f2cd529b5a0fa9353e5368082c4c6055932e74c"
+  },
+  "milestone": "M4D_MODERATOR_HARNESS",
+  "moderators": {
+    "V_c": 0.04938271604938271,
+    "deadline_regime": "medium",
+    "deadline_tightness": 0.22580645161290322,
+    "deadlines": [
+      31,
+      31,
+      31,
+      31,
+      31,
+      31
+    ],
+    "mean_CI": 220.0,
+    "per_region_mean_CI": [
+      212.0,
+      220.0,
+      228.0
+    ],
+    "per_region_temporal_variance": [
+      0.04938271604938271,
+      0.04938271604938271,
+      0.04938271604938271
+    ],
+    "slack_ratio": 3.4285714285714284,
+    "variability_regime": "high"
+  },
+  "perfect_information": true,
+  "scenario_id": "chain__region_0__deadline_medium__var_high",
+  "search_budget": {
+    "decoder_evaluations": 1020,
+    "fail_closed": true,
+    "iterations": 33,
+    "population_size": 30,
+    "source_artifact": "artifacts/m4b_calibration/M4B_SEARCH_BUDGET_LOCK.json",
+    "source_sha256": "db9a3b3e1fba91f2960533d278b192496f0d46f2783452ea4d58fef0361ae542"
+  },
+  "seed": 42
+}

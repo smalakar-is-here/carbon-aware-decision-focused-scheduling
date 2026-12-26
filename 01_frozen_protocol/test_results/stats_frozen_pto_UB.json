@@ -1,0 +1,67 @@
+{
+  "H1": {
+    "cluster_bootstrap_95ci_mean_difference": [
+      0.014914160219281075,
+      0.01917020838404664
+    ],
+    "comparator": "RQ1_SINGLE_OBJECTIVE_DFL_FIXED_RHO",
+    "endpoint": "h1_expected_regret",
+    "holm_adjusted_p": 1.0,
+    "mean_block_difference": 0.01712818811532536,
+    "mean_paired_difference": 0.01712818811532536,
+    "median_block_difference": 0.01987254295187569,
+    "median_paired_difference": 0.0173573825977222,
+    "n_blocks": 15,
+    "n_run_pairs": 450,
+    "rank_biserial_block": 1.0,
+    "raw_p_one_sided_wilcoxon": 1.0,
+    "supported": false,
+    "treatment": "RQ1_PARETO_DFL_HV"
+  },
+  "H5": {
+    "cluster_bootstrap_95ci_mean_difference": [
+      -0.0002489794446011939,
+      6.722171914952843e-05
+    ],
+    "comparator": "RQ2_PARETO_DFL_FIXED_RHO",
+    "endpoint": "h5_worst_case_regret",
+    "holm_adjusted_p": 0.15142822265625,
+    "mean_block_difference": -9.657117577271003e-05,
+    "mean_paired_difference": -9.657117577271002e-05,
+    "median_block_difference": -0.00010791616984816474,
+    "median_paired_difference": -3.042005528308689e-05,
+    "n_blocks": 15,
+    "n_run_pairs": 450,
+    "rank_biserial_block": -0.43333333333333335,
+    "raw_p_one_sided_wilcoxon": 0.075714111328125,
+    "supported": false,
+    "treatment": "RQ2_PREFERENCE_AWARE_PARETO_DFL"
+  },
+  "RQ1_secondary_RMSE_PTO": {
+    "cluster_bootstrap_95ci_mean_difference": [
+      0.014486753018876834,
+      0.01849616064737277
+    ],
+    "comparator": "RMSE_PTO_IDENTICAL_DOWNSTREAM",
+    "confirmatory_decision": false,
+    "endpoint": "h1_expected_regret",
+    "mean_block_difference": 0.0165616509402763,
+    "mean_paired_difference": 0.0165616509402763,
+    "median_block_difference": 0.017882172605853112,
+    "median_paired_difference": 0.01708391782833055,
+    "n_blocks": 15,
+    "n_run_pairs": 450,
+    "rank_biserial_block": 1.0,
+    "raw_p_one_sided_wilcoxon": null,
+    "treatment": "RQ1_PARETO_DFL_HV"
+  },
+  "multiplicity": {
+    "alpha": 0.05,
+    "family": [
+      "H1",
+      "H5"
+    ],
+    "method": "Holm"
+  },
+  "status": "PASS_ANALYSIS_EXECUTED_ON_AUTHORIZED_CAMPAIGN"
+}

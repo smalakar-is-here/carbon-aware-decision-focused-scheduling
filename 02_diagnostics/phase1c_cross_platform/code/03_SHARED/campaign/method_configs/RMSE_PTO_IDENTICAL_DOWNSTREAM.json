@@ -1,0 +1,34 @@
+{
+  "H": null,
+  "architecture": null,
+  "campaign_authorized": false,
+  "f27": null,
+  "f28": null,
+  "method_id": "RMSE_PTO_IDENTICAL_DOWNSTREAM",
+  "pareto_archive": true,
+  "rho_fixed": null,
+  "rq": "RQ1",
+  "search_budget": {
+    "candidate_iterations": 33,
+    "candidate_nominal_decoder_evaluations": 1020,
+    "candidate_population": 30,
+    "status": "WAITING_FEASIBILITY"
+  },
+  "shared_owner_approved": {
+    "S": 1,
+    "early_stopping": false,
+    "epochs": 30,
+    "global_batch": 32,
+    "hybrid_phases": [
+      0.3,
+      0.2,
+      0.5
+    ],
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "weight_decay": 0.0
+  },
+  "sigma_f_numeric": "NOT_APPLICABLE_TO_PREDICTION_ONLY_TRAINING",
+  "status": "OWNER_APPROVED_AWAITING_FINAL_BINDING",
+  "training_kind": "PREDICTION_ONLY_RMSE"
+}

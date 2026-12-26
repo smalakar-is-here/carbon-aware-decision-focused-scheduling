@@ -1,0 +1,34 @@
+{
+  "config_sha256": "be86c394d7ab7bf5c947f8c570accb6bfd8880e07157414b5986a1725a16fc62",
+  "full_15x30_campaign_performed": false,
+  "inference_performed": false,
+  "method_result_fingerprints": {
+    "CarbonLGMH": "fb9cdf0a134a2f38ce4b6d8ddc17c4e4e5f50ae873bc7716c095ca85da2ed872",
+    "Greedy-CA-ST": "2d9510a6003873c41d46a71063fc2e4123cead253bdc1b3cacfd721ae00e4d66"
+  },
+  "milestone": "M4C_CONFIRMATORY_HARNESS",
+  "perfect_information": true,
+  "scenario_block_id": "chain__region_0",
+  "scenario_metadata": {
+    "carbon_budget": 498.31200000000007,
+    "ci_max": 206.0,
+    "ci_mean": 198.0,
+    "ci_min": 190.0,
+    "ci_variance": 42.666666666666664,
+    "deadline": 31,
+    "horizon": 72,
+    "machines": 6,
+    "region": 0,
+    "tasks": 6,
+    "workflow": "chain"
+  },
+  "search_budget": {
+    "decoder_evaluations": 1020,
+    "fail_closed": true,
+    "iterations": 33,
+    "population_size": 30,
+    "source_artifact": "artifacts/m4b_calibration/M4B_SEARCH_BUDGET_LOCK.json",
+    "source_sha256": "db9a3b3e1fba91f2960533d278b192496f0d46f2783452ea4d58fef0361ae542"
+  },
+  "seed": 42
+}

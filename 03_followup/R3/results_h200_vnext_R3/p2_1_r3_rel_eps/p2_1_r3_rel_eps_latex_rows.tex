@@ -1,0 +1,16 @@
+% R3 P2-1c tie-flip stress test (100,000 random pairs, R2 arrays; flips at 1/2/4 ULP, neg / pos) & max flip, adversarial boundary & resolution at rel. gap 1e-7 & agreement with raw float order
+% Comparator & 1 ULP & 2 ULP & 4 ULP & boundary (max) & resolved @1e-7 & raw-order agreement
+abs\_1e-12 & 0.405\% / 28.847\% & 0.845\% / 50.565\% & 1.609\% / 80.318\% & 50.075\% & 100.000\% & 100.000\% \\
+rel\_literal\_1e-09 & 0.000\% / 0.000\% & 0.000\% / 0.000\% & 0.000\% / 0.000\% & 0.000\% & 0.000\% & 50.235\% \\
+rel\_binade\_1e-09 & 0.000\% / 0.000\% & 0.000\% / 0.000\% & 0.000\% / 0.000\% & 50.018\% & 100.000\% & 100.000\% \\
+rel\_tol\_1e-09 & 0.000\% / 0.000\% & 0.000\% / 0.000\% & 0.000\% / 0.000\% & 0.000\% & 100.000\% & 100.000\% \\
+rel\_literal\_1e-08 & 0.000\% / 0.000\% & 0.000\% / 0.000\% & 0.000\% / 0.000\% & 0.000\% & 0.000\% & 50.235\% \\
+rel\_binade\_1e-08 & 0.000\% / 0.000\% & 0.000\% / 0.000\% & 0.000\% / 0.000\% & 49.828\% & 100.000\% & 100.000\% \\
+rel\_tol\_1e-08 & 0.000\% / 0.000\% & 0.000\% / 0.000\% & 0.000\% / 0.000\% & 0.000\% & 100.000\% & 100.000\% \\
+
+% R3 seeding invariance vs R1 abs 1e-12 (R2 P2-1 grid): Comparator & infeasible seeded & identical L & identical elite & identical population (of N)
+rel\_literal\_1e-09 & 0 & 261/480 & 0/480 & 0/480 \\
+rel\_binade\_1e-09 & 0 & 480/480 & 480/480 & 480/480 \\
+rel\_tol\_1e-09 & 0 & 480/480 & 480/480 & 480/480 \\
+rel\_binade\_1e-08 & 0 & 480/480 & 480/480 & 480/480 \\
+rel\_tol\_1e-08 & 0 & 480/480 & 480/480 & 480/480 \\

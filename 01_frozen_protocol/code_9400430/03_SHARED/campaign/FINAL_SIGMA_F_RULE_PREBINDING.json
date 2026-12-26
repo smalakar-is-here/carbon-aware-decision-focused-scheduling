@@ -1,0 +1,46 @@
+{
+  "H1_access_prohibited": true,
+  "H5_access_prohibited": true,
+  "aggregation": "pool all finite approved calibration residuals across rows, regions and horizons into one global scalar",
+  "artifact": "FINAL_SIGMA_F_RULE_PREBINDING",
+  "checkpoint_relationship": {
+    "calibration_reference_checkpoint_sha256": null,
+    "checkpoint_selection_split": "model-selection validation",
+    "must_be_disjoint": true,
+    "sigma_calibration_split": "dedicated chronological pre-test calibration split"
+  },
+  "data_and_hash_bindings": {
+    "c_max_definition": null,
+    "c_max_numeric_value": null,
+    "calibration_derived_data_sha256": null,
+    "calibration_reference_checkpoint_sha256": null,
+    "calibration_split_sha256": null,
+    "model_config_sha256": null,
+    "team1_data_freeze_package_sha256": null
+  },
+  "estimator": "sqrt(mean(e^2))",
+  "invalid_handling": {
+    "ceiling": null,
+    "conditions": [
+      "c <= 0",
+      "c >= c_max",
+      "nonfinite c",
+      "nonfinite c_max",
+      "c_max <= 0",
+      "nonfinite g_theta(h)",
+      "nonfinite residual",
+      "empty calibration residual set",
+      "computed sigma_f <= 0",
+      "computed sigma_f nonfinite"
+    ],
+    "floor": null,
+    "policy": "FAIL_CLOSED_NO_SILENT_CLIPPING"
+  },
+  "mathematical_model": "Y ~ N(g_theta(h), sigma_f^2 I); one positive global scalar sigma_f",
+  "numeric_calibration_executed": false,
+  "numeric_sigma_f": null,
+  "residual_definition": "e = logit(c / c_max) - g_theta(h)",
+  "rule_id": "RULE_A_DEDICATED_CALIBRATION_SPLIT",
+  "status": "OWNER_APPROVED_RULE_FORM_AWAITING_TEAM1_BINDING_AND_NUMERIC_CALIBRATION",
+  "test_access_prohibited": true
+}

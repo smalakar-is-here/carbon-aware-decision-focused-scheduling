@@ -1,0 +1,20 @@
+{
+  "scope": "ENGINEERING TEST \u2014 NOT SCIENTIFIC RESULT",
+  "provenance": "Existing dfl_smoke/test_rq1_rq2_precampaign fixture values only",
+  "seed": 42,
+  "model_fixture": {
+    "input_dim": 1,
+    "hidden_dim": 4,
+    "history_length": 8,
+    "horizon": 12,
+    "regions": 3
+  },
+  "stochastic_sigma_fixture_only": 0.5,
+  "search_fixture": {
+    "population_size": 10,
+    "iterations": 5,
+    "max_initial_attempts": 10000
+  },
+  "real_training_hyperparameters_frozen": false,
+  "scientific_execution_authorized": false
+}

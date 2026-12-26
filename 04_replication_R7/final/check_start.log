@@ -1,0 +1,6 @@
+50Hertz missing hours 0
+Amprion missing hours 0
+TransnetBW missing hours 7
+starts drawn 146 usable 146 weeks 73
+start differs: 18 51 6 0.1 ridge raw mine 0 stored 1 feasible False False plan feasible True scores 0.5 0.5 gap 0.0 regret 0.9226998763252963 0.9226998763252963
+1. original-code rescoring: cells 36, schedules 432, max relative regret diff 3.3e-16, max relative cap diff 0, feasibility mismatches 0, start mismatches 1  (71 s)

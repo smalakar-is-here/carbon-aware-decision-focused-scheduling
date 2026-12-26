@@ -1,0 +1,43 @@
+uk half-hours 24864 null 0 2026-11-30T23:30Z
+smard files 3075 missing files 0 {'50Hertz|lignite': (12432, 0), 'Amprion|lignite': (12432, 0), 'TenneT|lignite': (12432, 0), '50Hertz|wind_off': (12432, 0), 'TenneT|wind_off': (12432, 0), '50Hertz|hydro': (12432, 0), 'Amprion|hydro': (12432, 0), 'TenneT|hydro': (12432, 0), 'TransnetBW|hydro': (12432, 0), '50Hertz|other_conv': (12432, 0), 'Amprion|other_conv': (12432, 0), 'TenneT|other_conv': (12432, 0), 'TransnetBW|other_conv': (12432, 0), '50Hertz|other_ren': (12432, 0), 'Amprion|other_ren': (12432, 0), 'TenneT|other_ren': (12432, 0), 'TransnetBW|other_ren': (12432, 0), '50Hertz|biomass': (12432, 0), 'Amprion|biomass': (12432, 0), 'TenneT|biomass': (12432, 0), 'TransnetBW|biomass': (12432, 0), '50Hertz|wind_on': (12432, 0), 'Amprion|wind_on': (12432, 0), 'TenneT|wind_on': (12432, 0), 'TransnetBW|wind_on': (12432, 0), '50Hertz|solar': (12432, 0), 'Amprion|solar': (12432, 0), 'TenneT|solar': (12432, 0), 'TransnetBW|solar': (12432, 0), '50Hertz|hard_coal': (12432, 0), 'Amprion|hard_coal': (12432, 0), 'TenneT|hard_coal': (12432, 0), 'TransnetBW|hard_coal': (12432, 0), '50Hertz|pumped': (12432, 0), 'Amprion|pumped': (12432, 0), 'TenneT|pumped': (12432, 0), 'TransnetBW|pumped': (12432, 0), '50Hertz|gas': (12432, 0), 'Amprion|gas': (12432, 0), 'TenneT|gas': (12432, 0), 'TransnetBW|gas': (12432, 0)}
+done 317 s
+50Hertz missing hours 0
+Amprion missing hours 0
+TransnetBW missing hours 7
+starts drawn 146 usable 146 weeks 73
+main F rows 1219392 latest finish h 50.7 forecast rmse {'persistence': 157.8, 'ridge': 133.1, 'pto': 141.6, 'spo_l1': 147.2, 'spo_l0': 193.2} s 1545
+MAINDONE
+starts drawn 146 usable 146 weeks 73
+uk F rows 838332 latest finish h 50.1 forecast rmse {'persistence': 60.5, 'ridge': 47.2, 'pto': 49.4} s 1328
+50Hertz missing hours 0
+Amprion missing hours 0
+TenneT missing hours 0
+TransnetBW missing hours 7
+starts drawn 146 usable 146 weeks 73
+four F rows 1219392 latest finish h 50.7 forecast rmse {'persistence': 141.7, 'ridge': 120.7, 'pto': 128.1, 'spo_l1': 129.5, 'spo_l0': 138.8} s 2186
+50Hertz missing hours 0
+Amprion missing hours 0
+TransnetBW missing hours 7
+starts drawn 146 usable 146 weeks 73
+only_50Hertz F rows 1219392 latest finish h 50.0 forecast rmse {'persistence': 188.3, 'ridge': 157.0, 'pto': 159.9, 'spo_l1': 167.0, 'spo_l0': 200.6} s 1497
+50Hertz missing hours 0
+Amprion missing hours 0
+TransnetBW missing hours 7
+starts drawn 146 usable 146 weeks 73
+only_Amprion F rows 1219392 latest finish h 50.1 forecast rmse {'persistence': 153.5, 'ridge': 135.2, 'pto': 144.6, 'spo_l1': 151.5, 'spo_l0': 164.7} s 1518
+50Hertz missing hours 0
+Amprion missing hours 0
+TransnetBW missing hours 7
+starts drawn 146 usable 146 weeks 73
+only_TransnetBW F rows 1219392 latest finish h 50.2 forecast rmse {'persistence': 125.0, 'ridge': 101.2, 'pto': 117.2, 'spo_l1': 118.9, 'spo_l0': 211.3} s 1498
+50Hertz missing hours 0
+Amprion missing hours 0
+TransnetBW missing hours 7
+starts drawn 146 usable 146 weeks 73
+oc394 F rows 1219392 latest finish h 50.7 forecast rmse {'persistence': 157.3, 'ridge': 132.4, 'pto': 141.4, 'spo_l1': 145.9, 'spo_l0': 184.8} s 1515
+50Hertz missing hours 0
+Amprion missing hours 0
+TransnetBW missing hours 7
+starts drawn 146 usable 146 weeks 73
+oc860 F rows 1219392 latest finish h 50.7 forecast rmse {'persistence': 158.3, 'ridge': 133.9, 'pto': 142.7, 'spo_l1': 147.4, 'spo_l0': 184.4} s 1521
+ALLDONE

@@ -1,0 +1,27 @@
+{
+ "H": 72,
+ "workers": 2,
+ "oracle_time_limit_s": 600,
+ "sigma_f": 0.5753102316414206,
+ "split": "MODEL_SELECTION_VALIDATION",
+ "windows": 60,
+ "sources": [
+  "truth",
+  "pto_mean",
+  "pto_noisy",
+  "climatology"
+ ],
+ "forecast_file": "/home/user/CARBONLGMH/runs/voi_map/inputs/forecasts_MODEL_SELECTION_VALIDATION.json",
+ "variants": [
+  {
+   "name": "N10",
+   "regions": [
+    0
+   ],
+   "slack": 24,
+   "budget_frac": 0.1
+  }
+ ],
+ "min_carbon_cache": "/home/user/CARBONLGMH/runs/voi_map/inputs/min_carbon_cache",
+ "min_carbon_time_limit_s": 3600
+}

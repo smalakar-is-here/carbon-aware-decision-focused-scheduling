@@ -1,0 +1,33 @@
+CarbonLGMH V4.1-FRZ M4A Search-Core Deliverable Manifest
+
+Base: corrected M3 working copy + M4A search core
+
+Validation commands:
+- pytest -q tests
+- python -m experiments.dfl_smoke --seed 42
+- python -m experiments.preference_smoke --seed 42
+- python -m experiments.m4_first_faithful --seed 42
+- repeated M3 smoke seed 42 for deterministic stdout
+
+Current full pytest result:
+- 51 passed
+
+New M4A files:
+- optimization/carbonlgmh_scheduler.py
+- baselines/__init__.py
+- baselines/greedy_ca_st.py
+- experiments/m4_first_faithful.py
+- tests/test_m4_search.py
+- tests/test_greedy_m4.py
+- tests/test_units_frozen.py
+- docs/M4A_SEARCH_CORE_REPORT.md
+
+Frozen-code consistency fixes:
+- evaluation/objectives.py
+- evaluation/normalization.py
+- scheduler/state.py
+- scheduler/frozen_decoder.py
+- models/scenario.py
+- tests/test_dfl_actual.py (expected-value update after unit correction)
+
+Final ZIP SHA256 is recorded externally in M4A_FINAL_ZIP_SHA256.txt.

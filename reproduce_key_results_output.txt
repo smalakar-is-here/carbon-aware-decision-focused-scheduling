@@ -1,0 +1,44 @@
+1. Perfect information (M4C)
+ok   pairs                                                                   450   article 450
+ok   CarbonLGMH emits less                                                     0   article 0
+ok   CarbonLGMH emits more                                                   384   article 384
+ok   mean difference, gCO2e                                               17.768   article 17.77
+2. Multi-regime pairs (M4D)
+ok   completed pairs                                                        3990   article 3990
+ok   CarbonLGMH emits less                                                     0   article 0
+ok   CarbonLGMH emits more                                                  3502   article 3502
+ok   mean difference, gCO2e                                               21.947   article 21.95
+3. H1 and H5 on TEST
+ok   H1 frozen: mean regret difference                                  0.017128   article 0.01713
+ok   H5 frozen: mean regret difference                               -9.6571e-05   article -9.7e-05
+ok   H1 frozen: Holm p                                                         1   article 1
+ok   H5 frozen: Holm p                                                   0.15143   article 0.151
+ok   H1 a1: mean regret difference                                   -1.2814e-05   article -1.3e-05
+ok   H5 a1: mean regret difference                                   -0.00025436   article -0.000254
+ok   H1 a1: Holm p                                                       0.51102   article 0.511
+ok   H5 a1: Holm p                                                       0.12054   article 0.121
+4. Frozen recipes on TEST, 12 binding cells (R6)
+ok   ridge_conf0.05: mean strict regret                                  0.89896   article 0.899
+ok   ridge_conf0.05: caps met, %                                          78.385   article 78.4
+ok   pto_conf0.05: mean strict regret                                     1.1657   article 1.1657
+ok   pto_conf0.05: caps met, %                                            69.896   article 69.9
+ok   ridge: mean strict regret                                            1.4306   article 1.4306
+ok   ridge: caps met, %                                                   40.365   article 40.4
+ok   spo_l1: mean strict regret                                           1.5551   article 1.5551
+ok   spo_l1: caps met, %                                                  40.122   article 40.1
+ok   pto: mean strict regret                                              1.5699   article 1.5699
+ok   pto: caps met, %                                                     39.635   article 39.6
+5. Locked replication on new data (R7)
+ok   weeks                                                                    73   article 73
+ok   Q1 Ridge + margin - Ridge                                          -0.16078   article -0.1608
+ok   Q2 Ridge + margin - Ridge + cap cut                               0.0089489   article 0.0089
+ok   Q3 anchored SPO+ - LSTM PtO                                        0.035208   article 0.0352
+ok   Q1 Holm p                                                        7.3862e-13   article 7.4e-13
+ok   Q2 Holm p                                                          0.011812   article 0.012
+ok   Q3 Holm p                                                         0.0016819   article 0.0017
+ok   Q1 with all machines in one area: only_50Hertz                     0.087922   article 0.088
+ok   Q1 with all machines in one area: only_Amprion                     0.063799   article 0.064
+ok   Q1 with all machines in one area: only_TransnetBW                   0.13003   article 0.13
+ok   Q1 with all machines in one area: uk                               0.051292   article 0.051
+
+All values agree with the article.

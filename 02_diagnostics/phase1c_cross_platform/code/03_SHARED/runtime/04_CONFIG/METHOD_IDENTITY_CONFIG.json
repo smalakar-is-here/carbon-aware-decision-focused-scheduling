@@ -1,0 +1,59 @@
+{
+  "scientific_execution_authorized": false,
+  "fixed_rho": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "methods": {
+    "RQ1_PARETO_DFL_HV": {
+      "rq": "RQ1",
+      "training_target": "truth-evaluated Pareto HV loss",
+      "search_output": "full Pareto archive",
+      "preflight_implementation": "existing production bridge"
+    },
+    "RQ1_SINGLE_OBJECTIVE_DFL_FIXED_RHO": {
+      "rq": "RQ1",
+      "training_target": "one fixed normalized scalarization",
+      "search_output": "single scalarization-selected decision",
+      "rho_fixed": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "preflight_implementation": "identity/fairness scaffold only; no confirmatory trainer frozen"
+    },
+    "RMSE_PTO_IDENTICAL_DOWNSTREAM": {
+      "rq": "RQ1",
+      "training_target": "RMSE/prediction-only",
+      "search_output": "same full Pareto downstream scheduler at evaluation",
+      "preflight_implementation": "identity/fairness scaffold only; no confirmatory trainer frozen"
+    },
+    "RQ2_PREFERENCE_AWARE_PARETO_DFL": {
+      "rq": "RQ2",
+      "training_target": "F27 preference-aware quality",
+      "search_output": "full Pareto archive",
+      "preflight_implementation": "existing production bridge"
+    },
+    "RQ2_PARETO_DFL_FIXED_RHO": {
+      "rq": "RQ2",
+      "training_target": "full Pareto/HV path + F25 at fixed rho",
+      "search_output": "full Pareto archive",
+      "rho_fixed": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "preflight_implementation": "identity/fairness scaffold only; no confirmatory trainer frozen"
+    }
+  },
+  "identity_non_equivalence": {
+    "RQ1_SINGLE_OBJECTIVE_DFL_FIXED_RHO__vs__RQ2_PARETO_DFL_FIXED_RHO": "DIFFERENT",
+    "RQ1_PARETO_DFL_HV__vs__RQ2_PREFERENCE_AWARE_PARETO_DFL": "DIFFERENT"
+  },
+  "training_protocol_status": "NOT_FROZEN_DUE_DATA_GATE",
+  "campaign_authorized": false
+}

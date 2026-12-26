@@ -1,0 +1,455 @@
+{
+  "artifact": "FINAL_CONFIRMATORY_CONFIG_PREBINDING",
+  "authority": {
+    "H1_H5_generated": false,
+    "campaign_execution": false,
+    "final_lstm_fit": false,
+    "mathematical_authority": "CarbonLGMH v4.1-FRZ; F22-F28 unchanged",
+    "numeric_sigma_f_calculated": false,
+    "scientific_owner_instruction_date": "2026-10-03"
+  },
+  "campaign_authorized": false,
+  "first_scientific_run_if_and_only_if_authorized": "RQ1_PARETO_DFL_HV__chain__region0__seed42",
+  "method_ids": [
+    "RQ1_PARETO_DFL_HV",
+    "RQ1_SINGLE_OBJECTIVE_DFL_FIXED_RHO",
+    "RMSE_PTO_IDENTICAL_DOWNSTREAM",
+    "RQ2_PREFERENCE_AWARE_PARETO_DFL",
+    "RQ2_PARETO_DFL_FIXED_RHO"
+  ],
+  "no_cross_rq_run_reuse": true,
+  "schema_version": 1,
+  "scientific_fields": {
+    "1": {
+      "approval_status": "WAITING_TEAM1_BINDING",
+      "evidence_class": [
+        "MATHEMATICAL_INTERFACE_ONLY",
+        "HISTORICAL_PROTOTYPE_PARTIAL",
+        "NEW_SCIENTIFIC_BINDING"
+      ],
+      "field": "LSTM architecture",
+      "id": 1,
+      "pending_dependency": [
+        "TEAM1 region_index_order",
+        "TEAM1 feature_order",
+        "TEAM1 slot_duration",
+        "TEAM1 H_compatibility",
+        "TEAM1 chronology"
+      ],
+      "proposal_under_review": {
+        "dropout": 0.0,
+        "family": "joint 3-region LSTM",
+        "forecast_horizon_steps": 24,
+        "hidden_dim": 64,
+        "history_steps": 24,
+        "input_dim": 3,
+        "num_layers": 2,
+        "output": "K\u00d7H latent logits"
+      },
+      "provenance_source": [
+        "CarbonLGMH v4.1-FRZ LSTM structural requirement: K\u00d7H latent output",
+        "historical prototype: hidden_dim=64, num_layers=2, 24\u219224",
+        "2026-10-03 final scientific decision review"
+      ],
+      "value": null
+    },
+    "10": {
+      "approval_status": "OWNER_APPROVED_AWAITING_FINAL_BINDING",
+      "evidence_class": [
+        "MATHEMATICAL_SEARCH_INITIALIZATION",
+        "FROZEN_SEED_DESIGN",
+        "FAIRNESS_IMPLEMENTATION_PROTOCOL"
+      ],
+      "field": "Initialization / RNG mapping",
+      "id": 10,
+      "pending_dependency": [
+        "hash-bind exact stream labels and implementation"
+      ],
+      "provenance_source": [
+        "v4.1-FRZ search initialization",
+        "frozen RQ1/RQ2 seeds",
+        "owner provisional approval 2026-10-03"
+      ],
+      "value": {
+        "common_random_numbers": true,
+        "cross_rq_reuse": false,
+        "preference_online_rng": "PRESERVE EXISTING FROZEN PREFERENCE RNG RULE; not replaced by this substream scheme",
+        "replication_seeds": "42..71 separately namespaced by RQ",
+        "search_latent_initialization": "z ~ U([0,1]^d), admit feasible non-bottom schedules only",
+        "shared_stream_labels": [
+          "model_init",
+          "minibatch_order",
+          "forecast_noise",
+          "scheduler_search",
+          "checkpoint_validation_forecast",
+          "checkpoint_validation_scheduler"
+        ],
+        "substream_derivation": "SHA256(namespace|rq|replication_seed|stream_label) -> first 8 bytes unsigned big-endian integer"
+      }
+    },
+    "11": {
+      "approval_status": "OWNER_APPROVED_AWAITING_FINAL_BINDING",
+      "evidence_class": [
+        "HISTORICAL_DEFAULT",
+        "HEURISTIC_ENGINEERING_CHOICE",
+        "FAIRNESS_REQUIREMENT"
+      ],
+      "field": "Hybrid phase proportions",
+      "id": 11,
+      "pending_dependency": [
+        "final scheduler/config hash binding"
+      ],
+      "provenance_source": [
+        "CarbonLGMH v4.1-FRZ historical defaults",
+        "owner provisional approval 2026-10-03"
+      ],
+      "value": {
+        "rho_G": 0.3,
+        "rho_J": 0.5,
+        "rho_L": 0.2
+      }
+    },
+    "12": {
+      "approval_status": "WAITING_TEAM1_AND_NON_OUTCOME_FEASIBILITY",
+      "evidence_class": [
+        "HISTORICAL_M4B_ENGINEERING_PRECEDENT",
+        "FAIRNESS_CANDIDATE",
+        "NOT_RQ1_AUTHORITY"
+      ],
+      "field": "RQ1 search budget",
+      "id": 12,
+      "pending_dependency": [
+        "TEAM1 N_train",
+        "fresh non-outcome feasibility receipt",
+        "owner approval after receipt"
+      ],
+      "proposal_under_review": {
+        "decoder_evaluations_per_scheduler_call": 1020,
+        "iterations": 33,
+        "population": 30
+      },
+      "provenance_source": [
+        "historical M4B calibration only",
+        "2026-10-03 decision review"
+      ],
+      "value": null
+    },
+    "13": {
+      "approval_status": "WAITING_TEAM1_AND_NON_OUTCOME_FEASIBILITY",
+      "evidence_class": [
+        "HISTORICAL_M4B_ENGINEERING_PRECEDENT",
+        "FAIRNESS_CANDIDATE",
+        "NOT_RQ2_AUTHORITY"
+      ],
+      "field": "RQ2 search budget",
+      "id": 13,
+      "pending_dependency": [
+        "TEAM1 N_train",
+        "fresh non-outcome feasibility receipt",
+        "owner approval after receipt"
+      ],
+      "proposal_under_review": {
+        "decoder_evaluations_per_scheduler_call": 1020,
+        "iterations": 33,
+        "population": 30
+      },
+      "provenance_source": [
+        "historical M4B calibration only",
+        "2026-10-03 decision review"
+      ],
+      "value": null
+    },
+    "14": {
+      "approval_status": "OWNER_APPROVED_AWAITING_FINAL_BINDING",
+      "evidence_class": [
+        "MATHEMATICAL_CONSTRAINT",
+        "HISTORICAL_M3_PRECEDENT",
+        "FAIRNESS_REQUIREMENT",
+        "HEURISTIC_SCIENTIFIC_CHOICE"
+      ],
+      "field": "RQ2 F27 weights",
+      "id": 14,
+      "pending_dependency": [
+        "bind identically to both RQ2 methods",
+        "final method/config hash binding"
+      ],
+      "provenance_source": [
+        "F27 nonnegative sum-to-one constraint",
+        "M3 smoke precedent",
+        "owner provisional approval 2026-10-03"
+      ],
+      "value": {
+        "w_HV": 0.5,
+        "w_P": 0.5
+      }
+    },
+    "15": {
+      "approval_status": "OWNER_APPROVED_AWAITING_FINAL_BINDING",
+      "evidence_class": [
+        "MATHEMATICAL_CONSTRAINT",
+        "HISTORICAL_PRECEDENT",
+        "FAIRNESS_REQUIREMENT",
+        "HEURISTIC_SCIENTIFIC_CHOICE"
+      ],
+      "field": "F28 alpha/beta",
+      "id": 15,
+      "pending_dependency": [
+        "bind identically across four DFL methods",
+        "final method/config hash binding"
+      ],
+      "provenance_source": [
+        "F28 nonnegative sum-to-one constraint",
+        "historical 0.5/0.5 DFL precedent",
+        "owner provisional approval 2026-10-03"
+      ],
+      "value": {
+        "alpha": 0.5,
+        "beta": 0.5,
+        "scope": "all four DFL methods; RMSE/PtO remains prediction-only"
+      }
+    },
+    "16": {
+      "approval_status": "OWNER_APPROVED_RULE_FORM_AWAITING_TEAM1_BINDING_AND_NUMERIC_CALIBRATION",
+      "evidence_class": [
+        "MATHEMATICAL_SIGMA_SCALAR_REQUIREMENT",
+        "OWNER_APPROVED_RULE_REVISION",
+        "LEAKAGE_CONTROL",
+        "PROPOSED_ESTIMATOR"
+      ],
+      "field": "sigma_f rule",
+      "id": 16,
+      "pending_dependency": [
+        "TEAM1 c_max definition/value",
+        "TEAM1 calibration split",
+        "calibration_split_sha256",
+        "frozen calibration-reference model checkpoint SHA256",
+        "numeric validation-only calibration execution"
+      ],
+      "provenance_source": [
+        "v4.1-FRZ sigma_f>0 and train/validation-residual-only requirement",
+        "2026-10-03 final review revision",
+        "owner instruction adopting revised Rule A"
+      ],
+      "value": {
+        "aggregation": "pooled across approved calibration rows, regions and horizons to one global scalar",
+        "calibration_data": "dedicated chronological pre-test calibration split disjoint from checkpoint-selection validation",
+        "ceiling": null,
+        "estimator": "sigma_f = sqrt(mean(e^2))",
+        "floor": null,
+        "invalid_conditions": [
+          "c <= 0",
+          "c >= c_max",
+          "nonfinite c",
+          "nonfinite g_theta(h)",
+          "nonfinite residual",
+          "sigma_f <= 0"
+        ],
+        "invalid_value_handling": "FAIL_CLOSED; no clipping",
+        "mapping": "one global scalar bound to the frozen calibration-reference checkpoint/config",
+        "numeric_sigma_f": null,
+        "residual_definition": "e = logit(c / c_max) - g_theta(h)",
+        "rule_id": "RULE_A_DEDICATED_CALIBRATION_SPLIT",
+        "test_access_prohibited": true
+      }
+    },
+    "2": {
+      "approval_status": "OWNER_APPROVED_AWAITING_FINAL_BINDING",
+      "evidence_class": [
+        "HISTORICAL_PROTOTYPE",
+        "FAIRNESS_REQUIREMENT"
+      ],
+      "field": "Optimizer",
+      "id": 2,
+      "pending_dependency": [
+        "final method/config hash binding"
+      ],
+      "provenance_source": [
+        "historical CarbonLGMH LSTM implementation",
+        "owner provisional approval 2026-10-03"
+      ],
+      "value": {
+        "name": "Adam",
+        "weight_decay": 0.0
+      }
+    },
+    "3": {
+      "approval_status": "OWNER_APPROVED_AWAITING_FINAL_BINDING",
+      "evidence_class": [
+        "HISTORICAL_PROTOTYPE",
+        "HEURISTIC_PREDECLARATION",
+        "FAIRNESS_REQUIREMENT"
+      ],
+      "field": "Learning rate",
+      "id": 3,
+      "pending_dependency": [
+        "final method/config hash binding"
+      ],
+      "provenance_source": [
+        "historical CarbonLGMH LSTM implementation",
+        "owner provisional approval 2026-10-03"
+      ],
+      "value": 0.001
+    },
+    "4": {
+      "approval_status": "OWNER_APPROVED_AWAITING_FINAL_BINDING",
+      "evidence_class": [
+        "HISTORICAL_PROTOTYPE",
+        "FAIRNESS_REQUIREMENT"
+      ],
+      "field": "Global batch size",
+      "id": 4,
+      "pending_dependency": [
+        "DDP implementation must preserve global batch=32",
+        "final method/config hash binding"
+      ],
+      "provenance_source": [
+        "historical CarbonLGMH LSTM implementation",
+        "owner provisional approval 2026-10-03"
+      ],
+      "value": {
+        "automatic_lr_scaling": false,
+        "global_batch_size": 32,
+        "retain_final_partial_batch": true
+      }
+    },
+    "5": {
+      "approval_status": "OWNER_APPROVED_AWAITING_FINAL_BINDING",
+      "evidence_class": [
+        "HISTORICAL_PROTOTYPE",
+        "FAIRNESS_REQUIREMENT",
+        "HEURISTIC_PREDECLARATION"
+      ],
+      "field": "Epoch/update budget",
+      "id": 5,
+      "pending_dependency": [
+        "TEAM1 N_train to compute exact optimizer-update count",
+        "final binding"
+      ],
+      "provenance_source": [
+        "historical CarbonLGMH LSTM implementation",
+        "owner provisional approval 2026-10-03"
+      ],
+      "value": {
+        "early_termination": false,
+        "epochs": 30,
+        "exact_optimizer_update_count": null
+      }
+    },
+    "6": {
+      "approval_status": "OWNER_APPROVED_AWAITING_FINAL_BINDING",
+      "evidence_class": [
+        "HISTORICAL_CHECKPOINT_PRINCIPLE",
+        "METHOD_IDENTITY_REQUIREMENT",
+        "LEAKAGE_CONTROL"
+      ],
+      "field": "Checkpoint selection",
+      "id": 6,
+      "pending_dependency": [
+        "freeze validation rows",
+        "freeze fixed validation RNG panel for stochastic DFL validation",
+        "final method/config hash binding"
+      ],
+      "provenance_source": [
+        "final scientific decision review 2026-10-03",
+        "owner provisional approval 2026-10-03"
+      ],
+      "value": {
+        "H1_support_prohibited": true,
+        "H5_support_prohibited": true,
+        "cadence": "once_per_epoch",
+        "criteria": {
+          "RMSE_PTO_IDENTICAL_DOWNSTREAM": "minimum normalized validation RMSE/prediction loss only",
+          "RQ1_PARETO_DFL_HV": "minimum predeclared method-consistent validation DFL training criterion using Pareto-HV decision term; frozen w_HV=1,w_P=0",
+          "RQ1_SINGLE_OBJECTIVE_DFL_FIXED_RHO": "minimum predeclared method-consistent validation single-objective DFL training criterion at frozen rho=[0.25,0.25,0.25,0.25]",
+          "RQ2_PARETO_DFL_FIXED_RHO": "minimum predeclared F28 validation training objective using F27 w_HV=0.5,w_P=0.5 at frozen rho=[0.25,0.25,0.25,0.25]",
+          "RQ2_PREFERENCE_AWARE_PARETO_DFL": "minimum predeclared F28 validation training objective using F27 w_HV=0.5,w_P=0.5 and a fixed independent validation preference/RNG panel; never H5 support"
+        },
+        "data_scope": "checkpoint_selection_validation_only",
+        "tie_rule": "earliest_epoch_on_exact_tie"
+      }
+    },
+    "7": {
+      "approval_status": "OWNER_APPROVED_AWAITING_FINAL_BINDING",
+      "evidence_class": [
+        "HISTORICAL_BEHAVIOR",
+        "FAIRNESS_REQUIREMENT"
+      ],
+      "field": "Early stopping",
+      "id": 7,
+      "pending_dependency": [
+        "final method/config hash binding"
+      ],
+      "provenance_source": [
+        "historical CarbonLGMH training behavior",
+        "owner provisional approval 2026-10-03"
+      ],
+      "value": {
+        "enabled": false
+      }
+    },
+    "8": {
+      "approval_status": "WAITING_TEAM1_BINDING",
+      "evidence_class": [
+        "MATHEMATICAL_GENERIC_H",
+        "HISTORICAL_PROTOTYPE",
+        "DATA_DEPENDENT"
+      ],
+      "field": "Forecast horizon H",
+      "id": 8,
+      "pending_dependency": [
+        "TEAM1 slot_duration",
+        "TEAM1 common continuous support",
+        "TEAM1 H_compatibility",
+        "TEAM1 chronology"
+      ],
+      "proposal_under_review": {
+        "forecast_horizon_steps": 24,
+        "history_steps": 24,
+        "slot_resolution": "hourly"
+      },
+      "provenance_source": [
+        "CarbonLGMH v4.1-FRZ generic H",
+        "historical 24\u219224 prototype",
+        "2026-10-03 final scientific decision review"
+      ],
+      "value": null
+    },
+    "9": {
+      "approval_status": "OWNER_APPROVED_AWAITING_FINAL_BINDING",
+      "evidence_class": [
+        "MATHEMATICAL_ALLOWED",
+        "ENGINEERING_VALIDATED",
+        "COMPUTE_FAIRNESS"
+      ],
+      "field": "Stochastic forecast sample count S",
+      "id": 9,
+      "pending_dependency": [
+        "same S must bind across all DFL methods",
+        "final method/config hash binding"
+      ],
+      "provenance_source": [
+        "production DFL/T4 engineering path",
+        "owner provisional approval 2026-10-03"
+      ],
+      "value": 1
+    }
+  },
+  "status": "PREBINDING_NOT_FINAL_FROZEN",
+  "team1_binding": {
+    "binding_manifest": "TEAM1_FINAL_SCIENTIFIC_BINDING_MANIFEST.json",
+    "binding_rule": "never infer a missing field; bind only from a verified Team-1 manifest and source package hashes",
+    "required_fields": [
+      "region_index_order",
+      "feature_order",
+      "slot_duration_hours",
+      "H_compatibility",
+      "chronology",
+      "split_manifest",
+      "N_train",
+      "c_max",
+      "calibration_split_sha256",
+      "derived_dataset_sha256"
+    ],
+    "status": "PENDING"
+  }
+}

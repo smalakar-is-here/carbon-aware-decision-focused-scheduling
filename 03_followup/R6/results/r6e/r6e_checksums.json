@@ -1,0 +1,21 @@
+{
+ "TRAIN": {
+  "path": "/home/user/CARBONLGMH/data/TRAIN_NW_BY_BB_gCO2_per_kWh.csv",
+  "bytes": 1638152,
+  "md5": "bcab548f481b983a133e12af5d23764e",
+  "sha256": "b0676279d1fb7b2708185895cdcf4be320188138df4dba358956344092e4a1b3",
+  "used_in": "R1, R2, R3, R4, R5, R6 (A, B, C, D-training, F, G, H)"
+ },
+ "TEST": {
+  "path": "/home/user/CARBONLGMH/data_test/TEST_NW_BY_BB_gCO2_per_kWh.csv",
+  "bytes": 658895,
+  "md5": "c3821281bcb5668a82c3c97641102697",
+  "sha256": "a0842abbab475d641192219615c543048e150f45ce1555c8805d18d6021206dc",
+  "used_in": "R6-D only (one-shot locked confirmation); v4.1-FRZ RQ1/RQ2 TEST evaluation (2026-12-10) used the same file",
+  "registered_sha256_prefix_suffix": [
+   "a0842abb",
+   "06dc"
+  ],
+  "matches_registered": true
+ }
+}

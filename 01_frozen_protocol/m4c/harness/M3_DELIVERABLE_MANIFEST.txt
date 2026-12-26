@@ -1,0 +1,73 @@
+CarbonLGMH V4.1-FRZ M3 Preference-Aware Deliverable Manifest
+
+Repository state: M3 final repair candidate
+Base lineage: V4.1-FRZ M3 Task2B repaired repository
+
+M3 test mapping:
+- M3-T1..T4: tests/test_preference.py
+- M3-T5..T6: tests/test_oracle.py
+- M3-T7..T10: tests/test_regret.py
+- M3-T11..T13: tests/test_m3.py
+
+Validated before packaging in the source tree:
+- pytest -q tests -> 46 passed
+- python -m experiments.dfl_smoke --seed 42 -> PASS
+- python -m experiments.preference_smoke --seed 42 -> PASS
+- preference smoke with seed 42 repeated -> byte-identical stdout
+
+The exact SHA256 of the FINAL ZIP is recorded externally in:
+/mnt/data/M3_FINAL_ZIP_SHA256.txt
+A ZIP cannot self-contain its own exact SHA256 without making the checksum self-referential; therefore the package manifest deliberately points to the external checksum.
+
+File inventory:
+M2_DFL_REPAIR_NOTES.md
+README.md
+VALIDATION_REPORT_M1.md
+archive/__init__.py
+archive/epsilon_box.py
+archive/pareto.py
+configs/__init__.py
+configs/pilot_core.yaml
+decision_focused/__init__.py
+decision_focused/hv_loss.py
+decision_focused/interface.py
+decision_focused/oracle.py
+decision_focused/preference.py
+decision_focused/regret.py
+decision_focused/reinforce.py
+docs/M3_PREFERENCE_UNCERTAINTY.md
+docs/MIGRATION_STATUS.md
+evaluation/__init__.py
+evaluation/direct_recompute.py
+evaluation/normalization.py
+evaluation/objectives.py
+experiments/__init__.py
+experiments/core_scheduler_pilot.py
+experiments/dfl_smoke.py
+experiments/preference_smoke.py
+forecasting/__init__.py
+forecasting/dataset.py
+forecasting/inference.py
+forecasting/model.py
+forecasting/normalization.py
+models/__init__.py
+models/carbon_trace.py
+models/machine.py
+models/scenario.py
+models/workflow.py
+optimization/__init__.py
+scheduler/__init__.py
+scheduler/frozen_decoder.py
+scheduler/state.py
+tests/__init__.py
+tests/test_archive.py
+tests/test_constraints.py
+tests/test_decoder.py
+tests/test_dfl_actual.py
+tests/test_m2.py
+tests/test_m3.py
+tests/test_objectives.py
+tests/test_oracle.py
+tests/test_preference.py
+tests/test_regret.py
+tests/test_reproducibility.py

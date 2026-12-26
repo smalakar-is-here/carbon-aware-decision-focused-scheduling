@@ -1,0 +1,8 @@
+M4C confirmatory harness validation run
+block=chain__region_0
+seed=42
+forecast_condition=perfect_information (c_hat=c)
+CarbonLGMH decoder_evaluations=1020
+CarbonLGMH result_fingerprint=fb9cdf0a134a2f38ce4b6d8ddc17c4e4e5f50ae873bc7716c095ca85da2ed872
+Greedy-CA-ST result_fingerprint=2d9510a6003873c41d46a71063fc2e4123cead253bdc1b3cacfd721ae00e4d66
+confirmatory_inference_performed=false

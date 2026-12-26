@@ -1,0 +1,177 @@
+{
+ "frozen_at_utc": "2026-12-18T10:06:33.510317+00:00",
+ "purpose": "Tier-2 vNext one-shot locked confirmation on the sealed TEST split (R6-D). Not v4.1-FRZ RQ1/RQ2.",
+ "arms": [
+  "persistence",
+  "pto",
+  "pto_conf0.05",
+  "r3raw",
+  "spo_l1",
+  "spo_l1_conf0.05",
+  "lstm_fy_l0",
+  "ridge",
+  "ridge_conf0.05",
+  "patchtf_pto",
+  "patchtf_conf0.05",
+  "patchtf_spo_l1"
+ ],
+ "recipes": {
+  "persistence": {
+   "model": "last observed hour repeated over the 24-h horizon",
+   "clip": [
+    5.0,
+    900.0
+   ]
+  },
+  "pto": {
+   "trainer": "R1 p2b.train_forecaster(mode='pto')",
+   "arch": "R1 CarbonLSTMForecaster",
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ]
+  },
+  "pto_conf0.05": {
+   "base": "pto",
+   "conformal": "one-sided per-VM split-conformal q_{0.95} of VAL_CAL residuals (TRAIN windows 50..66)"
+  },
+  "r3raw": {
+   "trainer": "R1 p2b.train_forecaster(mode='surrogate_dfl') (SPO+, lambda = 0.15)",
+   "per": "topology x seed"
+  },
+  "spo_l1": {
+   "trainer": "R5 train_model('lstm','spo', lam=1.0)",
+   "per": "topology x seed",
+   "lambda_star_from": "R5 VAL_CAL selection"
+  },
+  "spo_l1_conf0.05": {
+   "base": "spo_l1",
+   "conformal": "VAL_CAL, alpha 0.05"
+  },
+  "lstm_fy_l0": {
+   "trainer": "R5 train_model('lstm','fy', lam=0.0, sigma=0.05*y_scale, M=16)",
+   "per": "topology x seed"
+  },
+  "ridge": {
+   "trainer": "R5 ridge_fit_predict, alpha chosen by VAL_CAL MSE over {0.01,...,1000}",
+   "alpha_R5": 10.0
+  },
+  "ridge_conf0.05": {
+   "base": "ridge",
+   "conformal": "VAL_CAL, alpha 0.05"
+  },
+  "patchtf_pto": {
+   "trainer": "R5 train_model('patchtf','mse')",
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ]
+  },
+  "patchtf_conf0.05": {
+   "base": "patchtf_pto",
+   "conformal": "VAL_CAL, alpha 0.05"
+  },
+  "patchtf_spo_l1": {
+   "trainer": "R6 train_model_n(PatchTransformer,'spo', lam=1.0)",
+   "per": "topology x seed"
+  }
+ },
+ "common": {
+  "epochs": 40,
+  "hidden": 64,
+  "lr": 0.003,
+  "seeds": [
+   42,
+   43,
+   44,
+   45,
+   46
+  ],
+  "precision": "GPU FP32, allow_tf32=False",
+  "inference": "CPU FP64 single thread",
+  "split_on_TRAIN": {
+   "train_fit": [
+    0,
+    49
+   ],
+   "val_cal": [
+    50,
+    66
+   ]
+  },
+  "test_windows": "all windows of the R1 loader on the TEST CSV (num_windows=96, seq 24, horizon 24, 6 VMs, rng 2026)",
+  "instances": "generate_synthetic_dag(topology, 30 tasks, 6 VMs, seed 700+index), 4 topologies",
+  "budget": "L + gamma (U - L) from the TRUE TEST instance",
+  "decision_rule": "CA-HEFT(0.5)",
+  "tie_rule": "rel_tol_1e-09 (R4 lex_pairwise)",
+  "scoring": "strict non-rewarded J_ceil (R2 score_strict)",
+  "binding_cells": {
+   "topologies": [
+    "diamond",
+    "wide",
+    "chain",
+    "layered"
+   ],
+   "gammas": [
+    0.05,
+    0.1,
+    0.15
+   ]
+  },
+  "phase_cells": {
+   "gammas": [
+    0.02,
+    0.05,
+    0.1,
+    0.15,
+    0.25,
+    0.4
+   ],
+   "arms": [
+    "pto",
+    "pto_conf0.05",
+    "ridge_conf0.05"
+   ]
+  },
+  "reference_arm": "pto",
+  "tests": "two-sided paired Wilcoxon signed-rank + Holm at 0.05: (i) pooled seed x window pairs per cell, (ii) seed-averaged independent windows per cell"
+ },
+ "selection_evidence": {
+  "r5_selection.json_sha256": "8a7445b8547e62c643c6e90db0e247e0601f0575b10cf428a59bae6011ea8e7b",
+  "lambda_star": 1.0,
+  "alpha_star_pto": 0.05,
+  "r5_train_meta_sha256": "cc2e98d5704e78b2aa7559d2108df06553f94bb79468280dc04ce2f0af40e5aa",
+  "r5_predictions_sha256": "0e5c1801259c0ea90b3c3c322e904fe306708cc1d531a025072857f7632611f9",
+  "r6b_predictions_sha256": "acadf0c5e5de68483612762c93103f4be501765edc4968fe8c8ccc9b5c5e153e"
+ },
+ "code_sha256": {
+  "p2_1_full.py": "8b53e65ded29bf71c8645481eb5df0790fb7df03f5edd2aa1930b3c8be0665ff",
+  "p2_2_full.py": "3a663fe2e35fc7d0562e044299bc3b832d5dbe4040520b6a92058e20f3254e45",
+  "p2_2_r4_pairwise.py": "ecd4eb9e759ff697f9c156c4d64bb9f7b75534c886caf2ecffeffab2dd3625af",
+  "p2_2b_r2_nonrewarded.py": "b2c8f53e182ba6682d9914a1bb28a938c042d29a4fc64b1bac77bc49c3c2c00d",
+  "r2_common.py": "01574d3d0b4bf494d89d4c59212c23be87d914e6f37f984db5e0b97e183f1221",
+  "r5_common.py": "3007e88f1e6f8601d3235bbde01f81ebda9b0e628901d7920888ac5659c5aa10",
+  "r6_common.py": "3022aac46cae5a22b1b83dc73b8d4c68a0ce8046b6afa5f51edfd6803d0c791b",
+  "r6a_score.py": "7441218ffab0fe19147d4bc6e831b6be5627c103aad86d697c91b081e56544af",
+  "r6b_patchtf_dfl.py": "848aea86e38af7d1ead3ae383a4d2fd480f5cfe0ec827e2ecb16095ee7041947",
+  "r6c_loro.py": "c3b6c4d9b2f583b765fb2a8efe3173f956562bd750ec5ffa2373465d1d1ee440",
+  "r6d_freeze.py": "5a7295d93deb0a3a0c31aebcee849c6ff0017e8e6c886db68a0872167d363676",
+  "r6d_test.py": "73b913199c3ca8a4deb2bac9f604e6d03f775b474d2f53129312a744fa116c3e",
+  "r6e_checksums.py": "cad4cf09546c35351743f0f443c6665801241cab1f399ccd1a5ae7afc2c96601",
+  "r6f_exact.py": "8c9470f4826ed883423782cd317e2477dd7ef4d9be6e6b2b5efac7ca461fe051",
+  "r6g_soft.py": "b43790b4b4e1e52cc3ec92203cf636916b209ab399520686f29a23b6040f98a9",
+  "r6h_flip_latency.py": "f4eba611db8c3469a601cb4b067eca2ba23b79a65f0b974527052873af495237"
+ },
+ "rules": [
+  "zero tuning on TEST",
+  "zero peeking: no TEST value is read before this file is hashed",
+  "one run only: r6d_test.py writes a STARTED marker before opening TEST and refuses if it exists",
+  "TEST truth and TEST forecasts are never written to disk; only scored rows and statistics"
+ ]
+}

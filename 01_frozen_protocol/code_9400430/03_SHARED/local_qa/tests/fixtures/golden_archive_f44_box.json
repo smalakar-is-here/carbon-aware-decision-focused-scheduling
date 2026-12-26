@@ -1,0 +1,146 @@
+{
+ "medium/0": {
+  "archive_normalized_hex": [
+   [
+    "0x1.95e31acf69e1ap-4",
+    "0x1.67750e817ca3fp-2",
+    "0x0.0p+0",
+    "0x1.5555555555555p-2"
+   ],
+   [
+    "0x1.a0f4b674bb927p-4",
+    "0x1.6bca2b25caa55p-2",
+    "0x0.0p+0",
+    "0x1.3333333333333p-2"
+   ]
+  ],
+  "archive_size": 2,
+  "decoder_evaluations": 155
+ },
+ "medium/1": {
+  "archive_normalized_hex": [
+   [
+    "0x1.86ce119f33f89p-4",
+    "0x1.5f34ffe7c5067p-2",
+    "0x1.8000000000000p-2",
+    "0x1.999999999999ap-1"
+   ],
+   [
+    "0x1.b57c4d7aa98a7p-4",
+    "0x1.916c916b709f2p-2",
+    "0x0.0p+0",
+    "0x1.1111111111111p-2"
+   ]
+  ],
+  "archive_size": 2,
+  "decoder_evaluations": 179
+ },
+ "medium/2": {
+  "archive_normalized_hex": [
+   [
+    "0x1.83aec1fc61daep-4",
+    "0x1.8d458318e5298p-2",
+    "0x0.0p+0",
+    "0x1.ddddddddddddep-2"
+   ],
+   [
+    "0x1.d7b49172e98e1p-4",
+    "0x1.aacb6618519c5p-2",
+    "0x0.0p+0",
+    "0x1.1111111111111p-2"
+   ]
+  ],
+  "archive_size": 2,
+  "decoder_evaluations": 176
+ },
+ "medium/3": {
+  "archive_normalized_hex": [
+   [
+    "0x1.8896917e13fcep-4",
+    "0x1.6778c95634002p-2",
+    "0x1.0000000000000p-2",
+    "0x1.7777777777777p-1"
+   ],
+   [
+    "0x1.b48836dff51b5p-4",
+    "0x1.975c54c4d2cefp-2",
+    "0x0.0p+0",
+    "0x1.ddddddddddddep-3"
+   ]
+  ],
+  "archive_size": 2,
+  "decoder_evaluations": 154
+ },
+ "medium/4": {
+  "archive_normalized_hex": [
+   [
+    "0x1.ace499f1034dbp-4",
+    "0x1.82975185056adp-2",
+    "0x0.0p+0",
+    "0x1.1111111111111p-2"
+   ]
+  ],
+  "archive_size": 1,
+  "decoder_evaluations": 164
+ },
+ "tiny/0": {
+  "archive_normalized_hex": [
+   [
+    "0x1.8a2e51c22320ep-3",
+    "0x1.1d60864b8a7dep-1",
+    "0x0.0p+0",
+    "0x1.5555555555555p-2"
+   ]
+  ],
+  "archive_size": 1,
+  "decoder_evaluations": 32
+ },
+ "tiny/1": {
+  "archive_normalized_hex": [
+   [
+    "0x1.8a2e51c22320ep-3",
+    "0x1.1d60864b8a7dep-1",
+    "0x0.0p+0",
+    "0x1.5555555555555p-2"
+   ]
+  ],
+  "archive_size": 1,
+  "decoder_evaluations": 31
+ },
+ "tiny/2": {
+  "archive_normalized_hex": [
+   [
+    "0x1.8a2e51c22320ep-3",
+    "0x1.1d60864b8a7dep-1",
+    "0x0.0p+0",
+    "0x1.5555555555555p-2"
+   ]
+  ],
+  "archive_size": 1,
+  "decoder_evaluations": 30
+ },
+ "tiny/3": {
+  "archive_normalized_hex": [
+   [
+    "0x1.23b800beff58fp-3",
+    "0x1.1d60864b8a7dep-1",
+    "0x0.0p+0",
+    "0x1.0000000000000p-1"
+   ]
+  ],
+  "archive_size": 1,
+  "decoder_evaluations": 32
+ },
+ "tiny/4": {
+  "archive_normalized_hex": [
+   [
+    "0x1.8a2e51c22320ep-3",
+    "0x1.1d60864b8a7dep-1",
+    "0x0.0p+0",
+    "0x1.5555555555555p-2"
+   ]
+  ],
+  "archive_size": 1,
+  "decoder_evaluations": 32
+ }
+}

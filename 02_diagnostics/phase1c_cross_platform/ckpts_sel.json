@@ -1,0 +1,3 @@
+[{"name": "min", "method": "RQ2_PREFERENCE_AWARE_PARETO_DFL", "r": 0, "seed": 49, "ckpt": "frozen/RQ2_PREFERENCE_AWARE_PARETO_DFL__r0__seed49.pt"},
+ {"name": "median", "method": "RQ2_PARETO_DFL_FIXED_RHO", "r": 1, "seed": 64, "ckpt": "a1/RQ2_PARETO_DFL_FIXED_RHO__r1__seed64.pt"},
+ {"name": "max", "method": "RQ1_SINGLE_OBJECTIVE_DFL_FIXED_RHO", "r": 2, "seed": 47, "ckpt": "a1/RQ1_SINGLE_OBJECTIVE_DFL_FIXED_RHO__r2__seed47.pt"}]

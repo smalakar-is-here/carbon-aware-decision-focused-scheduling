@@ -1,0 +1,16 @@
+{
+  "status": "DESIGN_MATRIX_ONLY_NO_INFERENCE",
+  "response": "deltaE = truth_carbon(Greedy-CA-ST) - truth_carbon(CarbonLGMH)",
+  "formula": "deltaE ~ T_tight * V_c + C(workflow_family) + C(carbon_region)",
+  "random_effects_plan": [
+    "random intercept for base_scenario_block_id",
+    "crossed random intercept for seed if supported by the final mixed-model implementation"
+  ],
+  "statistical_unit": "scenario_block = workflow_family x carbon_region x deadline_regime x variability_regime",
+  "blocking_unit": "base_scenario_block = workflow_family x carbon_region",
+  "repeated_measurements": "seed within scenario block",
+  "mean_CI_handling": "exactly matched at 220 by design; logged as a balance diagnostic, not fitted as a covariate",
+  "p_values_computed": false,
+  "model_fit_performed": false,
+  "n_paired_rows": 9
+}

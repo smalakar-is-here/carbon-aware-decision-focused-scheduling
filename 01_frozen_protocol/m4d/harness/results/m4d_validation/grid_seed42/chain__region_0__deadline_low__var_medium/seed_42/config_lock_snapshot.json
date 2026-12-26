@@ -1,0 +1,15 @@
+{
+  "milestone": "M4D_MODERATOR_CONFIG_LOCK",
+  "status": "LOCKED_PRECAMPAIGN",
+  "config_file": "experiments/m4d_moderator_config.json",
+  "config_sha256": "91892d0dd96dc088f642e9c8c611e7aaf46b525cee308b2238cf54d7a56e493d",
+  "m4c_immutable_manifest_sha256": "f88fbb3b6410dcf75c08f4653ae09c30dfdbf146675f9b16d0d584c0316d3609",
+  "budget": {
+    "population_size": 30,
+    "iterations": 33,
+    "decoder_evaluations": 1020
+  },
+  "policy": "Runner fails closed if config hash, M4C evidence hashes, or budget lock differ.",
+  "grid_file": "experiments/m4d_moderator_grid.csv",
+  "grid_sha256": "f450c30a512a4a08b0914c05c8259f7bfdf044a6f2b15170b2da615c991a0184"
+}

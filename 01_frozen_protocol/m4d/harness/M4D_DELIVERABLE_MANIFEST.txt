@@ -1,0 +1,36 @@
+CarbonLGMH v4.1-FRZ M4D MODERATOR HARNESS DELIVERABLE MANIFEST
+
+Milestone: M4D moderator harness construction + validation only
+Full M4D campaign performed: NO
+H3/H4 inference performed: NO
+M4C historical evidence modified: NO
+Locked CarbonLGMH budget: population=30, iterations=33, decoder_evaluations=1020
+M4D grid: 135 scenario blocks (5 workflows x 3 regions x 3 deadlines x 3 variability levels)
+Replications for future full campaign: 30 seeds (42..71)
+Final pytest: 79 passed
+
+Key M4D / validation files (SHA256):
+c339db33b680aa2c1130fedf90e554447d0096e3ccb8e77aaf57ff52374d0e89  README_M4D.md
+91892d0dd96dc088f642e9c8c611e7aaf46b525cee308b2238cf54d7a56e493d  experiments/m4d_moderator_config.json
+9e4dad683687936dadcf7ffe26c9b53215c861cc9235dea1f80ba5dd0f15288a  experiments/m4d_moderator_config.lock.json
+f450c30a512a4a08b0914c05c8259f7bfdf044a6f2b15170b2da615c991a0184  experiments/m4d_moderator_grid.csv
+db6a70d9d773945cfd2c26254b702b0e1e26a1c06f4c896d3193709975d0b7c4  experiments/m4d_scenarios.py
+13406089f8b64a4c71af0ccaa8f51015838ae7446ad674d2548dfddb3ba04714  experiments/m4d_moderator.py
+d7fe82cebce563502aaca07c21a6c71cbb097a7210d5d44f9c4297785389a39f  experiments/m4d_analysis.py
+c004e3a4ade58389575c2987df0f23531df89bd471f51770d828bd965c3c3f0f  experiments/m4d_output_schema.json
+f50f8a6ac35ad1237aec87c10549fb85bf991b99a2a7d29ed8219eb5a620b0e7  tests/test_m4d_moderator.py
+c12e295a8013face7963fd2528a51cc0bb35afc3bdf938fdc08be5ae9355a486  docs/M4D_SOURCE_AUDIT.json
+64d1ac3d19b7b613a34d57b6b35aac51a8b6bbd149baaf4486858134db6f05ca  docs/M4D_MODERATOR_HARNESS_REPORT.md
+a6c4e6e114a2726eec11e95d0e14e0bbd6a62ebd71d26958b6d251024d59e386  results/m4d_validation/M4D_VALIDATION_GRID_SEED42_PAIRED.csv
+520967f2dfe08a47e7261a247ef13cd7bd3e99feaced2cd7a5827bb260e579a4  results/m4d_validation/M4D_VALIDATION_ANALYSIS_SPEC.json
+c0b48b967de14e7cf6c7c71af1a16b7137d06dc8eea3ad52aba05455e023e0ad  results/m4d_validation/M4D_VALIDATION_SUMMARY.json
+334cb8d30c268c68043095359a1ec57676bb23e916a94ec8b3fd18f9d9a0f25f  results/m4d_validation/validation_commands.log
+7476674c197bf5823a7b8f6f1ac303cb6eb014c201facb679df22d91135ef8c8  results/m4d_validation/pytest_final.txt
+f88fbb3b6410dcf75c08f4653ae09c30dfdbf146675f9b16d0d584c0316d3609  artifacts/m4c_immutable/M4C_IMMUTABLE_SHA256SUMS.txt
+5eaab84639c8f85cd53463d4fb76457c4e6ace00d056c58423aaef7ea5210ac7  artifacts/handoff/M4D_PLUS_HANDOFF.zip
+
+Inherited core source status:
+See docs/M4D_SOURCE_AUDIT.json. All audited M4C scheduling/evaluation core files are byte-identical to the source handoff.
+
+Immutable M4C evidence:
+See artifacts/m4c_immutable/M4C_IMMUTABLE_SHA256SUMS.txt. The runner verifies these hashes before any M4D run.

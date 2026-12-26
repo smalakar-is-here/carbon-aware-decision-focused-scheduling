@@ -1,0 +1,46 @@
+{
+ "protocol": "(no EVAL information is used for any choice):\n  lambda*            argmin pooled mean R_bar of raw lstm_spo(lambda) on VAL_CAL windows (12 cells x 5 seeds)\n  alpha* (PtO)       argmin pooled VAL_CAL R_bar of conformal PtO, margins CROSS-FITTED inside VAL_CAL\n                     (q from VAL_CAL half A applied to half B and vice versa; halves = first 8 / last 9 windows)\n  (lambda, alpha)*   same for anchored DFL over lambda x ({none} + alphas)",
+ "val_cal_pooled_r_bar": {
+  "pto": 0.9036742251763814,
+  "pto_conf0.05": 0.8951229970104654,
+  "pto_conf0.1": 0.9107597817975442,
+  "pto_conf0.2": 0.9359467196195609,
+  "pto_conf0.3": 0.9659706647855785,
+  "spo_l0": 1.2255051101299894,
+  "spo_l0_conf0.05": 0.9370096722219818,
+  "spo_l0_conf0.1": 0.9627786818255393,
+  "spo_l0_conf0.2": 0.9722167200619568,
+  "spo_l0_conf0.3": 1.0238632287530258,
+  "spo_l0.01": 1.2081487215974962,
+  "spo_l0.01_conf0.05": 0.9357621298269094,
+  "spo_l0.01_conf0.1": 0.9563840160541796,
+  "spo_l0.01_conf0.2": 0.9778509062900667,
+  "spo_l0.01_conf0.3": 1.0173304521747562,
+  "spo_l0.1": 1.379243831750912,
+  "spo_l0.1_conf0.05": 0.8942139434563264,
+  "spo_l0.1_conf0.1": 0.9181928399766666,
+  "spo_l0.1_conf0.2": 0.938551196917973,
+  "spo_l0.1_conf0.3": 0.9580788695589498,
+  "spo_l1": 0.8671392592296765,
+  "spo_l1_conf0.05": 0.8988459738555152,
+  "spo_l1_conf0.1": 0.9056918617638613,
+  "spo_l1_conf0.2": 0.9486720221113557,
+  "spo_l1_conf0.3": 0.9751994189070161,
+  "spo_l10": 0.9524848285968945,
+  "spo_l10_conf0.05": 0.8740714260875805,
+  "spo_l10_conf0.1": 0.8912864488068653,
+  "spo_l10_conf0.2": 0.9325308091048338,
+  "spo_l10_conf0.3": 0.9912399801754164
+ },
+ "lambda_star": 1.0,
+ "alpha_star_pto": 0.05,
+ "best_dfl": {
+  "lambda": 1.0,
+  "alpha": null
+ },
+ "val_windows": 17,
+ "crossfit_halves": [
+  8,
+  9
+ ]
+}

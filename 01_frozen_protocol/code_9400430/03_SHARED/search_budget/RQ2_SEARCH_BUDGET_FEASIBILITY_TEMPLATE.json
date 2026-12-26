@@ -1,0 +1,14 @@
+{
+  "N_train": null,
+  "authorizes_campaign": false,
+  "candidate": {
+    "iterations": 33,
+    "nominal_decoder_evaluations": 1020,
+    "population": 30
+  },
+  "observed_decoder_evaluations_per_scheduler_call": null,
+  "result": null,
+  "rq": "RQ2",
+  "scientific_decision_required": true,
+  "status": "WAITING_TEAM1_N_TRAIN"
+}

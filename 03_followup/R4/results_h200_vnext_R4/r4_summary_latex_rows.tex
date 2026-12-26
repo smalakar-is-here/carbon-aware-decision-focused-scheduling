@@ -1,0 +1,6 @@
+% R4 P2-2 summary (1,920 schedules per run; makespan, NSGA-II (N) vs CA-HEFT (H), 24 cells, Holm per metric)
+% Run & tie rule & feasible & pooled W/L/T (N) & sig. better / worse & schedules identical to R2 (G/H/N42/N43 of 480)
+R2 & abs $10^{-12}$ & 1920/1920 & 347/133/0 & 13/2 & -- \\
+R4 abs\_repro & abs $10^{-12}$ & 1920/1920 & 347/133/0 & 13/2 & 480/480/480/480 \\
+R4 tiebreak & pairwise rel.\ $10^{-9}$ & 1920/1920 & 347/133/0 & 13/2 & 480/480/480/480 \\
+R4 tiebreak\_and\_domination & pairwise rel.\ $10^{-9}$ + rel.\ domination & 1920/1920 & 347/133/0 & 13/2 & 480/480/480/480 \\

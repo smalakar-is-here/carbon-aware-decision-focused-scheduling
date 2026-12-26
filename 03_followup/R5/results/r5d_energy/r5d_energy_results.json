@@ -1,0 +1,295 @@
+{
+ "experiment": "R5-D2",
+ "smoke_test": false,
+ "lambda_star": 1.0,
+ "seeds": [
+  42,
+  43,
+  44,
+  45,
+  46
+ ],
+ "epochs": 40,
+ "power_query": "nvidia-smi --query-gpu=power.draw --format=csv,noheader,nounits",
+ "poll_interval_s": 0.25,
+ "power_telemetry_available": false,
+ "note": "power.draw returned no numeric sample on this vGPU/MIG slice; all energies below are ESTIMATES = measured busy time x assumed power",
+ "assumed_power_scenarios_w": {
+  "low_50W": 50.0,
+  "mig_1g_share_100W": 100.0,
+  "full_H200_TDP_700W": 700.0
+ },
+ "grid_intensity_gco2_per_kwh_mean_train_csv": 474.28706726172135,
+ "grid_columns": [
+  "NW",
+  "BY",
+  "BB"
+ ],
+ "gpu": "NVIDIA H200-1-18C MIG 1g.18gb",
+ "phases": [
+  {
+   "phase": "lstm_pto_train_5seeds",
+   "seconds": 3.468389422982,
+   "n_power_samples": 14,
+   "n_numeric_samples": 0,
+   "distinct_raw_values": [
+    "[N/A]"
+   ],
+   "measured_energy_wh": null,
+   "mean_power_w": null,
+   "peak_gpu_mem_mb": 107.5
+  },
+  {
+   "phase": "lstm_pto_infer_b256_x200",
+   "seconds": 0.3542711120098829,
+   "n_power_samples": 2,
+   "n_numeric_samples": 0,
+   "distinct_raw_values": [
+    "[N/A]"
+   ],
+   "measured_energy_wh": null,
+   "mean_power_w": null
+  },
+  {
+   "phase": "tcn_pto_train_5seeds",
+   "seconds": 2.946876461035572,
+   "n_power_samples": 12,
+   "n_numeric_samples": 0,
+   "distinct_raw_values": [
+    "[N/A]"
+   ],
+   "measured_energy_wh": null,
+   "mean_power_w": null,
+   "peak_gpu_mem_mb": 240.3
+  },
+  {
+   "phase": "tcn_pto_infer_b256_x200",
+   "seconds": 2.132617049035616,
+   "n_power_samples": 9,
+   "n_numeric_samples": 0,
+   "distinct_raw_values": [
+    "[N/A]"
+   ],
+   "measured_energy_wh": null,
+   "mean_power_w": null
+  },
+  {
+   "phase": "patchtf_pto_train_5seeds",
+   "seconds": 3.7840021490119398,
+   "n_power_samples": 16,
+   "n_numeric_samples": 0,
+   "distinct_raw_values": [
+    "[N/A]"
+   ],
+   "measured_energy_wh": null,
+   "mean_power_w": null,
+   "peak_gpu_mem_mb": 240.3
+  },
+  {
+   "phase": "patchtf_pto_infer_b256_x200",
+   "seconds": 0.8480233339359984,
+   "n_power_samples": 4,
+   "n_numeric_samples": 0,
+   "distinct_raw_values": [
+    "[N/A]"
+   ],
+   "measured_energy_wh": null,
+   "mean_power_w": null
+  },
+  {
+   "phase": "lstm_spo_l1_train_5seeds",
+   "seconds": 6.288744066958316,
+   "n_power_samples": 26,
+   "n_numeric_samples": 0,
+   "distinct_raw_values": [
+    "[N/A]"
+   ],
+   "measured_energy_wh": null,
+   "mean_power_w": null,
+   "peak_gpu_mem_mb": 240.3
+  },
+  {
+   "phase": "lstm_spo_l1_infer_b256_x200",
+   "seconds": 0.3583458249922842,
+   "n_power_samples": 2,
+   "n_numeric_samples": 0,
+   "distinct_raw_values": [
+    "[N/A]"
+   ],
+   "measured_energy_wh": null,
+   "mean_power_w": null
+  }
+ ],
+ "per_model": {
+  "lstm_pto": {
+   "train_seconds_total": 3.468389422982,
+   "train_seconds_per_model": 0.6936778845964,
+   "infer_seconds_per_forecast": 6.919357656443026e-06,
+   "train_measured_wh": null,
+   "infer_measured_wh": null
+  },
+  "tcn_pto": {
+   "train_seconds_total": 2.946876461035572,
+   "train_seconds_per_model": 0.5893752922071144,
+   "infer_seconds_per_forecast": 4.165267673897688e-05,
+   "train_measured_wh": null,
+   "infer_measured_wh": null
+  },
+  "patchtf_pto": {
+   "train_seconds_total": 3.7840021490119398,
+   "train_seconds_per_model": 0.7568004298023879,
+   "infer_seconds_per_forecast": 1.6562955740937467e-05,
+   "train_measured_wh": null,
+   "infer_measured_wh": null
+  },
+  "lstm_spo_l1": {
+   "train_seconds_total": 6.288744066958316,
+   "train_seconds_per_model": 1.2577488133916632,
+   "infer_seconds_per_forecast": 6.9989418943805505e-06,
+   "train_measured_wh": null,
+   "infer_measured_wh": null
+  }
+ },
+ "roi": {
+  "lstm_pto": {
+   "arm": "pto",
+   "schedule_carbon_g_per_workflow": 29.32674242186053,
+   "persistence_carbon_g_per_workflow": 27.69720221457956,
+   "saving_g_per_workflow": -1.6295402072809715,
+   "saving_g_per_1000_workflows": -1629.5402072809716,
+   "train_seconds_per_model": 0.6936778845964,
+   "infer_seconds_per_forecast": 6.919357656443026e-06,
+   "estimates_by_assumed_power": {
+    "low_50W": {
+     "train_wh_est": 0.009634415063838888,
+     "train_gco2e_est": 0.0045694784654102955,
+     "infer_wh_per_forecast_est": 9.610218967281981e-08,
+     "infer_gco2e_per_forecast_est": 4.558002569735139e-08,
+     "net_saving_g_per_workflow": -1.6295402528609972,
+     "break_even_workflows": null
+    },
+    "mig_1g_share_100W": {
+     "train_wh_est": 0.019268830127677775,
+     "train_gco2e_est": 0.009138956930820591,
+     "infer_wh_per_forecast_est": 1.9220437934563962e-07,
+     "infer_gco2e_per_forecast_est": 9.116005139470279e-08,
+     "net_saving_g_per_workflow": -1.6295402984410228,
+     "break_even_workflows": null
+    },
+    "full_H200_TDP_700W": {
+     "train_wh_est": 0.13488181089374446,
+     "train_gco2e_est": 0.06397269851574415,
+     "infer_wh_per_forecast_est": 1.3454306554194772e-06,
+     "infer_gco2e_per_forecast_est": 6.381203597629194e-07,
+     "net_saving_g_per_workflow": -1.6295408454013312,
+     "break_even_workflows": null
+    }
+   }
+  },
+  "tcn_pto": {
+   "arm": "tcn_pto",
+   "schedule_carbon_g_per_workflow": 28.774587243287137,
+   "persistence_carbon_g_per_workflow": 27.69720221457956,
+   "saving_g_per_workflow": -1.0773850287075781,
+   "saving_g_per_1000_workflows": -1077.3850287075782,
+   "train_seconds_per_model": 0.5893752922071144,
+   "infer_seconds_per_forecast": 4.165267673897688e-05,
+   "estimates_by_assumed_power": {
+    "low_50W": {
+     "train_wh_est": 0.008185767947321034,
+     "train_gco2e_est": 0.0038824038730198938,
+     "infer_wh_per_forecast_est": 5.785093991524567e-07,
+     "infer_gco2e_per_forecast_est": 2.743795263073592e-07,
+     "net_saving_g_per_workflow": -1.0773853030871043,
+     "break_even_workflows": null
+    },
+    "mig_1g_share_100W": {
+     "train_wh_est": 0.01637153589464207,
+     "train_gco2e_est": 0.0077648077460397875,
+     "infer_wh_per_forecast_est": 1.1570187983049133e-06,
+     "infer_gco2e_per_forecast_est": 5.487590526147184e-07,
+     "net_saving_g_per_workflow": -1.0773855774666308,
+     "break_even_workflows": null
+    },
+    "full_H200_TDP_700W": {
+     "train_wh_est": 0.11460075126249447,
+     "train_gco2e_est": 0.05435365422227851,
+     "infer_wh_per_forecast_est": 8.099131588134394e-06,
+     "infer_gco2e_per_forecast_est": 3.84131336830303e-06,
+     "net_saving_g_per_workflow": -1.0773888700209464,
+     "break_even_workflows": null
+    }
+   }
+  },
+  "patchtf_pto": {
+   "arm": "patchtf_pto",
+   "schedule_carbon_g_per_workflow": 26.69784603259005,
+   "persistence_carbon_g_per_workflow": 27.69720221457956,
+   "saving_g_per_workflow": 0.9993561819895085,
+   "saving_g_per_1000_workflows": 999.3561819895085,
+   "train_seconds_per_model": 0.7568004298023879,
+   "infer_seconds_per_forecast": 1.6562955740937467e-05,
+   "estimates_by_assumed_power": {
+    "low_50W": {
+     "train_wh_est": 0.010511117080588722,
+     "train_gco2e_est": 0.0049852868937970115,
+     "infer_wh_per_forecast_est": 2.300410519574648e-07,
+     "infer_gco2e_per_forecast_est": 1.0910549588270724e-07,
+     "net_saving_g_per_workflow": 0.9993560728840126,
+     "break_even_workflows": 0.00498849912365081
+    },
+    "mig_1g_share_100W": {
+     "train_wh_est": 0.021022234161177444,
+     "train_gco2e_est": 0.009970573787594023,
+     "infer_wh_per_forecast_est": 4.600821039149296e-07,
+     "infer_gco2e_per_forecast_est": 2.1821099176541448e-07,
+     "net_saving_g_per_workflow": 0.9993559637785168,
+     "break_even_workflows": 0.009976999336548475
+    },
+    "full_H200_TDP_700W": {
+     "train_wh_est": 0.1471556391282421,
+     "train_gco2e_est": 0.06979401651315814,
+     "infer_wh_per_forecast_est": 3.2205747274045074e-06,
+     "infer_gco2e_per_forecast_est": 1.5274769423579015e-06,
+     "net_saving_g_per_workflow": 0.9993546545125661,
+     "break_even_workflows": 0.06983908685270504
+    }
+   }
+  },
+  "lstm_spo_l1": {
+   "arm": "spo_l1",
+   "schedule_carbon_g_per_workflow": 29.290678832305883,
+   "persistence_carbon_g_per_workflow": 27.69720221457956,
+   "saving_g_per_workflow": -1.5934766177263242,
+   "saving_g_per_1000_workflows": -1593.476617726324,
+   "train_seconds_per_model": 1.2577488133916632,
+   "infer_seconds_per_forecast": 6.9989418943805505e-06,
+   "estimates_by_assumed_power": {
+    "low_50W": {
+     "train_wh_est": 0.017468733519328657,
+     "train_gco2e_est": 0.008285194389658917,
+     "infer_wh_per_forecast_est": 9.720752631084098e-08,
+     "infer_gco2e_per_forecast_est": 4.6104272569735385e-08,
+     "net_saving_g_per_workflow": -1.5934766638305968,
+     "break_even_workflows": null
+    },
+    "mig_1g_share_100W": {
+     "train_wh_est": 0.03493746703865731,
+     "train_gco2e_est": 0.016570388779317834,
+     "infer_wh_per_forecast_est": 1.9441505262168196e-07,
+     "infer_gco2e_per_forecast_est": 9.220854513947077e-08,
+     "net_saving_g_per_workflow": -1.5934767099348695,
+     "break_even_workflows": null
+    },
+    "full_H200_TDP_700W": {
+     "train_wh_est": 0.2445622692706012,
+     "train_gco2e_est": 0.11599272145522484,
+     "infer_wh_per_forecast_est": 1.3609053683517736e-06,
+     "infer_gco2e_per_forecast_est": 6.454598159762953e-07,
+     "net_saving_g_per_workflow": -1.5934772631861402,
+     "break_even_workflows": null
+    }
+   }
+  }
+ }
+}

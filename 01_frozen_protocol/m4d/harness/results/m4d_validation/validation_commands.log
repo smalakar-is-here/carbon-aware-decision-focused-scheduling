@@ -1,0 +1,223 @@
+python -m experiments.m4d_moderator --workflow chain --region 0 --deadline low --variability low --seed 42 --output-root results/m4d_validation/grid_seed42
+M4D MODERATOR GRID VALIDATION
+deadline_regime | slack_slots | variability_regime | sigma_g_per_kwh | expected_V_c
+-------------------------------------------------------------------------------------
+low | 30 | low | 0.0 | 0
+low | 30 | medium | 60.0 | 0.0177777777778
+low | 30 | high | 100.0 | 0.0493827160494
+medium | 24 | low | 0.0 | 0
+medium | 24 | medium | 60.0 | 0.0177777777778
+medium | 24 | high | 100.0 | 0.0493827160494
+high | 12 | low | 0.0 | 0
+high | 12 | medium | 60.0 | 0.0177777777778
+high | 12 | high | 100.0 | 0.0493827160494
+validated: 5 workflows x 3 carbon regions x 3 deadline levels x 3 variability levels = 135 cells
+budget lock: population=30 iterations=33 decoder_evaluations=1020
+M4C immutable evidence: SHA256 verified
+output_dir=results/m4d_validation/grid_seed42/chain__region_0__deadline_low__var_low/seed_42
+scenario_id=chain__region_0__deadline_low__var_low T_tight=0.189189189189 V_c=0 mean_CI=220
+CarbonLGMH: truth_carbon=131.5708 truth_energy=0.5991 truth_sla=0.833333333333 truth_makespan=72 nHV=0.287021525276 L_pref=None decoder_evaluations=1020 fingerprint=8e3400789f7a36c3248878eef016f9cda4c20c3f86e43f5c560a7da44218a05b
+Greedy-CA-ST: truth_carbon=111.855 truth_energy=0.50985 truth_sla=0 truth_makespan=7 nHV=0.382469087939 L_pref=None decoder_evaluations=0 fingerprint=587f93496c336933e0298a71cce36c62e3f46465dd2b943a81b5bb76944306fe
+python -m experiments.m4d_moderator --workflow chain --region 0 --deadline low --variability medium --seed 42 --output-root results/m4d_validation/grid_seed42
+M4D MODERATOR GRID VALIDATION
+deadline_regime | slack_slots | variability_regime | sigma_g_per_kwh | expected_V_c
+-------------------------------------------------------------------------------------
+low | 30 | low | 0.0 | 0
+low | 30 | medium | 60.0 | 0.0177777777778
+low | 30 | high | 100.0 | 0.0493827160494
+medium | 24 | low | 0.0 | 0
+medium | 24 | medium | 60.0 | 0.0177777777778
+medium | 24 | high | 100.0 | 0.0493827160494
+high | 12 | low | 0.0 | 0
+high | 12 | medium | 60.0 | 0.0177777777778
+high | 12 | high | 100.0 | 0.0493827160494
+validated: 5 workflows x 3 carbon regions x 3 deadline levels x 3 variability levels = 135 cells
+budget lock: population=30 iterations=33 decoder_evaluations=1020
+M4C immutable evidence: SHA256 verified
+output_dir=results/m4d_validation/grid_seed42/chain__region_0__deadline_low__var_medium/seed_42
+scenario_id=chain__region_0__deadline_low__var_medium T_tight=0.189189189189 V_c=0.0177777777778 mean_CI=220
+CarbonLGMH: truth_carbon=107.092115633 truth_energy=0.50985 truth_sla=0 truth_makespan=8 nHV=0.387022957084 L_pref=None decoder_evaluations=1020 fingerprint=fd485f719ed39951808addef608158adf8911b508076dfbe3b8891e5d9c0681b
+Greedy-CA-ST: truth_carbon=69.0299558882 truth_energy=0.50985 truth_sla=0.333333333333 truth_makespan=67 nHV=0.0247421753391 L_pref=None decoder_evaluations=0 fingerprint=9ada302529c4314fa40e150bdd9ec6cec0571bf6ca89a87ab1dfe6cacbb5bd62
+python -m experiments.m4d_moderator --workflow chain --region 0 --deadline low --variability high --seed 42 --output-root results/m4d_validation/grid_seed42
+M4D MODERATOR GRID VALIDATION
+deadline_regime | slack_slots | variability_regime | sigma_g_per_kwh | expected_V_c
+-------------------------------------------------------------------------------------
+low | 30 | low | 0.0 | 0
+low | 30 | medium | 60.0 | 0.0177777777778
+low | 30 | high | 100.0 | 0.0493827160494
+medium | 24 | low | 0.0 | 0
+medium | 24 | medium | 60.0 | 0.0177777777778
+medium | 24 | high | 100.0 | 0.0493827160494
+high | 12 | low | 0.0 | 0
+high | 12 | medium | 60.0 | 0.0177777777778
+high | 12 | high | 100.0 | 0.0493827160494
+validated: 5 workflows x 3 carbon regions x 3 deadline levels x 3 variability levels = 135 cells
+budget lock: population=30 iterations=33 decoder_evaluations=1020
+M4C immutable evidence: SHA256 verified
+output_dir=results/m4d_validation/grid_seed42/chain__region_0__deadline_low__var_high/seed_42
+scenario_id=chain__region_0__deadline_low__var_high T_tight=0.189189189189 V_c=0.0493827160494 mean_CI=220
+CarbonLGMH: truth_carbon=59.475356321 truth_energy=0.50985 truth_sla=0 truth_makespan=15 nHV=0.43059059832 L_pref=None decoder_evaluations=1020 fingerprint=32653b531df4af4588e3cfb46b229f61548b000d91902127bae962f7643117a2
+Greedy-CA-ST: truth_carbon=40.4799264803 truth_energy=0.50985 truth_sla=0.333333333333 truth_makespan=67 nHV=0.0263688078483 L_pref=None decoder_evaluations=0 fingerprint=7e7454dc71607f45def5896bfd3b5a270ce43c00c0ccd1764fe9230c1a91cd66
+python -m experiments.m4d_moderator --workflow chain --region 0 --deadline medium --variability low --seed 42 --output-root results/m4d_validation/grid_seed42
+M4D MODERATOR GRID VALIDATION
+deadline_regime | slack_slots | variability_regime | sigma_g_per_kwh | expected_V_c
+-------------------------------------------------------------------------------------
+low | 30 | low | 0.0 | 0
+low | 30 | medium | 60.0 | 0.0177777777778
+low | 30 | high | 100.0 | 0.0493827160494
+medium | 24 | low | 0.0 | 0
+medium | 24 | medium | 60.0 | 0.0177777777778
+medium | 24 | high | 100.0 | 0.0493827160494
+high | 12 | low | 0.0 | 0
+high | 12 | medium | 60.0 | 0.0177777777778
+high | 12 | high | 100.0 | 0.0493827160494
+validated: 5 workflows x 3 carbon regions x 3 deadline levels x 3 variability levels = 135 cells
+budget lock: population=30 iterations=33 decoder_evaluations=1020
+M4C immutable evidence: SHA256 verified
+output_dir=results/m4d_validation/grid_seed42/chain__region_0__deadline_medium__var_low/seed_42
+scenario_id=chain__region_0__deadline_medium__var_low T_tight=0.225806451613 V_c=0 mean_CI=220
+CarbonLGMH: truth_carbon=131.5708 truth_energy=0.5991 truth_sla=0.833333333333 truth_makespan=72 nHV=0.287021525276 L_pref=None decoder_evaluations=1020 fingerprint=3e6381cee2f4ad7aa20b465a53561d6fdb4995c1072b361c86e710ae8d555798
+Greedy-CA-ST: truth_carbon=111.855 truth_energy=0.50985 truth_sla=0 truth_makespan=7 nHV=0.382469087939 L_pref=None decoder_evaluations=0 fingerprint=7d7329fdb3fd00cdc4a7227d10bea10fb59ef2dbd8c1dc374233815160742948
+python -m experiments.m4d_moderator --workflow chain --region 0 --deadline medium --variability medium --seed 42 --output-root results/m4d_validation/grid_seed42
+M4D MODERATOR GRID VALIDATION
+deadline_regime | slack_slots | variability_regime | sigma_g_per_kwh | expected_V_c
+-------------------------------------------------------------------------------------
+low | 30 | low | 0.0 | 0
+low | 30 | medium | 60.0 | 0.0177777777778
+low | 30 | high | 100.0 | 0.0493827160494
+medium | 24 | low | 0.0 | 0
+medium | 24 | medium | 60.0 | 0.0177777777778
+medium | 24 | high | 100.0 | 0.0493827160494
+high | 12 | low | 0.0 | 0
+high | 12 | medium | 60.0 | 0.0177777777778
+high | 12 | high | 100.0 | 0.0493827160494
+validated: 5 workflows x 3 carbon regions x 3 deadline levels x 3 variability levels = 135 cells
+budget lock: population=30 iterations=33 decoder_evaluations=1020
+M4C immutable evidence: SHA256 verified
+output_dir=results/m4d_validation/grid_seed42/chain__region_0__deadline_medium__var_medium/seed_42
+scenario_id=chain__region_0__deadline_medium__var_medium T_tight=0.225806451613 V_c=0.0177777777778 mean_CI=220
+CarbonLGMH: truth_carbon=105.724232881 truth_energy=0.52346 truth_sla=0 truth_makespan=8 nHV=0.379720161339 L_pref=None decoder_evaluations=1020 fingerprint=413560a369cb94c4a092f01273d33276e3dd7287e595bf4d3fdf2695ebc5d22c
+Greedy-CA-ST: truth_carbon=72.1204549219 truth_energy=0.50985 truth_sla=0.5 truth_makespan=67 nHV=0.018515332491 L_pref=None decoder_evaluations=0 fingerprint=c700866d94752a80d70e275ec3ca7e03261347759aeb3efd3eba703521871127
+python -m experiments.m4d_moderator --workflow chain --region 0 --deadline medium --variability high --seed 42 --output-root results/m4d_validation/grid_seed42
+M4D MODERATOR GRID VALIDATION
+deadline_regime | slack_slots | variability_regime | sigma_g_per_kwh | expected_V_c
+-------------------------------------------------------------------------------------
+low | 30 | low | 0.0 | 0
+low | 30 | medium | 60.0 | 0.0177777777778
+low | 30 | high | 100.0 | 0.0493827160494
+medium | 24 | low | 0.0 | 0
+medium | 24 | medium | 60.0 | 0.0177777777778
+medium | 24 | high | 100.0 | 0.0493827160494
+high | 12 | low | 0.0 | 0
+high | 12 | medium | 60.0 | 0.0177777777778
+high | 12 | high | 100.0 | 0.0493827160494
+validated: 5 workflows x 3 carbon regions x 3 deadline levels x 3 variability levels = 135 cells
+budget lock: population=30 iterations=33 decoder_evaluations=1020
+M4C immutable evidence: SHA256 verified
+output_dir=results/m4d_validation/grid_seed42/chain__region_0__deadline_medium__var_high/seed_42
+scenario_id=chain__region_0__deadline_medium__var_high T_tight=0.225806451613 V_c=0.0493827160494 mean_CI=220
+CarbonLGMH: truth_carbon=86.3806120887 truth_energy=0.6841 truth_sla=0.333333333333 truth_makespan=36 nHV=0.385278852818 L_pref=None decoder_evaluations=1020 fingerprint=3873b40b4311959bf6ca23b3d2d53f8879a36be86475651c052a1f51e22a540b
+Greedy-CA-ST: truth_carbon=45.6307582031 truth_energy=0.50985 truth_sla=0.5 truth_makespan=67 nHV=0.0196528426048 L_pref=None decoder_evaluations=0 fingerprint=a4d65c7762d3d8202dcd055f5f2cd529b5a0fa9353e5368082c4c6055932e74c
+python -m experiments.m4d_moderator --workflow chain --region 0 --deadline high --variability low --seed 42 --output-root results/m4d_validation/grid_seed42
+M4D MODERATOR GRID VALIDATION
+deadline_regime | slack_slots | variability_regime | sigma_g_per_kwh | expected_V_c
+-------------------------------------------------------------------------------------
+low | 30 | low | 0.0 | 0
+low | 30 | medium | 60.0 | 0.0177777777778
+low | 30 | high | 100.0 | 0.0493827160494
+medium | 24 | low | 0.0 | 0
+medium | 24 | medium | 60.0 | 0.0177777777778
+medium | 24 | high | 100.0 | 0.0493827160494
+high | 12 | low | 0.0 | 0
+high | 12 | medium | 60.0 | 0.0177777777778
+high | 12 | high | 100.0 | 0.0493827160494
+validated: 5 workflows x 3 carbon regions x 3 deadline levels x 3 variability levels = 135 cells
+budget lock: population=30 iterations=33 decoder_evaluations=1020
+M4C immutable evidence: SHA256 verified
+output_dir=results/m4d_validation/grid_seed42/chain__region_0__deadline_high__var_low/seed_42
+scenario_id=chain__region_0__deadline_high__var_low T_tight=0.368421052632 V_c=0 mean_CI=220
+CarbonLGMH: truth_carbon=125.2708 truth_energy=0.5761 truth_sla=0 truth_makespan=8 nHV=0.324143984154 L_pref=None decoder_evaluations=1020 fingerprint=2b2ff1d49a317a90da16d3a2b1b098757c4141f64b5238779a72522dbe147692
+Greedy-CA-ST: truth_carbon=111.855 truth_energy=0.50985 truth_sla=0 truth_makespan=7 nHV=0.382469087939 L_pref=None decoder_evaluations=0 fingerprint=2d336390412cb516165785aab5ac60c030d7f76bea28f608ac2baa26c002e1eb
+python -m experiments.m4d_moderator --workflow chain --region 0 --deadline high --variability medium --seed 42 --output-root results/m4d_validation/grid_seed42
+M4D MODERATOR GRID VALIDATION
+deadline_regime | slack_slots | variability_regime | sigma_g_per_kwh | expected_V_c
+-------------------------------------------------------------------------------------
+low | 30 | low | 0.0 | 0
+low | 30 | medium | 60.0 | 0.0177777777778
+low | 30 | high | 100.0 | 0.0493827160494
+medium | 24 | low | 0.0 | 0
+medium | 24 | medium | 60.0 | 0.0177777777778
+medium | 24 | high | 100.0 | 0.0493827160494
+high | 12 | low | 0.0 | 0
+high | 12 | medium | 60.0 | 0.0177777777778
+high | 12 | high | 100.0 | 0.0493827160494
+validated: 5 workflows x 3 carbon regions x 3 deadline levels x 3 variability levels = 135 cells
+budget lock: population=30 iterations=33 decoder_evaluations=1020
+M4C immutable evidence: SHA256 verified
+output_dir=results/m4d_validation/grid_seed42/chain__region_0__deadline_high__var_medium/seed_42
+scenario_id=chain__region_0__deadline_high__var_medium T_tight=0.368421052632 V_c=0.0177777777778 mean_CI=220
+CarbonLGMH: truth_carbon=107.659823126 truth_energy=0.73337 truth_sla=0.333333333333 truth_makespan=50 nHV=0.382750371129 L_pref=None decoder_evaluations=1020 fingerprint=bc1f49918434d199272839d952bbd10beab8c7f66b45e19caf3129a855af02f6
+Greedy-CA-ST: truth_carbon=69.5339140377 truth_energy=0.50985 truth_sla=0.833333333333 truth_makespan=67 nHV=0.0064522832917 L_pref=None decoder_evaluations=0 fingerprint=49cfbe03eadc60acf34914108626cfbb4c783d0e5c87e75430b0606f66d5c50f
+python -m experiments.m4d_moderator --workflow chain --region 0 --deadline high --variability high --seed 42 --output-root results/m4d_validation/grid_seed42
+M4D MODERATOR GRID VALIDATION
+deadline_regime | slack_slots | variability_regime | sigma_g_per_kwh | expected_V_c
+-------------------------------------------------------------------------------------
+low | 30 | low | 0.0 | 0
+low | 30 | medium | 60.0 | 0.0177777777778
+low | 30 | high | 100.0 | 0.0493827160494
+medium | 24 | low | 0.0 | 0
+medium | 24 | medium | 60.0 | 0.0177777777778
+medium | 24 | high | 100.0 | 0.0493827160494
+high | 12 | low | 0.0 | 0
+high | 12 | medium | 60.0 | 0.0177777777778
+high | 12 | high | 100.0 | 0.0493827160494
+validated: 5 workflows x 3 carbon regions x 3 deadline levels x 3 variability levels = 135 cells
+budget lock: population=30 iterations=33 decoder_evaluations=1020
+M4C immutable evidence: SHA256 verified
+output_dir=results/m4d_validation/grid_seed42/chain__region_0__deadline_high__var_high/seed_42
+scenario_id=chain__region_0__deadline_high__var_high T_tight=0.368421052632 V_c=0.0493827160494 mean_CI=220
+CarbonLGMH: truth_carbon=77.9034968544 truth_energy=0.5882 truth_sla=0 truth_makespan=12 nHV=0.414235283347 L_pref=None decoder_evaluations=1020 fingerprint=ec23677703923057f46da12b038cf8419174ddc3263cac8e715328231e8bd62c
+Greedy-CA-ST: truth_carbon=41.7532604913 truth_energy=0.53097 truth_sla=0.833333333333 truth_makespan=69 nHV=0.00431004141625 L_pref=None decoder_evaluations=0 fingerprint=0c722e8e95f5cd5167f6f7b5f60fd64f9a3427900ddd077d8eb69801f2e736ea
+python -m experiments.m4d_moderator --workflow chain --region 0 --deadline medium --variability medium --seed 42 --output-root results/m4d_validation/repro_seed42_repeat
+M4D MODERATOR GRID VALIDATION
+deadline_regime | slack_slots | variability_regime | sigma_g_per_kwh | expected_V_c
+-------------------------------------------------------------------------------------
+low | 30 | low | 0.0 | 0
+low | 30 | medium | 60.0 | 0.0177777777778
+low | 30 | high | 100.0 | 0.0493827160494
+medium | 24 | low | 0.0 | 0
+medium | 24 | medium | 60.0 | 0.0177777777778
+medium | 24 | high | 100.0 | 0.0493827160494
+high | 12 | low | 0.0 | 0
+high | 12 | medium | 60.0 | 0.0177777777778
+high | 12 | high | 100.0 | 0.0493827160494
+validated: 5 workflows x 3 carbon regions x 3 deadline levels x 3 variability levels = 135 cells
+budget lock: population=30 iterations=33 decoder_evaluations=1020
+M4C immutable evidence: SHA256 verified
+output_dir=results/m4d_validation/repro_seed42_repeat/chain__region_0__deadline_medium__var_medium/seed_42
+scenario_id=chain__region_0__deadline_medium__var_medium T_tight=0.225806451613 V_c=0.0177777777778 mean_CI=220
+CarbonLGMH: truth_carbon=105.724232881 truth_energy=0.52346 truth_sla=0 truth_makespan=8 nHV=0.379720161339 L_pref=None decoder_evaluations=1020 fingerprint=413560a369cb94c4a092f01273d33276e3dd7287e595bf4d3fdf2695ebc5d22c
+Greedy-CA-ST: truth_carbon=72.1204549219 truth_energy=0.50985 truth_sla=0.5 truth_makespan=67 nHV=0.018515332491 L_pref=None decoder_evaluations=0 fingerprint=c700866d94752a80d70e275ec3ca7e03261347759aeb3efd3eba703521871127
+python -m experiments.m4d_moderator --workflow chain --region 0 --deadline medium --variability medium --seed 43 --output-root results/m4d_validation/seed43_selected
+M4D MODERATOR GRID VALIDATION
+deadline_regime | slack_slots | variability_regime | sigma_g_per_kwh | expected_V_c
+-------------------------------------------------------------------------------------
+low | 30 | low | 0.0 | 0
+low | 30 | medium | 60.0 | 0.0177777777778
+low | 30 | high | 100.0 | 0.0493827160494
+medium | 24 | low | 0.0 | 0
+medium | 24 | medium | 60.0 | 0.0177777777778
+medium | 24 | high | 100.0 | 0.0493827160494
+high | 12 | low | 0.0 | 0
+high | 12 | medium | 60.0 | 0.0177777777778
+high | 12 | high | 100.0 | 0.0493827160494
+validated: 5 workflows x 3 carbon regions x 3 deadline levels x 3 variability levels = 135 cells
+budget lock: population=30 iterations=33 decoder_evaluations=1020
+M4C immutable evidence: SHA256 verified
+output_dir=results/m4d_validation/seed43_selected/chain__region_0__deadline_medium__var_medium/seed_43
+scenario_id=chain__region_0__deadline_medium__var_medium T_tight=0.225806451613 V_c=0.0177777777778 mean_CI=220
+CarbonLGMH: truth_carbon=112.000815788 truth_energy=0.56965 truth_sla=0 truth_makespan=8 nHV=0.382128791949 L_pref=None decoder_evaluations=1020 fingerprint=9149af616a34a77165d6c51cf4db5f8d00ca28eb5b72bf6b67195bcb3b2decf2
+Greedy-CA-ST: truth_carbon=72.1204549219 truth_energy=0.50985 truth_sla=0.5 truth_makespan=67 nHV=0.018515332491 L_pref=None decoder_evaluations=0 fingerprint=9233f5f94597bea3084469d51f36c8dc98b7bd5262d8924b91c5282405ad0934
+paired_rows=9
+model_fit_performed=false
+p_values_computed=false

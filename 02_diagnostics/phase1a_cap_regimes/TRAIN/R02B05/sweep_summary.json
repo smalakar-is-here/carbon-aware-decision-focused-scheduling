@@ -1,0 +1,1058 @@
+{
+ "split": "TRAIN",
+ "rmse_by_source": {
+  "truth": 0.0,
+  "truth_noisy": 115.49958622844021,
+  "truth_shuffled": 144.02179918674258,
+  "pto_mean": 108.68862179161059,
+  "pto_noisy": 161.87290387457537,
+  "untrained_mean": 266.4324029949342,
+  "untrained_noisy": 300.4874299187515,
+  "climatology": 152.4374804741858
+ },
+ "variants": [
+  {
+   "name": "R02B05",
+   "regions": [
+    0,
+    2
+   ],
+   "slack": 24,
+   "budget_frac": 0.05
+  }
+ ],
+ "rows": [
+  {
+   "variant": "R02B05",
+   "source": "truth",
+   "method": "RQ1_PARETO_DFL_HV",
+   "mean_Q": 0.9987853381770346,
+   "fallbacks": 56,
+   "minus_truth": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n_pairs": 4,
+   "minus_truth_incl_fallback": 0.0,
+   "ci95_incl_fallback": [
+    0.0,
+    0.0
+   ],
+   "per_family": {
+    "chain": 0.9982332652330516,
+    "diamond": 0.998463909154534,
+    "fork_join": 0.9972295164975877,
+    "mixed": 1.0,
+    "wide": 1.0
+   }
+  },
+  {
+   "variant": "R02B05",
+   "source": "truth",
+   "method": "RQ1_SINGLE_OBJECTIVE_DFL_FIXED_RHO",
+   "mean_Q": 0.9584327101104431,
+   "fallbacks": 57,
+   "minus_truth": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n_pairs": 3,
+   "minus_truth_incl_fallback": 0.0,
+   "ci95_incl_fallback": [
+    0.0,
+    0.0
+   ],
+   "per_family": {
+    "chain": 0.8449946625207468,
+    "diamond": 1.0,
+    "fork_join": 0.9471688880314684,
+    "mixed": 1.0,
+    "wide": 1.0
+   }
+  },
+  {
+   "variant": "R02B05",
+   "source": "truth",
+   "method": "RQ2_PREFERENCE_AWARE_PARETO_DFL",
+   "mean_Q": 0.9788117772412107,
+   "fallbacks": 57,
+   "minus_truth": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n_pairs": 3,
+   "minus_truth_incl_fallback": 0.0,
+   "ci95_incl_fallback": [
+    0.0,
+    0.0
+   ],
+   "per_family": {
+    "chain": 0.9226090283995889,
+    "diamond": 1.0,
+    "fork_join": 0.9714498578064648,
+    "mixed": 1.0,
+    "wide": 1.0
+   }
+  },
+  {
+   "variant": "R02B05",
+   "source": "truth",
+   "method": "RQ2_PARETO_DFL_FIXED_RHO",
+   "mean_Q": 0.9787626332282855,
+   "fallbacks": 57,
+   "minus_truth": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n_pairs": 3,
+   "minus_truth_incl_fallback": 0.0,
+   "ci95_incl_fallback": [
+    0.0,
+    0.0
+   ],
+   "per_family": {
+    "chain": 0.9216139638768993,
+    "diamond": 1.0,
+    "fork_join": 0.972199202264528,
+    "mixed": 1.0,
+    "wide": 1.0
+   }
+  },
+  {
+   "variant": "R02B05",
+   "source": "pto_mean",
+   "method": "RQ1_PARETO_DFL_HV",
+   "mean_Q": 0.9994236456409846,
+   "fallbacks": 57,
+   "minus_truth": NaN,
+   "ci95": [
+    NaN,
+    NaN
+   ],
+   "n_pairs": 0,
+   "minus_truth_incl_fallback": 0.0006383074639499793,
+   "ci95_incl_fallback": [
+    -0.0011368843973925422,
+    0.002433372773429582
+   ],
+   "per_family": {
+    "chain": 0.9971182282049232,
+    "diamond": 1.0,
+    "fork_join": 1.0,
+    "mixed": 1.0,
+    "wide": 1.0
+   }
+  },
+  {
+   "variant": "R02B05",
+   "source": "pto_mean",
+   "method": "RQ1_SINGLE_OBJECTIVE_DFL_FIXED_RHO",
+   "mean_Q": 0.9871123138869009,
+   "fallbacks": 57,
+   "minus_truth": NaN,
+   "ci95": [
+    NaN,
+    NaN
+   ],
+   "n_pairs": 0,
+   "minus_truth_incl_fallback": 0.028679603776457965,
+   "ci95_incl_fallback": [
+    -0.02237410344952674,
+    0.08723462378481442
+   ],
+   "per_family": {
+    "chain": 0.9355615694345051,
+    "diamond": 1.0,
+    "fork_join": 1.0,
+    "mixed": 1.0,
+    "wide": 1.0
+   }
+  },
+  {
+   "variant": "R02B05",
+   "source": "pto_mean",
+   "method": "RQ2_PREFERENCE_AWARE_PARETO_DFL",
+   "mean_Q": 0.9936340829041781,
+   "fallbacks": 57,
+   "minus_truth": NaN,
+   "ci95": [
+    NaN,
+    NaN
+   ],
+   "n_pairs": 0,
+   "minus_truth_incl_fallback": 0.0148223056629674,
+   "ci95_incl_fallback": [
+    -0.010815581072838648,
+    0.04391020006803177
+   ],
+   "per_family": {
+    "chain": 0.9681704145208906,
+    "diamond": 1.0,
+    "fork_join": 1.0,
+    "mixed": 1.0,
+    "wide": 1.0
+   }
+  },
+  {
+   "variant": "R02B05",
+   "source": "pto_mean",
+   "method": "RQ2_PARETO_DFL_FIXED_RHO",
+   "mean_Q": 0.9932679797639428,
+   "fallbacks": 57,
+   "minus_truth": NaN,
+   "ci95": [
+    NaN,
+    NaN
+   ],
+   "n_pairs": 0,
+   "minus_truth_incl_fallback": 0.014505346535657371,
+   "ci95_incl_fallback": [
+    -0.012726572708911317,
+    0.04438406199559488
+   ],
+   "per_family": {
+    "chain": 0.9663398988197142,
+    "diamond": 1.0,
+    "fork_join": 1.0,
+    "mixed": 1.0,
+    "wide": 1.0
+   }
+  },
+  {
+   "variant": "R02B05",
+   "source": "pto_noisy",
+   "method": "RQ1_PARETO_DFL_HV",
+   "mean_Q": 0.9966556746669103,
+   "fallbacks": 53,
+   "minus_truth": NaN,
+   "ci95": [
+    NaN,
+    NaN
+   ],
+   "n_pairs": 0,
+   "minus_truth_incl_fallback": -0.002129663510124341,
+   "ci95_incl_fallback": [
+    -0.009599274269226112,
+    0.0023228552239302146
+   ],
+   "per_family": {
+    "chain": 1.0,
+    "diamond": 0.9832783733345516,
+    "fork_join": 1.0,
+    "mixed": 1.0,
+    "wide": 1.0
+   }
+  },
+  {
+   "variant": "R02B05",
+   "source": "pto_noisy",
+   "method": "RQ1_SINGLE_OBJECTIVE_DFL_FIXED_RHO",
+   "mean_Q": 0.9834064470643696,
+   "fallbacks": 53,
+   "minus_truth": NaN,
+   "ci95": [
+    NaN,
+    NaN
+   ],
+   "n_pairs": 0,
+   "minus_truth_incl_fallback": 0.024973736953926552,
+   "ci95_incl_fallback": [
+    -0.033187105871260815,
+    0.08313457977911391
+   ],
+   "per_family": {
+    "chain": 1.0,
+    "diamond": 0.917032235321848,
+    "fork_join": 1.0,
+    "mixed": 1.0,
+    "wide": 1.0
+   }
+  },
+  {
+   "variant": "R02B05",
+   "source": "pto_noisy",
+   "method": "RQ2_PREFERENCE_AWARE_PARETO_DFL",
+   "mean_Q": 0.9900084378165187,
+   "fallbacks": 53,
+   "minus_truth": NaN,
+   "ci95": [
+    NaN,
+    NaN
+   ],
+   "n_pairs": 0,
+   "minus_truth_incl_fallback": 0.011196660575308033,
+   "ci95_incl_fallback": [
+    -0.021692516335816748,
+    0.042157196598704774
+   ],
+   "per_family": {
+    "chain": 1.0,
+    "diamond": 0.9500421890825937,
+    "fork_join": 1.0,
+    "mixed": 1.0,
+    "wide": 1.0
+   }
+  },
+  {
+   "variant": "R02B05",
+   "source": "pto_noisy",
+   "method": "RQ2_PARETO_DFL_FIXED_RHO",
+   "mean_Q": 0.99003106086564,
+   "fallbacks": 53,
+   "minus_truth": NaN,
+   "ci95": [
+    NaN,
+    NaN
+   ],
+   "n_pairs": 0,
+   "minus_truth_incl_fallback": 0.011268427637354502,
+   "ci95_incl_fallback": [
+    -0.019937878268720077,
+    0.04321296476952885
+   ],
+   "per_family": {
+    "chain": 1.0,
+    "diamond": 0.9501553043281997,
+    "fork_join": 1.0,
+    "mixed": 1.0,
+    "wide": 1.0
+   }
+  },
+  {
+   "variant": "R02B05",
+   "source": "climatology",
+   "method": "RQ1_PARETO_DFL_HV",
+   "mean_Q": 1.0,
+   "fallbacks": 51,
+   "minus_truth": NaN,
+   "ci95": [
+    NaN,
+    NaN
+   ],
+   "n_pairs": 0,
+   "minus_truth_incl_fallback": 0.0012146618229653295,
+   "ci95_incl_fallback": [
+    0.00012648356094969171,
+    0.0027504683634629657
+   ],
+   "per_family": {
+    "chain": 1.0,
+    "diamond": 1.0,
+    "fork_join": 1.0,
+    "mixed": 1.0,
+    "wide": 1.0
+   }
+  },
+  {
+   "variant": "R02B05",
+   "source": "climatology",
+   "method": "RQ1_SINGLE_OBJECTIVE_DFL_FIXED_RHO",
+   "mean_Q": 1.0,
+   "fallbacks": 52,
+   "minus_truth": NaN,
+   "ci95": [
+    NaN,
+    NaN
+   ],
+   "n_pairs": 0,
+   "minus_truth_incl_fallback": 0.041567289889556956,
+   "ci95_incl_fallback": [
+    0.0,
+    0.09370080217282026
+   ],
+   "per_family": {
+    "chain": 1.0,
+    "diamond": 1.0,
+    "fork_join": 1.0,
+    "mixed": 1.0,
+    "wide": 1.0
+   }
+  },
+  {
+   "variant": "R02B05",
+   "source": "climatology",
+   "method": "RQ2_PREFERENCE_AWARE_PARETO_DFL",
+   "mean_Q": 1.0,
+   "fallbacks": 51,
+   "minus_truth": NaN,
+   "ci95": [
+    NaN,
+    NaN
+   ],
+   "n_pairs": 0,
+   "minus_truth_incl_fallback": 0.02118822275878928,
+   "ci95_incl_fallback": [
+    0.0,
+    0.047000327847113846
+   ],
+   "per_family": {
+    "chain": 1.0,
+    "diamond": 1.0,
+    "fork_join": 1.0,
+    "mixed": 1.0,
+    "wide": 1.0
+   }
+  },
+  {
+   "variant": "R02B05",
+   "source": "climatology",
+   "method": "RQ2_PARETO_DFL_FIXED_RHO",
+   "mean_Q": 1.0,
+   "fallbacks": 51,
+   "minus_truth": NaN,
+   "ci95": [
+    NaN,
+    NaN
+   ],
+   "n_pairs": 0,
+   "minus_truth_incl_fallback": 0.021237366771714544,
+   "ci95_incl_fallback": [
+    0.0,
+    0.04803489309052347
+   ],
+   "per_family": {
+    "chain": 1.0,
+    "diamond": 1.0,
+    "fork_join": 1.0,
+    "mixed": 1.0,
+    "wide": 1.0
+   }
+  }
+ ],
+ "windows": [
+  0,
+  369,
+  738,
+  1108,
+  1477,
+  1846,
+  2216,
+  2585,
+  2954,
+  3324,
+  3693,
+  4062,
+  4432,
+  4801,
+  5170,
+  5540,
+  5909,
+  6279,
+  6648,
+  7017,
+  7387,
+  7756,
+  8125,
+  8495,
+  8864,
+  9233,
+  9603,
+  9972,
+  10341,
+  10711,
+  11080,
+  11450,
+  11819,
+  12188,
+  12558,
+  12927,
+  13296,
+  13666,
+  14035,
+  14404,
+  14774,
+  15143,
+  15512,
+  15882,
+  16251,
+  16621,
+  16990,
+  17359,
+  17729,
+  18098,
+  18467,
+  18837,
+  19206,
+  19575,
+  19945,
+  20314,
+  20683,
+  21053,
+  21422,
+  21792
+ ],
+ "windows_by_variant": {
+  "R02B05": [
+   0,
+   369,
+   738,
+   1108,
+   1477,
+   1846,
+   2216,
+   2585,
+   2954,
+   3324,
+   3693,
+   4062,
+   4432,
+   4801,
+   5170,
+   5540,
+   5909,
+   6279,
+   6648,
+   7017,
+   7387,
+   7756,
+   8125,
+   8495,
+   8864,
+   9233,
+   9603,
+   9972,
+   10341,
+   10711,
+   11080,
+   11450,
+   11819,
+   12188,
+   12558,
+   12927,
+   13296,
+   13666,
+   14035,
+   14404,
+   14774,
+   15143,
+   15512,
+   15882,
+   16251,
+   16621,
+   16990,
+   17359,
+   17729,
+   18098,
+   18467,
+   18837,
+   19206,
+   19575,
+   19945,
+   20314,
+   20683,
+   21053,
+   21422,
+   21792
+  ]
+ },
+ "rmse_by_variant": {
+  "R02B05": {
+   "truth": 0.0,
+   "truth_noisy": 115.49958622844021,
+   "truth_shuffled": 144.02179918674258,
+   "pto_mean": 108.68862179161059,
+   "pto_noisy": 161.87290387457537,
+   "untrained_mean": 266.4324029949342,
+   "untrained_noisy": 300.4874299187515,
+   "climatology": 152.4374804741858
+  }
+ },
+ "budgets": {
+  "R02B05": [
+   {
+    "L": 209.247651592963,
+    "U1": 1130.4084377104537,
+    "status": "OPTIMAL",
+    "relative_gap": 6.297589189095821e-15,
+    "B": 255.30569089883753,
+    "window": 0
+   },
+   {
+    "L": 422.44362799686405,
+    "U1": 1316.9765808844415,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 467.17027564124294,
+    "window": 369
+   },
+   {
+    "L": 239.10392648528386,
+    "U1": 1484.4547217008812,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 301.37146624606373,
+    "window": 738
+   },
+   {
+    "L": 255.34908859433693,
+    "U1": 1711.4749833299613,
+    "status": "OPTIMAL",
+    "relative_gap": 1.8603149741230555e-16,
+    "B": 328.1553833311182,
+    "window": 1108
+   },
+   {
+    "L": 407.8858250105908,
+    "U1": 1504.3516429567458,
+    "status": "OPTIMAL",
+    "relative_gap": 4.094689564414002e-16,
+    "B": 462.70911590789854,
+    "window": 1477
+   },
+   {
+    "L": 178.04842208890682,
+    "U1": 1130.4084377104537,
+    "status": "OPTIMAL",
+    "relative_gap": 1.762168768547163e-16,
+    "B": 225.66642286998416,
+    "window": 1846
+   },
+   {
+    "L": 170.1338746223848,
+    "U1": 1316.9765808844415,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 227.47600993548764,
+    "window": 2216
+   },
+   {
+    "L": 195.45476253135553,
+    "U1": 1484.4547217008812,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 259.9047604898318,
+    "window": 2585
+   },
+   {
+    "L": 381.2701173847969,
+    "U1": 1711.4749833299613,
+    "status": "OPTIMAL",
+    "relative_gap": 7.836798335914565e-14,
+    "B": 447.7803606820551,
+    "window": 2954
+   },
+   {
+    "L": 286.0696116111058,
+    "U1": 1504.3516429567458,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 346.9837131783878,
+    "window": 3324
+   },
+   {
+    "L": 145.30933121438466,
+    "U1": 1130.4084377104537,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 194.56428653918812,
+    "window": 3693
+   },
+   {
+    "L": 245.23979739792614,
+    "U1": 1316.9765808844415,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 298.8266365722519,
+    "window": 4062
+   },
+   {
+    "L": 173.05224645931364,
+    "U1": 1484.4547217008812,
+    "status": "OPTIMAL",
+    "relative_gap": 1.0714020334098886e-15,
+    "B": 238.62237022139203,
+    "window": 4432
+   },
+   {
+    "L": 545.6783780613061,
+    "U1": 1711.4749833299613,
+    "status": "OPTIMAL",
+    "relative_gap": 1.7410612266823254e-16,
+    "B": 603.968208324739,
+    "window": 4801
+   },
+   {
+    "L": 456.19421953537557,
+    "U1": 1504.3516429567458,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 508.6020907064441,
+    "window": 5170
+   },
+   {
+    "L": 231.94345725094567,
+    "U1": 1130.4084377104537,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 276.86670627392107,
+    "window": 5540
+   },
+   {
+    "L": 313.66026160382285,
+    "U1": 1316.9765808844415,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 363.82607756785376,
+    "window": 5909
+   },
+   {
+    "L": 459.1882870990605,
+    "U1": 1484.4547217008812,
+    "status": "OPTIMAL",
+    "relative_gap": 1.0767320447942797e-15,
+    "B": 510.45160882915155,
+    "window": 6279
+   },
+   {
+    "L": 457.7659878852797,
+    "U1": 1711.4749833299613,
+    "status": "OPTIMAL",
+    "relative_gap": 2.6980538940245445e-15,
+    "B": 520.4514376575138,
+    "window": 6648
+   },
+   {
+    "L": 362.22378180932793,
+    "U1": 1504.3516429567458,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 419.3301748666988,
+    "window": 7017
+   },
+   {
+    "L": 451.63937549794,
+    "U1": 1130.4084377104537,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 485.5778286085657,
+    "window": 7387
+   },
+   {
+    "L": 259.55228473805903,
+    "U1": 1316.9765808844415,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 312.42349954537815,
+    "window": 7756
+   },
+   {
+    "L": 491.0182189757185,
+    "U1": 1484.4547217008812,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 540.6900441119767,
+    "window": 8125
+   },
+   {
+    "L": 314.43953085557825,
+    "U1": 1711.4749833299613,
+    "status": "OPTIMAL",
+    "relative_gap": 4.532156613847326e-16,
+    "B": 384.2913034792974,
+    "window": 8495
+   },
+   {
+    "L": 658.485536736911,
+    "U1": 1504.3516429567458,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 700.7788420479027,
+    "window": 8864
+   },
+   {
+    "L": 200.58794493839395,
+    "U1": 1130.4084377104537,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 247.07896957699694,
+    "window": 9233
+   },
+   {
+    "L": 248.4510427111715,
+    "U1": 1316.9765808844415,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 301.877319619835,
+    "window": 9603
+   },
+   {
+    "L": 306.5206372828485,
+    "U1": 1484.4547217008812,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 365.41734150375015,
+    "window": 9972
+   },
+   {
+    "L": 600.8223865918214,
+    "U1": 1711.4749833299613,
+    "status": "OPTIMAL",
+    "relative_gap": 4.743795275359195e-16,
+    "B": 656.3550164287284,
+    "window": 10341
+   },
+   {
+    "L": 526.087816690995,
+    "U1": 1504.3516429567458,
+    "status": "OPTIMAL",
+    "relative_gap": 7.936725476976103e-16,
+    "B": 575.0010080042825,
+    "window": 10711
+   },
+   {
+    "L": 233.65058820383797,
+    "U1": 1130.4084377104537,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 278.4884806791688,
+    "window": 11080
+   },
+   {
+    "L": 270.0554424761219,
+    "U1": 1316.9765808844415,
+    "status": "OPTIMAL",
+    "relative_gap": 1.3535532829701282e-16,
+    "B": 322.40149939653793,
+    "window": 11450
+   },
+   {
+    "L": 232.2798810765062,
+    "U1": 1484.4547217008812,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 294.8886231077249,
+    "window": 11819
+   },
+   {
+    "L": 264.02245140852875,
+    "U1": 1711.4749833299613,
+    "status": "OPTIMAL",
+    "relative_gap": 5.397606119553378e-15,
+    "B": 336.3950780046004,
+    "window": 12188
+   },
+   {
+    "L": 548.8541803238,
+    "U1": 1504.3516429567458,
+    "status": "OPTIMAL",
+    "relative_gap": 1.5215023325120133e-16,
+    "B": 596.6290534554473,
+    "window": 12558
+   },
+   {
+    "L": 394.35198166205777,
+    "U1": 1130.4084377104537,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 431.15480446447754,
+    "window": 12927
+   },
+   {
+    "L": 464.90481505866495,
+    "U1": 1316.9765808844415,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 507.50840334995377,
+    "window": 13296
+   },
+   {
+    "L": 368.88410651832373,
+    "U1": 1484.4547217008812,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 424.6626372774516,
+    "window": 13666
+   },
+   {
+    "L": 345.1442749484126,
+    "U1": 1711.4749833299613,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 413.46081036749,
+    "window": 14035
+   },
+   {
+    "L": 445.8708013357282,
+    "U1": 1504.3516429567458,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 498.79484341677903,
+    "window": 14404
+   },
+   {
+    "L": 409.22999937555363,
+    "U1": 1130.4084377104537,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 445.28892129229865,
+    "window": 14774
+   },
+   {
+    "L": 372.79844748098486,
+    "U1": 1316.9765808844415,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 420.0073541511577,
+    "window": 15143
+   },
+   {
+    "L": 545.3627274714274,
+    "U1": 1484.4547217008812,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 592.3173271829002,
+    "window": 15512
+   },
+   {
+    "L": 611.0208978956133,
+    "U1": 1711.4749833299613,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 666.0436021673307,
+    "window": 15882
+   },
+   {
+    "L": 637.6457076504496,
+    "U1": 1504.3516429567458,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 680.9810044157643,
+    "window": 16251
+   },
+   {
+    "L": 429.58787037639866,
+    "U1": 1130.4084377104537,
+    "status": "OPTIMAL",
+    "relative_gap": 1.460708694681114e-16,
+    "B": 464.6288987431014,
+    "window": 16621
+   },
+   {
+    "L": 474.58092058643206,
+    "U1": 1316.9765808844415,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 516.7007036013325,
+    "window": 16990
+   },
+   {
+    "L": 511.68972627873086,
+    "U1": 1484.4547217008812,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 560.3279760498384,
+    "window": 17359
+   },
+   {
+    "L": 730.9086616276171,
+    "U1": 1711.4749833299613,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 779.9369777127343,
+    "window": 17729
+   },
+   {
+    "L": 340.8686292259632,
+    "U1": 1504.3516429567458,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 399.04277991250234,
+    "window": 18098
+   },
+   {
+    "L": 329.90253995064427,
+    "U1": 1130.4084377104537,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 369.92783483863474,
+    "window": 18467
+   },
+   {
+    "L": 297.7367703892637,
+    "U1": 1316.9765808844415,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 348.6987609140226,
+    "window": 18837
+   },
+   {
+    "L": 361.1897455725746,
+    "U1": 1484.4547217008812,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 417.35299437898993,
+    "window": 19206
+   },
+   {
+    "L": 583.5808013185792,
+    "U1": 1711.4749833299613,
+    "status": "OPTIMAL",
+    "relative_gap": 4.883948190900808e-16,
+    "B": 639.9755104191483,
+    "window": 19575
+   },
+   {
+    "L": 494.25206499862384,
+    "U1": 1504.3516429567458,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 544.7570438965299,
+    "window": 19945
+   },
+   {
+    "L": 350.16630327314624,
+    "U1": 1130.4084377104537,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 389.17840999501163,
+    "window": 20314
+   },
+   {
+    "L": 280.02916455663484,
+    "U1": 1316.9765808844415,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 331.87653537302515,
+    "window": 20683
+   },
+   {
+    "L": 260.364483900195,
+    "U1": 1484.4547217008812,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 321.56899579022934,
+    "window": 21053
+   },
+   {
+    "L": 503.6428164560571,
+    "U1": 1711.4749833299613,
+    "status": "OPTIMAL",
+    "relative_gap": 0.0,
+    "B": 564.0344247997523,
+    "window": 21422
+   },
+   {
+    "L": 549.3090035385006,
+    "U1": 1504.3516429567458,
+    "status": "OPTIMAL",
+    "relative_gap": 1.5202425414334222e-16,
+    "B": 597.0611355094129,
+    "window": 21792
+   }
+  ]
+ },
+ "sources": [
+  "truth",
+  "pto_mean",
+  "pto_noisy",
+  "climatology"
+ ],
+ "test_access": false,
+ "uses_H1": false,
+ "uses_H5": false,
+ "seconds": 9047.565066576004
+}

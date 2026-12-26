@@ -1,0 +1,25 @@
+{
+  "artifact": "RNG_SUBSTREAM_SPEC",
+  "cross_rq_run_reuse": false,
+  "derivation": {
+    "canonical_message": "CarbonLGMH|RQ1_RQ2_CONFIRMATORY|{rq}|{replication_seed}|{stream_label}",
+    "hash": "SHA256",
+    "integer_conversion": "first 8 digest bytes, unsigned big-endian integer",
+    "reason": "stable deterministic substreams; independent of Python hash randomization and call order"
+  },
+  "preference_online_rng": {
+    "note": "This pre-existing preference RNG rule is not replaced by the new generic substream derivation.",
+    "rule": "numpy default_rng stream seed = 1000000 + end_to_end_replication_seed; deterministic update order",
+    "status": "PRESERVE_EXISTING_FROZEN_RULE"
+  },
+  "status": "OWNER_APPROVED_AWAITING_FINAL_BINDING",
+  "stream_labels": [
+    "model_init",
+    "minibatch_order",
+    "forecast_noise",
+    "scheduler_search",
+    "checkpoint_validation_forecast",
+    "checkpoint_validation_scheduler"
+  ],
+  "version": 1
+}

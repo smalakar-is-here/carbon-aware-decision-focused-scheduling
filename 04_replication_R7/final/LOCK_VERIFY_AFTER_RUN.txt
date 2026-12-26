@@ -1,0 +1,16 @@
+R7_LOCKED_PLAN.md: OK
+r7_engine.py: OK
+r7_final.py: OK
+r7_final_report.py: OK
+r7_download_final.py: OK
+models/four.pkl: OK
+models/main.pkl: OK
+models/oc394.pkl: OK
+models/oc860.pkl: OK
+models/uk.pkl: OK
+../out/workflows.pkl: OK
+../out2/workflows.pkl: OK
+../data/smard_until_2025-06-30.json.gz: OK
+../data/uk_national_until_2025-06-30.json.gz: OK
+../data/wf_commit.txt: OK
+../requirements_freeze.txt: OK

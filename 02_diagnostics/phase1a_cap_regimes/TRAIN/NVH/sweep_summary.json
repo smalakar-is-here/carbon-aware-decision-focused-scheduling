@@ -1,0 +1,577 @@
+{
+ "split": "TRAIN",
+ "rmse_by_source": {
+  "truth": 0.0,
+  "truth_noisy": 114.83691599145837,
+  "truth_shuffled": 189.72940294875747,
+  "pto_mean": 154.59393214666244,
+  "pto_noisy": 192.84163807249848,
+  "untrained_mean": 269.5769616063835,
+  "untrained_noisy": 302.57858288302594,
+  "climatology": 168.9145756671881
+ },
+ "variants": [
+  {
+   "name": "NVH",
+   "regions": [
+    0
+   ],
+   "slack": 24,
+   "stratum": {
+    "side": "high",
+    "q": 0.25
+   }
+  }
+ ],
+ "rows": [
+  {
+   "variant": "NVH",
+   "source": "truth",
+   "method": "RQ1_PARETO_DFL_HV",
+   "mean_Q": 0.8695133964637098,
+   "fallbacks": 0,
+   "minus_truth": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n_pairs": 60,
+   "minus_truth_incl_fallback": 0.0,
+   "ci95_incl_fallback": [
+    0.0,
+    0.0
+   ],
+   "per_family": {
+    "chain": 0.8334346820387492,
+    "diamond": 0.8829791282361009,
+    "fork_join": 0.8350195269904325,
+    "mixed": 0.8993893469675012,
+    "wide": 0.8967442980857654
+   }
+  },
+  {
+   "variant": "NVH",
+   "source": "truth",
+   "method": "RQ1_SINGLE_OBJECTIVE_DFL_FIXED_RHO",
+   "mean_Q": 0.007333799270467573,
+   "fallbacks": 0,
+   "minus_truth": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n_pairs": 60,
+   "minus_truth_incl_fallback": 0.0,
+   "ci95_incl_fallback": [
+    0.0,
+    0.0
+   ],
+   "per_family": {
+    "chain": 0.004222883861584504,
+    "diamond": 0.0074892436002194475,
+    "fork_join": 0.0108243937126634,
+    "mixed": 0.006123583377577666,
+    "wide": 0.008008891800292855
+   }
+  },
+  {
+   "variant": "NVH",
+   "source": "truth",
+   "method": "RQ2_PREFERENCE_AWARE_PARETO_DFL",
+   "mean_Q": 0.4394381758082876,
+   "fallbacks": 0,
+   "minus_truth": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n_pairs": 60,
+   "minus_truth_incl_fallback": 0.0,
+   "ci95_incl_fallback": [
+    0.0,
+    0.0
+   ],
+   "per_family": {
+    "chain": 0.420332258784909,
+    "diamond": 0.4457949228824312,
+    "fork_join": 0.4217381999407175,
+    "mixed": 0.45512856093043164,
+    "wide": 0.4541969365029486
+   }
+  },
+  {
+   "variant": "NVH",
+   "source": "truth",
+   "method": "RQ2_PARETO_DFL_FIXED_RHO",
+   "mean_Q": 0.4384235978670887,
+   "fallbacks": 0,
+   "minus_truth": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n_pairs": 60,
+   "minus_truth_incl_fallback": 0.0,
+   "ci95_incl_fallback": [
+    0.0,
+    0.0
+   ],
+   "per_family": {
+    "chain": 0.4188287829501669,
+    "diamond": 0.44523418591816016,
+    "fork_join": 0.4229219603515478,
+    "mixed": 0.4527564651725393,
+    "wide": 0.4523765949430291
+   }
+  },
+  {
+   "variant": "NVH",
+   "source": "pto_mean",
+   "method": "RQ1_PARETO_DFL_HV",
+   "mean_Q": 0.8764845107453397,
+   "fallbacks": 0,
+   "minus_truth": 0.006971114281630097,
+   "ci95": [
+    0.00206815720635439,
+    0.011524558165879103
+   ],
+   "n_pairs": 60,
+   "minus_truth_incl_fallback": 0.006971114281630097,
+   "ci95_incl_fallback": [
+    0.0022825505311209714,
+    0.01158755650354037
+   ],
+   "per_family": {
+    "chain": 0.8384814993510675,
+    "diamond": 0.8867459103337777,
+    "fork_join": 0.8480185841977583,
+    "mixed": 0.906353254102683,
+    "wide": 0.9028233057414129
+   }
+  },
+  {
+   "variant": "NVH",
+   "source": "pto_mean",
+   "method": "RQ1_SINGLE_OBJECTIVE_DFL_FIXED_RHO",
+   "mean_Q": 0.00801495993153602,
+   "fallbacks": 0,
+   "minus_truth": 0.0006811606610684468,
+   "ci95": [
+    -0.002437431664808264,
+    0.0038472574415316426
+   ],
+   "n_pairs": 60,
+   "minus_truth_incl_fallback": 0.0006811606610684468,
+   "ci95_incl_fallback": [
+    -0.0026703561597264435,
+    0.0036440812918370636
+   ],
+   "per_family": {
+    "chain": 0.003397858360239146,
+    "diamond": 0.00842570354496969,
+    "fork_join": 0.009306318548664426,
+    "mixed": 0.009395115113400097,
+    "wide": 0.009549804090406748
+   }
+  },
+  {
+   "variant": "NVH",
+   "source": "pto_mean",
+   "method": "RQ2_PREFERENCE_AWARE_PARETO_DFL",
+   "mean_Q": 0.4435594069322038,
+   "fallbacks": 0,
+   "minus_truth": 0.004121231123916243,
+   "ci95": [
+    0.0005269357897275508,
+    0.007716775876915201
+   ],
+   "n_pairs": 60,
+   "minus_truth_incl_fallback": 0.004121231123916243,
+   "ci95_incl_fallback": [
+    0.0005436303792192335,
+    0.007699822554899378
+   ],
+   "per_family": {
+    "chain": 0.42208374781371477,
+    "diamond": 0.4464195028778623,
+    "fork_join": 0.4281262885693658,
+    "mixed": 0.46138662036772976,
+    "wide": 0.4597808750323466
+   }
+  },
+  {
+   "variant": "NVH",
+   "source": "pto_mean",
+   "method": "RQ2_PARETO_DFL_FIXED_RHO",
+   "mean_Q": 0.44224973533843787,
+   "fallbacks": 0,
+   "minus_truth": 0.00382613747134927,
+   "ci95": [
+    0.000182282518214987,
+    0.007516378973927187
+   ],
+   "n_pairs": 60,
+   "minus_truth_incl_fallback": 0.00382613747134927,
+   "ci95_incl_fallback": [
+    -1.0107738400479592e-05,
+    0.0075504469309090345
+   ],
+   "per_family": {
+    "chain": 0.4209396788556534,
+    "diamond": 0.4475858069393736,
+    "fork_join": 0.42866245137321135,
+    "mixed": 0.45787418460804147,
+    "wide": 0.45618655491590987
+   }
+  },
+  {
+   "variant": "NVH",
+   "source": "pto_noisy",
+   "method": "RQ1_PARETO_DFL_HV",
+   "mean_Q": 0.878080138577133,
+   "fallbacks": 0,
+   "minus_truth": 0.008566742113423204,
+   "ci95": [
+    0.004292077155954206,
+    0.012958743866084515
+   ],
+   "n_pairs": 60,
+   "minus_truth_incl_fallback": 0.008566742113423204,
+   "ci95_incl_fallback": [
+    0.004394815863056614,
+    0.012929934013208228
+   ],
+   "per_family": {
+    "chain": 0.8394543068461887,
+    "diamond": 0.8920809074157257,
+    "fork_join": 0.851017357498249,
+    "mixed": 0.9053596971393104,
+    "wide": 0.9024884239861911
+   }
+  },
+  {
+   "variant": "NVH",
+   "source": "pto_noisy",
+   "method": "RQ1_SINGLE_OBJECTIVE_DFL_FIXED_RHO",
+   "mean_Q": 0.008923004950296168,
+   "fallbacks": 0,
+   "minus_truth": 0.0015892056798285953,
+   "ci95": [
+    -0.0015637638319284035,
+    0.004453983326393732
+   ],
+   "n_pairs": 60,
+   "minus_truth_incl_fallback": 0.0015892056798285953,
+   "ci95_incl_fallback": [
+    -0.0015290445153957673,
+    0.004427160374674927
+   ],
+   "per_family": {
+    "chain": 0.004477114025400576,
+    "diamond": 0.011165240652035302,
+    "fork_join": 0.010087113925956943,
+    "mixed": 0.010234517799540674,
+    "wide": 0.008651038348547352
+   }
+  },
+  {
+   "variant": "NVH",
+   "source": "pto_noisy",
+   "method": "RQ2_PREFERENCE_AWARE_PARETO_DFL",
+   "mean_Q": 0.4450277825786663,
+   "fallbacks": 0,
+   "minus_truth": 0.005589606770378784,
+   "ci95": [
+    0.0018564511888000828,
+    0.009082046476736801
+   ],
+   "n_pairs": 60,
+   "minus_truth_incl_fallback": 0.005589606770378784,
+   "ci95_incl_fallback": [
+    0.0019345252814139664,
+    0.009248989647251736
+   ],
+   "per_family": {
+    "chain": 0.4250924645315493,
+    "diamond": 0.45134639563810314,
+    "fork_join": 0.4306176407372833,
+    "mixed": 0.4600534052919238,
+    "wide": 0.45802900669447216
+   }
+  },
+  {
+   "variant": "NVH",
+   "source": "pto_noisy",
+   "method": "RQ2_PARETO_DFL_FIXED_RHO",
+   "mean_Q": 0.44350157176371446,
+   "fallbacks": 0,
+   "minus_truth": 0.005077973896625897,
+   "ci95": [
+    0.0014204193391669905,
+    0.008405610035651039
+   ],
+   "n_pairs": 60,
+   "minus_truth_incl_fallback": 0.005077973896625897,
+   "ci95_incl_fallback": [
+    0.0015490419090186723,
+    0.008545943464322187
+   ],
+   "per_family": {
+    "chain": 0.4219657104357947,
+    "diamond": 0.45162307403388047,
+    "fork_join": 0.43055223571210294,
+    "mixed": 0.4577971074694254,
+    "wide": 0.4555697311673692
+   }
+  },
+  {
+   "variant": "NVH",
+   "source": "climatology",
+   "method": "RQ1_PARETO_DFL_HV",
+   "mean_Q": 0.879536030730735,
+   "fallbacks": 0,
+   "minus_truth": 0.010022634267025259,
+   "ci95": [
+    0.004828105050021351,
+    0.015131630321390612
+   ],
+   "n_pairs": 60,
+   "minus_truth_incl_fallback": 0.010022634267025259,
+   "ci95_incl_fallback": [
+    0.004753418088358317,
+    0.015291282992429042
+   ],
+   "per_family": {
+    "chain": 0.8433220866088945,
+    "diamond": 0.8889619554444733,
+    "fork_join": 0.8533516681568946,
+    "mixed": 0.9088377852738138,
+    "wide": 0.9032066581695987
+   }
+  },
+  {
+   "variant": "NVH",
+   "source": "climatology",
+   "method": "RQ1_SINGLE_OBJECTIVE_DFL_FIXED_RHO",
+   "mean_Q": 0.007761822591040533,
+   "fallbacks": 0,
+   "minus_truth": 0.0004280233205729576,
+   "ci95": [
+    -0.002990128420290408,
+    0.0037422822945973864
+   ],
+   "n_pairs": 60,
+   "minus_truth_incl_fallback": 0.0004280233205729576,
+   "ci95_incl_fallback": [
+    -0.002961103512788921,
+    0.003528678012010335
+   ],
+   "per_family": {
+    "chain": 0.005156859932180594,
+    "diamond": 0.0054727604501463925,
+    "fork_join": 0.009077071955820653,
+    "mixed": 0.009908826968635915,
+    "wide": 0.009193593648419107
+   }
+  },
+  {
+   "variant": "NVH",
+   "source": "climatology",
+   "method": "RQ2_PREFERENCE_AWARE_PARETO_DFL",
+   "mean_Q": 0.44601822741555613,
+   "fallbacks": 0,
+   "minus_truth": 0.006580051607268629,
+   "ci95": [
+    0.0025171431691953217,
+    0.010427485458262479
+   ],
+   "n_pairs": 60,
+   "minus_truth_incl_fallback": 0.006580051607268629,
+   "ci95_incl_fallback": [
+    0.002637574524944823,
+    0.010554030787791702
+   ],
+   "per_family": {
+    "chain": 0.42767615883662974,
+    "diamond": 0.44726858788769924,
+    "fork_join": 0.4310540097822651,
+    "mixed": 0.4626384401922505,
+    "wide": 0.46145394037893656
+   }
+  },
+  {
+   "variant": "NVH",
+   "source": "climatology",
+   "method": "RQ2_PARETO_DFL_FIXED_RHO",
+   "mean_Q": 0.44364892666088773,
+   "fallbacks": 0,
+   "minus_truth": 0.005225328793799107,
+   "ci95": [
+    0.0012396495128994766,
+    0.009238015047070903
+   ],
+   "n_pairs": 60,
+   "minus_truth_incl_fallback": 0.005225328793799107,
+   "ci95_incl_fallback": [
+    0.0009947959591242504,
+    0.00909322161375858
+   ],
+   "per_family": {
+    "chain": 0.4242394732705376,
+    "diamond": 0.44721735794730977,
+    "fork_join": 0.43121437005635754,
+    "mixed": 0.4593733061212249,
+    "wide": 0.4562001259090089
+   }
+  }
+ ],
+ "windows": [
+  244,
+  590,
+  844,
+  1413,
+  1752,
+  2319,
+  3416,
+  3761,
+  3928,
+  4230,
+  4462,
+  5589,
+  5682,
+  6079,
+  6442,
+  6631,
+  7080,
+  7252,
+  7567,
+  7659,
+  7772,
+  8513,
+  8631,
+  9154,
+  9253,
+  9633,
+  10398,
+  10622,
+  10766,
+  11142,
+  11485,
+  11686,
+  11801,
+  12059,
+  12302,
+  12673,
+  13171,
+  13748,
+  13954,
+  15064,
+  15247,
+  15363,
+  15792,
+  16136,
+  16705,
+  17448,
+  17687,
+  18201,
+  18314,
+  18503,
+  18595,
+  19144,
+  19390,
+  19772,
+  19865,
+  20187,
+  20842,
+  21010,
+  21256,
+  21420
+ ],
+ "windows_by_variant": {
+  "NVH": [
+   244,
+   590,
+   844,
+   1413,
+   1752,
+   2319,
+   3416,
+   3761,
+   3928,
+   4230,
+   4462,
+   5589,
+   5682,
+   6079,
+   6442,
+   6631,
+   7080,
+   7252,
+   7567,
+   7659,
+   7772,
+   8513,
+   8631,
+   9154,
+   9253,
+   9633,
+   10398,
+   10622,
+   10766,
+   11142,
+   11485,
+   11686,
+   11801,
+   12059,
+   12302,
+   12673,
+   13171,
+   13748,
+   13954,
+   15064,
+   15247,
+   15363,
+   15792,
+   16136,
+   16705,
+   17448,
+   17687,
+   18201,
+   18314,
+   18503,
+   18595,
+   19144,
+   19390,
+   19772,
+   19865,
+   20187,
+   20842,
+   21010,
+   21256,
+   21420
+  ]
+ },
+ "rmse_by_variant": {
+  "NVH": {
+   "truth": 0.0,
+   "truth_noisy": 114.83691599145837,
+   "truth_shuffled": 189.72940294875747,
+   "pto_mean": 154.59393214666244,
+   "pto_noisy": 192.84163807249848,
+   "untrained_mean": 269.5769616063835,
+   "untrained_noisy": 302.57858288302594,
+   "climatology": 168.9145756671881
+  }
+ },
+ "budgets": {},
+ "sources": [
+  "truth",
+  "pto_mean",
+  "pto_noisy",
+  "climatology"
+ ],
+ "test_access": false,
+ "uses_H1": false,
+ "uses_H5": false,
+ "seconds": 1840.185776233673
+}

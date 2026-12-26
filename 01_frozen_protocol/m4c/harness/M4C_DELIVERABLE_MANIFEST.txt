@@ -1,0 +1,64 @@
+CarbonLGMH v4.1-FRZ — M4C CONFIRMATORY HARNESS DELIVERABLE MANIFEST
+
+PURPOSE
+Harness construction + validation only. No 15x30 confirmatory inference was performed.
+
+CREATED
+- experiments/m4c_confirmatory_config.json
+- experiments/m4c_confirmatory.py
+- experiments/m4c_output_schema.json
+- evaluation/confirmatory_metrics.py
+- tests/test_m4c_confirmatory.py
+- docs/M4C_CONFIRMATORY_HARNESS_REPORT.md
+- results/m4c_validation/README.txt
+- artifacts/m4b_calibration/M4B_SEARCH_BUDGET_LOCK.json
+- artifacts/m4b_calibration/M4B_SEARCH_BUDGET_EQUAL_EVAL_CALIBRATION_COMPLETE.csv
+- artifacts/m4b_calibration/M4B_SEARCH_BUDGET_CALIBRATION_REPORT.md
+- artifacts/m4b_calibration/README_HANDOFF.txt
+
+DOCUMENTATION MODIFIED
+- README.md
+- docs/MIGRATION_STATUS.md
+
+FROZEN SEARCH BUDGET
+- population_size = 30
+- iterations = 33
+- decoder_evaluations = 1020
+- fail closed on mismatch
+
+SCENARIO DESIGN
+- 5 workflow families: chain, fork_join, diamond, wide, mixed
+- 3 carbon regions: 0, 1, 2
+- 15 exact scenario blocks
+- 30 replication seeds: 42..71
+- perfect information: c_hat = c for both methods
+- methods: CarbonLGMH, Greedy-CA-ST
+
+EXACT SINGLE-RUN COMMAND
+python -m experiments.m4c_confirmatory --block chain__region_0 --seed 42
+
+VALIDATION COMMANDS
+pytest -q tests
+python -m experiments.m4c_confirmatory --block chain__region_0 --seed 42
+python -m experiments.m4c_confirmatory --block chain__region_0 --seed 42
+python -m experiments.m4c_confirmatory --block chain__region_0 --seed 43
+
+VALIDATION RESULTS
+- pytest: 64 passed
+- seed 42 CarbonLGMH fingerprint (both runs): fb9cdf0a134a2f38ce4b6d8ddc17c4e4e5f50ae873bc7716c095ca85da2ed872
+- seed 42 Greedy fingerprint (both runs): 2d9510a6003873c41d46a71063fc2e4123cead253bdc1b3cacfd721ae00e4d66
+- deterministic fields identical across seed-42 repeats; wall-clock runtime intentionally excluded from deterministic fingerprint
+- seed 43 CarbonLGMH produced a permitted different stochastic result
+
+PREFERENCE METRIC
+- L_pref column is canonical but null in M4C.
+- Status: DEFERRED_NO_FROZEN_SCALABLE_REFERENCE_ORACLE_IN_HANDOFF
+- Full truth archive is preserved for downstream preference computation.
+- No new scientific reference oracle was invented during confirmatory harness construction.
+
+NO CORE SCHEDULER REWRITE
+The M4B CarbonLGMH scheduler, frozen decoder, state/constraint logic, scenario generator,
+Greedy-CA-ST comparator, objective functions, and normalization remain unmodified.
+
+NEXT STEP
+Launch the frozen 15 blocks x 30 seeds campaign (450 one-block/one-seed invocations) without changing the frozen config; perform inference only after campaign completion.

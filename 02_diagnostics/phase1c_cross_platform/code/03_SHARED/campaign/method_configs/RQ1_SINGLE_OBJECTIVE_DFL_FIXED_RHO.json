@@ -1,0 +1,42 @@
+{
+  "H": null,
+  "architecture": null,
+  "campaign_authorized": false,
+  "f27": null,
+  "f28": {
+    "alpha": 0.5,
+    "beta": 0.5
+  },
+  "method_id": "RQ1_SINGLE_OBJECTIVE_DFL_FIXED_RHO",
+  "pareto_archive": false,
+  "rho_fixed": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "rq": "RQ1",
+  "search_budget": {
+    "candidate_iterations": 33,
+    "candidate_nominal_decoder_evaluations": 1020,
+    "candidate_population": 30,
+    "status": "WAITING_FEASIBILITY"
+  },
+  "shared_owner_approved": {
+    "S": 1,
+    "early_stopping": false,
+    "epochs": 30,
+    "global_batch": 32,
+    "hybrid_phases": [
+      0.3,
+      0.2,
+      0.5
+    ],
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "weight_decay": 0.0
+  },
+  "sigma_f_numeric": null,
+  "status": "OWNER_APPROVED_AWAITING_FINAL_BINDING",
+  "training_kind": "DFL_SINGLE_OBJECTIVE_FIXED_RHO"
+}

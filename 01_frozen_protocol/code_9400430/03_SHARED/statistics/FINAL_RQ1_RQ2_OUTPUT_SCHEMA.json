@@ -1,0 +1,464 @@
+{
+  "$defs": {
+    "campaign_manifest": {
+      "additionalProperties": true,
+      "properties": {
+        "authorization_receipt_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "campaign_id": {
+          "type": "string"
+        },
+        "data_hash": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "expected_method_runs": {
+          "const": 2250
+        },
+        "h1_preference_manifest_hash": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "h5_preference_manifest_hash": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "method_fingerprints": {
+          "minProperties": 5,
+          "type": "object"
+        },
+        "no_cross_rq_run_reuse": {
+          "const": true
+        },
+        "rq1_seed_manifest_hash": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "rq2_seed_manifest_hash": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "split_hash": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "campaign_id",
+        "authorization_receipt_sha256",
+        "data_hash",
+        "split_hash",
+        "rq1_seed_manifest_hash",
+        "rq2_seed_manifest_hash",
+        "h1_preference_manifest_hash",
+        "h5_preference_manifest_hash",
+        "expected_method_runs",
+        "no_cross_rq_run_reuse",
+        "method_fingerprints"
+      ],
+      "type": "object"
+    },
+    "failure_record": {
+      "additionalProperties": true,
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "message": {
+          "type": "string"
+        },
+        "run_id": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "FAIL",
+            "NA",
+            "BLOCKED"
+          ]
+        }
+      },
+      "required": [
+        "run_id",
+        "status",
+        "code",
+        "message"
+      ],
+      "type": "object"
+    },
+    "hypothesis_result": {
+      "additionalProperties": true,
+      "properties": {
+        "cluster_bootstrap_95ci_mean_difference": {
+          "maxItems": 2,
+          "minItems": 2,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "type": "array"
+        },
+        "comparator": {
+          "type": "string"
+        },
+        "endpoint": {
+          "type": "string"
+        },
+        "holm_adjusted_p": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": "number"
+        },
+        "hypothesis": {
+          "enum": [
+            "H1",
+            "H5"
+          ]
+        },
+        "mean_paired_difference": {
+          "type": "number"
+        },
+        "n_blocks": {
+          "const": 15
+        },
+        "n_run_pairs": {
+          "const": 450
+        },
+        "raw_p_one_sided_wilcoxon": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": "number"
+        },
+        "supported": {
+          "type": "boolean"
+        },
+        "treatment": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "hypothesis",
+        "endpoint",
+        "treatment",
+        "comparator",
+        "n_run_pairs",
+        "n_blocks",
+        "mean_paired_difference",
+        "cluster_bootstrap_95ci_mean_difference",
+        "raw_p_one_sided_wilcoxon",
+        "holm_adjusted_p",
+        "supported"
+      ],
+      "type": "object"
+    },
+    "oracle_status": {
+      "additionalProperties": false,
+      "properties": {
+        "LB": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "UB": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "absolute_gap": {
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "accepted_for_regret": {
+          "type": "boolean"
+        },
+        "direct_objective_agreement": {
+          "type": "boolean"
+        },
+        "relative_gap": {
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "schedule_feasible": {
+          "type": "boolean"
+        },
+        "status": {
+          "enum": [
+            "OPTIMAL",
+            "ACCEPTED_GAP",
+            "FAIL",
+            "NA"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "status",
+        "accepted_for_regret",
+        "UB",
+        "LB",
+        "absolute_gap",
+        "relative_gap",
+        "schedule_feasible",
+        "direct_objective_agreement"
+      ],
+      "type": "object"
+    },
+    "per_run": {
+      "additionalProperties": false,
+      "properties": {
+        "checkpoint_hash": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "code_hash": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "completion_status": {
+          "enum": [
+            "COMPLETE",
+            "FAIL",
+            "NA",
+            "BLOCKED"
+          ],
+          "type": "string"
+        },
+        "config_hash": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "data_hash": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "endpoint_ingredients": {
+          "additionalProperties": true,
+          "properties": {
+            "all_required_oracles_accepted": {
+              "type": "boolean"
+            },
+            "preference_count": {
+              "minimum": 1,
+              "type": "integer"
+            },
+            "test_window_count": {
+              "minimum": 1,
+              "type": "integer"
+            }
+          },
+          "required": [
+            "test_window_count",
+            "preference_count",
+            "all_required_oracles_accepted"
+          ],
+          "type": "object"
+        },
+        "environment_hash": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "failure_reason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "forecast_archive_hash": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "h1_expected_regret": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "h5_worst_case_regret": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "heldout_region_index": {
+          "enum": [
+            0,
+            1,
+            2
+          ],
+          "type": "integer"
+        },
+        "method_id": {
+          "enum": [
+            "RQ1_PARETO_DFL_HV",
+            "RQ1_SINGLE_OBJECTIVE_DFL_FIXED_RHO",
+            "RMSE_PTO_IDENTICAL_DOWNSTREAM",
+            "RQ2_PREFERENCE_AWARE_PARETO_DFL",
+            "RQ2_PARETO_DFL_FIXED_RHO"
+          ],
+          "type": "string"
+        },
+        "oracle_status": {
+          "$ref": "#/$defs/oracle_status"
+        },
+        "preference_manifest_hash": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "run_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "seed": {
+          "enum": [
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71
+          ],
+          "type": "integer"
+        },
+        "split_hash": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "truth_archive_hash": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "workflow_family": {
+          "enum": [
+            "chain",
+            "fork_join",
+            "diamond",
+            "wide",
+            "mixed"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "run_id",
+        "method_id",
+        "workflow_family",
+        "heldout_region_index",
+        "seed",
+        "data_hash",
+        "split_hash",
+        "preference_manifest_hash",
+        "config_hash",
+        "code_hash",
+        "environment_hash",
+        "checkpoint_hash",
+        "forecast_archive_hash",
+        "truth_archive_hash",
+        "oracle_status",
+        "endpoint_ingredients",
+        "completion_status",
+        "failure_reason",
+        "h1_expected_regret",
+        "h5_worst_case_regret"
+      ],
+      "type": "object"
+    },
+    "provenance": {
+      "additionalProperties": true,
+      "properties": {
+        "artifact_sha256s": {
+          "type": "object"
+        },
+        "code_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "config_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "created_at_utc": {
+          "type": "string"
+        },
+        "environment_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "created_at_utc",
+        "artifact_sha256s",
+        "environment_sha256",
+        "config_sha256",
+        "code_sha256"
+      ],
+      "type": "object"
+    },
+    "sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    }
+  },
+  "$id": "CarbonLGMH_FINAL_RQ1_RQ2_OUTPUT_SCHEMA_v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/per_run"
+    },
+    {
+      "$ref": "#/$defs/campaign_manifest"
+    },
+    {
+      "$ref": "#/$defs/hypothesis_result"
+    },
+    {
+      "$ref": "#/$defs/failure_record"
+    },
+    {
+      "$ref": "#/$defs/provenance"
+    }
+  ],
+  "title": "CarbonLGMH RQ1/RQ2 Confirmatory Output Schema",
+  "type": "object"
+}

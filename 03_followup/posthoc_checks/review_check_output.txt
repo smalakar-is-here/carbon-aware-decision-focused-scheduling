@@ -1,0 +1,99 @@
+PARITY with stored R6-A rows: n=17400, max|dR|=3.55e-15, feasibility mismatches=0, arms=14
+
+A. CAP HAIRCUT
+VAL_CAL mean regret by h:
+h              0.50    0.55    0.60    0.65    0.70    0.75    0.80    0.85    0.90    0.95    1.00
+arm                                                                                                
+oracle       0.4986  0.4884  0.4724  0.4524  0.4286  0.3909  0.3622  0.3968  0.4676  0.5671  0.7446
+patchtf_pto  0.8396  0.8371  0.8321  0.8231  0.8148  0.8010  0.7843  0.7692  0.7496  0.7280  0.7339
+persistence  1.0255  1.0595  1.0720  1.1069  1.1077  1.0861  1.0673  1.1052  1.1657  1.2041  1.2894
+pto          0.9287  0.9279  0.9275  0.9242  0.9195  0.9057  0.8881  0.8745  0.8775  0.8911  0.9037
+ridge        0.6611  0.6544  0.6406  0.6246  0.6013  0.5631  0.5028  0.4812  0.4392  0.4725  0.5285
+EVAL mean regret by h (descriptive):
+h              0.50    0.55    0.60    0.65    0.70    0.75    0.80    0.85    0.90    0.95    1.00
+arm                                                                                                
+oracle       0.3660  0.3654  0.3631  0.3614  0.3549  0.3536  0.3568  0.3530  0.3931  0.4270  0.5949
+patchtf_pto  0.6637  0.6640  0.6784  0.7001  0.7170  0.7448  0.7736  0.8608  0.9337  1.0200  1.0863
+persistence  0.8193  0.8277  0.8393  0.8764  0.9285  0.9623  1.0093  1.0442  1.1249  1.1945  1.2896
+pto          0.6714  0.6911  0.7356  0.7691  0.8297  0.9039  1.0264  1.1061  1.1449  1.2066  1.2686
+ridge        0.5582  0.5570  0.5554  0.5584  0.5697  0.6047  0.6227  0.7447  0.8089  0.8849  1.0317
+EVAL feasible % by h:
+h            0.50  0.55  0.60  0.65  0.70  0.75  0.80  0.85  0.90  0.95  1.00
+arm                                                                          
+oracle       99.4  99.4  99.4  99.4  99.4  99.1  98.3  98.0  95.1  91.4  77.9
+patchtf_pto  98.6  98.6  97.3  95.4  93.7  91.0  87.8  80.0  73.0  64.4  57.1
+persistence  87.6  86.5  85.3  84.2  81.6  78.7  74.7  71.6  65.5  59.8  52.9
+pto          98.4  96.6  92.5  89.5  83.8  76.5  66.3  57.5  52.1  46.2  40.3
+ridge        95.4  95.4  95.4  94.8  94.0  90.8  89.4  79.6  73.3  66.1  53.7
+pto: h*=0.85 EVAL R=1.1061 feas=57.5% | vs raw d=-0.1625 B/W=2/0 | conformal R=0.8079 feas=85.3%, conformal minus haircut d=-0.2982 B/W=5/0 | haircut vs LSTM-PtO d=-0.1625 B/W=2/0
+ridge: h*=0.90 EVAL R=0.8089 feas=73.3% | vs raw d=-0.2227 B/W=0/0 | conformal R=0.6123 feas=90.5%, conformal minus haircut d=-0.1966 B/W=0/0 | haircut vs LSTM-PtO d=-0.4596 B/W=12/0
+persistence: h*=0.50 EVAL R=0.8193 feas=87.6% | vs raw d=-0.4703 B/W=10/0 | conformal R=0.7286 feas=94.3%, conformal minus haircut d=-0.0907 B/W=0/0 | haircut vs LSTM-PtO d=-0.4493 B/W=10/0
+patchtf_pto: h*=0.95 EVAL R=1.0200 feas=64.4% | vs raw d=-0.0663 B/W=1/0 | conformal R=0.7554 feas=90.8%, conformal minus haircut d=-0.2646 B/W=3/0 | haircut vs LSTM-PtO d=-0.2485 B/W=5/0
+oracle: h*=0.80 EVAL R=0.3568 feas=98.3% | vs raw d=-0.2381 B/W=5/3
+
+B. SLOT LENGTH (EVAL, h=1)
+slot 60 s: 76.4% of schedules outlast the 24 slots
+   oracle                 R=0.5949 feas= 77.9% window B/W vs pto 6/0
+   ridge_conf0.05         R=0.6123 feas= 90.5% window B/W vs pto 12/0
+   persistence_conf0.05   R=0.7286 feas= 94.3% window B/W vs pto 12/0
+   patchtf_conf0.05       R=0.7554 feas= 90.8% window B/W vs pto 12/0
+   spo_l1_conf0.05        R=0.8009 feas= 85.4% window B/W vs pto 12/0
+   pto_conf0.05           R=0.8079 feas= 85.3% window B/W vs pto 12/0
+   ridge                  R=1.0317 feas= 53.7% window B/W vs pto 3/0
+   patchtf_pto            R=1.0863 feas= 57.1% window B/W vs pto 2/0
+   spo_l1                 R=1.2560 feas= 42.1% window B/W vs pto 0/0
+   pto                    R=1.2686 feas= 40.3% window B/W vs pto 0/0
+   persistence            R=1.2896 feas= 52.9% window B/W vs pto 0/0
+   spo_l0                 R=1.7248 feas= 11.7% window B/W vs pto 0/11
+   lstm_fy_l0             R=1.7729 feas=  7.8% window B/W vs pto 0/11
+   r3raw                  R=1.8623 feas=  4.7% window B/W vs pto 0/11
+   ridge conformal vs own base: d=-0.4193 B/W=2/0
+   pto conformal vs own base: d=-0.4607 B/W=12/0
+   persistence conformal vs own base: d=-0.5610 B/W=11/0
+   patchtf_pto conformal vs own base: d=-0.3310 B/W=3/0
+slot 180 s: 0.0% of schedules outlast the 24 slots
+   oracle                 R=0.5592 feas= 83.3% window B/W vs pto 11/0
+   ridge_conf0.05         R=0.8139 feas= 87.9% window B/W vs pto 12/0
+   persistence_conf0.05   R=0.8995 feas= 89.7% window B/W vs pto 8/0
+   ridge                  R=0.9038 feas= 64.7% window B/W vs pto 12/0
+   patchtf_conf0.05       R=1.0364 feas= 82.4% window B/W vs pto 5/0
+   spo_l1_conf0.05        R=1.0420 feas= 81.3% window B/W vs pto 5/0
+   pto_conf0.05           R=1.0489 feas= 80.6% window B/W vs pto 5/0
+   patchtf_pto            R=1.2575 feas= 58.3% window B/W vs pto 0/0
+   persistence            R=1.2840 feas= 61.2% window B/W vs pto 1/0
+   spo_l1                 R=1.4632 feas= 39.5% window B/W vs pto 0/0
+   pto                    R=1.4890 feas= 38.3% window B/W vs pto 0/0
+   spo_l0                 R=1.8112 feas= 15.5% window B/W vs pto 0/2
+   lstm_fy_l0             R=1.8633 feas= 13.0% window B/W vs pto 0/3
+   r3raw                  R=1.8943 feas= 11.5% window B/W vs pto 0/2
+   ridge conformal vs own base: d=-0.0899 B/W=0/0
+   pto conformal vs own base: d=-0.4401 B/W=5/0
+   persistence conformal vs own base: d=-0.3845 B/W=10/0
+   patchtf_pto conformal vs own base: d=-0.2211 B/W=0/0
+slot 300 s: 0.0% of schedules outlast the 24 slots
+   oracle                 R=0.5872 feas= 80.5% window B/W vs pto 10/0
+   ridge_conf0.05         R=0.7960 feas= 89.9% window B/W vs pto 11/0
+   persistence_conf0.05   R=0.8130 feas= 93.1% window B/W vs pto 12/0
+   ridge                  R=0.9280 feas= 64.9% window B/W vs pto 12/0
+   patchtf_conf0.05       R=1.0190 feas= 82.0% window B/W vs pto 6/0
+   spo_l1_conf0.05        R=1.0774 feas= 77.6% window B/W vs pto 6/0
+   pto_conf0.05           R=1.0940 feas= 76.2% window B/W vs pto 5/0
+   persistence            R=1.1829 feas= 66.4% window B/W vs pto 3/0
+   patchtf_pto            R=1.3020 feas= 54.8% window B/W vs pto 1/0
+   spo_l1                 R=1.5311 feas= 35.2% window B/W vs pto 1/0
+   pto                    R=1.5486 feas= 33.6% window B/W vs pto 0/0
+   spo_l0                 R=1.8440 feas= 15.3% window B/W vs pto 0/1
+   r3raw                  R=1.8481 feas= 14.8% window B/W vs pto 0/0
+   lstm_fy_l0             R=1.8862 feas= 13.2% window B/W vs pto 0/3
+   ridge conformal vs own base: d=-0.1320 B/W=0/0
+   pto conformal vs own base: d=-0.4546 B/W=5/0
+   persistence conformal vs own base: d=-0.3699 B/W=9/0
+   patchtf_pto conformal vs own base: d=-0.2830 B/W=0/0
+
+C. CA-HEFT regret on the true trace, first 8 EVAL windows, gamma 0.05:
+   diamond  truth regret 0.7574, PtO regret 1.3226, difference 0.5651, sigma 0.0117, SNR 112.6 -> 48.1
+   wide     truth regret 0.2650, PtO regret 1.3216, difference 1.0566, sigma 0.0011, SNR 1197.4 -> 957.3
+   chain    truth regret 0.2405, PtO regret 1.5093, difference 1.2687, sigma 0.0815, SNR 18.5 -> 15.6
+   layered  truth regret 0.4764, PtO regret 1.2573, difference 0.7808, sigma 0.0684, SNR 18.4 -> 11.4
+
+TEST read: no. Models trained: 0. Rows: 126612. Seconds: 195

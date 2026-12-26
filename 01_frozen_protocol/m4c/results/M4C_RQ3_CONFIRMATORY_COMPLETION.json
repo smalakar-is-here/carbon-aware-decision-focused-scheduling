@@ -1,0 +1,49 @@
+{
+  "milestone": "M4C_RQ3_CONFIRMATORY_CAMPAIGN",
+  "completed_utc": "2026-09-23T20:14:01.456982+00:00",
+  "scenario_blocks": 15,
+  "replications_per_block": 30,
+  "method_rows": 900,
+  "paired_runs": 450,
+  "seeds": "42..71",
+  "search_budget": {
+    "population_size": 30,
+    "iterations": 33,
+    "decoder_evaluations": 1020
+  },
+  "forecast_condition": "perfect_information",
+  "forecast_equals_truth": true,
+  "all_runs_feasible": true,
+  "truth_budget_violations": 0,
+  "L_pref_status": "DEFERRED_NO_FROZEN_SCALABLE_REFERENCE_ORACLE_IN_HANDOFF",
+  "deltaE": {
+    "mean": -17.76757854222222,
+    "median": -10.837600000000009,
+    "q25": -23.702675000000006,
+    "q75": -3.2461499999999877,
+    "negative_runs": 384,
+    "zero_runs": 66,
+    "positive_runs": 0,
+    "negative_median_blocks": 15,
+    "zero_median_blocks": 0,
+    "positive_median_blocks": 0
+  },
+  "delta_nHV": {
+    "mean": 0.04475566319081371,
+    "median": 0.04099863722228786,
+    "positive_median_blocks": 14,
+    "zero_median_blocks": 0,
+    "negative_median_blocks": 1
+  },
+  "runtime_median_seconds": {
+    "CarbonLGMH": 1.50115418900009,
+    "Greedy-CA-ST": 0.0048913070002072
+  },
+  "interpretation_limits": [
+    "No L_pref was computed because no frozen scalable/certified reference oracle was supplied.",
+    "All blocks use the single medium deadline regime, so the preregistered H3 deadline-tightness moderator is not identifiable from this 15-block campaign.",
+    "H4 should be treated as descriptive here; formal moderator inference requires the preregistered regime design.",
+    "No parameter retuning was performed from campaign outcomes.",
+    "Run-level observations are repeated measurements within scenario blocks; they are not treated as 450 independent datasets."
+  ]
+}

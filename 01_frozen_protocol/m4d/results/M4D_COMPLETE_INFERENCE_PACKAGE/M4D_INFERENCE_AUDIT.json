@@ -1,0 +1,248 @@
+{
+  "boundary_diagnostics": {
+    "variance_component_table": [
+      {
+        "component": "base_scenario_block",
+        "near_boundary_ratio_lt_1e-6": false,
+        "residual_variance": 243.44217021791152,
+        "variance": 33.003204979982804,
+        "variance_to_residual_ratio": 0.13556897291229683
+      },
+      {
+        "component": "seed",
+        "near_boundary_ratio_lt_1e-6": false,
+        "residual_variance": 243.44217021791152,
+        "variance": 7.173371892320307,
+        "variance_to_residual_ratio": 0.029466430922379768
+      },
+      {
+        "component": "residual",
+        "near_boundary_ratio_lt_1e-6": false,
+        "residual_variance": 243.44217021791152,
+        "variance": 243.44217021791152,
+        "variance_to_residual_ratio": 1.0
+      }
+    ],
+    "warning_count": 0
+  },
+  "cell_influence_execution": {
+    "attempted": 133,
+    "converged": 130,
+    "errors": 0,
+    "initialization": "primary fitted parameter vector; frozen REML model and optimizer sequence unchanged",
+    "nonconverged": 3,
+    "nonconverged_cells": [
+      "chain__region_1__deadline_high__var_high",
+      "fork_join__region_1__deadline_low__var_high",
+      "wide__region_1__deadline_high__var_high"
+    ]
+  },
+  "cell_influence_summary": {
+    "H3": {
+      "all_refits_converged": false,
+      "cell": "wide__region_0__deadline_high__var_low",
+      "failed_refits": 0,
+      "max_abs_change_over_primary_SE": 1.1915259274103709,
+      "nonconverged_refits": 3,
+      "signed_change_over_primary_SE": 1.1915259274103709
+    },
+    "H4": {
+      "all_refits_converged": false,
+      "cell": "fork_join__region_0__deadline_low__var_high",
+      "failed_refits": 0,
+      "max_abs_change_over_primary_SE": 0.8850569123847455,
+      "nonconverged_refits": 3,
+      "signed_change_over_primary_SE": -0.8850569123847455
+    }
+  },
+  "crossed_structure_validation": {
+    "base_vc_shape": [
+      3990,
+      15
+    ],
+    "different_seed_same_base": {
+      "base_dot": 1.0,
+      "seed_dot": 0.0
+    },
+    "k_re": 0,
+    "pass": true,
+    "same_seed_different_base": {
+      "base_dot": 0.0,
+      "seed_dot": 1.0
+    },
+    "seed_vc_shape": [
+      3990,
+      30
+    ],
+    "top_level_groups": 1,
+    "vc_names": [
+      "base_scenario_block",
+      "seed"
+    ]
+  },
+  "environment": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "patsy": "1.0.2",
+    "platform": "Linux-6.18.44-x86_64-with-glibc2.41",
+    "python": "3.13.5",
+    "scipy": "1.17.0",
+    "statsmodels": "0.14.6"
+  },
+  "estimation": {
+    "fixed_effect_inference": "model-based MixedLM covariance; asymptotic normal; use_t=False",
+    "optimizer_sequence": [
+      "lbfgs",
+      "bfgs",
+      "cg"
+    ],
+    "reml": true
+  },
+  "formula": "DeltaE ~ T_tight * V_c + C(workflow_family) + C(carbon_region)",
+  "frozen_contrasts": {
+    "H3": "beta_T + V_ref*beta_TV",
+    "H4": "beta_V + T_ref*beta_TV",
+    "T_ref": 0.2600569796927384,
+    "V_ref": 0.02198087812122897,
+    "direction": "lower-tail (<0)"
+  },
+  "input_hashes": {
+    "M4D_COMPLETION.csv": "858d15cc034cddbda821e47e9c1964455fd26ea8e85a9099ed12c09845dc904c",
+    "M4D_FINAL_PREINFERENCE_STATISTICAL_PROTOCOL.md": "4e903c96f591ad6c628c2769c3292450793f02410e906fa95ac0536863137872",
+    "M4D_PRIMARY_PAIRED.csv": "df45e1c57e18754979d72903c73d404308feb6868f8fcc79b645a1ec67f871bf"
+  },
+  "model_object_saved": true,
+  "primary_contrast_results": [
+    {
+      "CI95_high": 14.527654718024413,
+      "CI95_low": 1.8376397281232908,
+      "Holm_adjusted_p": 1.0,
+      "Holm_reject_directional_H0": false,
+      "SE": 3.2373082082115645,
+      "contrast_variance": 10.48016443495397,
+      "direction": "positive",
+      "estimand": "H3",
+      "estimate": 8.182647223073852,
+      "raw_one_sided_p": 0.9942578807170585,
+      "z": 2.5276083390263038
+    },
+    {
+      "CI95_high": 295.71789765457106,
+      "CI95_low": 247.85051246797468,
+      "Holm_adjusted_p": 1.0,
+      "Holm_reject_directional_H0": false,
+      "SE": 12.211292034998657,
+      "contrast_variance": 149.11565316402164,
+      "direction": "positive",
+      "estimand": "H4",
+      "estimate": 271.78420506127287,
+      "raw_one_sided_p": 1.0,
+      "z": 22.256793489363368
+    }
+  ],
+  "primary_fit": {
+    "converged": true,
+    "elapsed_seconds": 1.418818473815918,
+    "llf": -16642.807721297915,
+    "optimizer_history": "[{'fopt': np.float64(4.171129754711257), 'gopt': array([ 6.76317681e-07, -2.24658440e-06]), 'fcalls': 18, 'warnflag': 0, 'converged': True, 'iterations': 7}]",
+    "residual_variance": 243.44217021791152,
+    "variance_components": {
+      "base_scenario_block": 33.003204979982804,
+      "seed": 7.173371892320307
+    },
+    "warnings": []
+  },
+  "primary_validity_gate": {
+    "checks": {
+      "crossed_random_effects_structure": true,
+      "fixed_effect_SEs_finite": true,
+      "fixed_effect_covariance_finite": true,
+      "fixed_effect_design_full_rank": true,
+      "fixed_effects_finite": true,
+      "log_likelihood_finite": true,
+      "no_fatal_hessian_information_failure": true,
+      "residual_variance_finite_positive": true,
+      "result_converged": true,
+      "theta_H3_variance_positive_finite": true,
+      "theta_H4_variance_positive_finite": true,
+      "variance_components_finite_nonnegative": true
+    },
+    "extra": {
+      "fatal_warnings": [],
+      "n_columns": 10,
+      "rank": 10
+    },
+    "pass": true
+  },
+  "random_effects": {
+    "groups": "one global constant group",
+    "re_formula": "0",
+    "vc_formula": {
+      "base_scenario_block": "0 + C(base_scenario_block_id)",
+      "seed": "0 + C(seed)"
+    }
+  },
+  "residual_summary": {
+    "max_abs_seed_mean_resid": 1.5999327945973656,
+    "n": 3990,
+    "resid_T_corr": -6.324511545903138e-15,
+    "resid_V_corr": -2.1980909037417487e-15,
+    "resid_fitted_corr": 0.008233689386471147,
+    "resid_mean": 5.259084729941674e-14,
+    "resid_sd": 15.524427819510374,
+    "seed_with_max_abs_mean_resid": 56,
+    "std_resid_excess_kurtosis": 0.7010068540782539,
+    "std_resid_max": 4.797045916174639,
+    "std_resid_min": -3.049248749781175,
+    "std_resid_skew": 0.47161073832583844
+  },
+  "sensitivity_fit_diagnostics": {
+    "S1_cell_aggregated_133": {
+      "converged": true,
+      "elapsed_seconds": 0.012317419052124023,
+      "warnings": [
+        {
+          "category": "RuntimeWarning",
+          "message": "divide by zero encountered in log"
+        },
+        {
+          "category": "RuntimeWarning",
+          "message": "divide by zero encountered in divide"
+        },
+        {
+          "category": "RuntimeWarning",
+          "message": "divide by zero encountered in divide"
+        },
+        {
+          "category": "RuntimeWarning",
+          "message": "invalid value encountered in scalar add"
+        },
+        {
+          "category": "UserWarning",
+          "message": "Random effects covariance is singular"
+        },
+        {
+          "category": "RuntimeWarning",
+          "message": "divide by zero encountered in divide"
+        },
+        {
+          "category": "ConvergenceWarning",
+          "message": "The Hessian matrix at the estimated parameter values is not positive definite."
+        }
+      ]
+    },
+    "S2_common_support_A_3960": {
+      "converged": true,
+      "elapsed_seconds": 1.2238459587097168,
+      "warnings": []
+    },
+    "S3_common_support_B_3780": {
+      "converged": true,
+      "elapsed_seconds": 1.193591594696045,
+      "warnings": []
+    }
+  },
+  "status": "M4D_FROZEN_INFERENCE_EXECUTED",
+  "total_elapsed_seconds_before_packaging": 16.879802465438843
+}

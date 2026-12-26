@@ -1,0 +1,8 @@
+50Hertz missing hours 0
+Amprion missing hours 0
+TransnetBW missing hours 7
+starts drawn 146 usable 146 weeks 73
+1. original-code rescoring: cells 36, schedules 432, max relative regret diff 3.3e-16, max relative cap diff 0, feasibility mismatches 0, start mismatches 1  (72 s)
+2. Q1 mean -0.1608 exact p 2.46e-13 Holm 7.39e-13 weeks better/worse 62/11
+2. Q2 mean +0.0089 exact p 0.0118 Holm 0.0118 weeks better/worse 25/47
+2. Q3 mean +0.0352 exact p 0.000841 Holm 0.00168 weeks better/worse 28/45
