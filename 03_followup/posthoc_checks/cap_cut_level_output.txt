@@ -1,0 +1,12 @@
+main   ridge        share of the cap kept 0.2 | reduced cap below the lowest emission reference in 100.0% of 38106 cases | kept shares that would leave every cap reachable: 0.998 and above
+main   pto          share of the cap kept 0.1 | reduced cap below the lowest emission reference in 100.0% of 38106 cases | kept shares that would leave every cap reachable: 0.998 and above
+main   persistence  share of the cap kept 0.4 | reduced cap below the lowest emission reference in 98.5% of 38106 cases | kept shares that would leave every cap reachable: 0.998 and above
+four   ridge        share of the cap kept 0.2 | reduced cap below the lowest emission reference in 98.1% of 38106 cases | kept shares that would leave every cap reachable: 0.994 and above
+four   pto          share of the cap kept 0.1 | reduced cap below the lowest emission reference in 100.0% of 38106 cases | kept shares that would leave every cap reachable: 0.994 and above
+four   persistence  share of the cap kept 0.4 | reduced cap below the lowest emission reference in 83.0% of 38106 cases | kept shares that would leave every cap reachable: 0.994 and above
+oc394  ridge        share of the cap kept 0.2 | reduced cap below the lowest emission reference in 100.0% of 38106 cases | kept shares that would leave every cap reachable: 0.998 and above
+oc394  pto          share of the cap kept 0.1 | reduced cap below the lowest emission reference in 100.0% of 38106 cases | kept shares that would leave every cap reachable: 0.998 and above
+oc394  persistence  share of the cap kept 0.4 | reduced cap below the lowest emission reference in 98.2% of 38106 cases | kept shares that would leave every cap reachable: 0.998 and above
+oc860  ridge        share of the cap kept 0.2 | reduced cap below the lowest emission reference in 100.0% of 38106 cases | kept shares that would leave every cap reachable: 0.998 and above
+oc860  pto          share of the cap kept 0.1 | reduced cap below the lowest emission reference in 100.0% of 38106 cases | kept shares that would leave every cap reachable: 0.998 and above
+oc860  persistence  share of the cap kept 0.4 | reduced cap below the lowest emission reference in 98.7% of 38106 cases | kept shares that would leave every cap reachable: 0.998 and above

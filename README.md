@@ -1,7 +1,7 @@
 # Code and data for "When Does Decision-Focused Learning Pay Off in Carbon-Aware Workflow Scheduling? Binding-Budget Regimes, Feasibility Collapse, and Hardware-Induced Tie-Flipping"
 
 Swagotam Malakar, Goutom Malakar, Toma Dey, Toukir Ahamed, Md. Mushfiqul Haque Omi.
-Manuscript prepared for IEEE Transactions on Sustainable Computing, December 2026.
+Manuscript prepared for IEEE Transactions on Sustainable Computing, December 2026. It has not been peer reviewed yet.
 
 This archive holds the code, configurations and result files behind the article: the frozen-protocol study (`v4.1-FRZ`), its diagnostics, the follow-up runs R1 to R6, and the locked replication R7.
 
@@ -25,7 +25,7 @@ It reads CSV files only. It recomputes statistics from stored schedules' results
 | `01_frozen_protocol/test_results`, `test_oracle` | H1/H5 on `TEST`: one row per model and region for 750 models, statistics, 55,380 oracle records |
 | `02_diagnostics` | Phase 1 A (cap regimes), B (search budget), C (cross-platform differences) |
 | `03_followup/R2` to `R6` | Code, results and summary tables of the follow-up runs. The R1 modules are in each `code/r1_modules` |
-| `03_followup/posthoc_checks` | Cap reduction and trace-length checks, with an independent recount |
+| `03_followup/posthoc_checks` | Cap reduction and trace-length checks, an independent recount, the energy share after the trace, and the level of the R7 cap cuts |
 | `04_replication_R7` | Two pilots, the locked plan, code and models, and the final run with its rows |
 | `05_data/co2map_splits` | CO2Map hourly carbon intensity for the TRAIN, validation and calibration periods |
 | `06_figures` | Plotting scripts |
@@ -41,29 +41,33 @@ It reads CSV files only. It recomputes statistics from stored schedules' results
 | Table 9 | `03_followup/R5/R5_TABLES.md`, `03_followup/R6/R6_TABLES.md` |
 | Table 10 | `03_followup/R6/results/r6d`, `03_followup/R6/R6_D_LOCKED_TEST_CONFIRMATION.md` |
 | Table 11 | `04_replication_R7/final/report_all.txt` |
-| Section 6.4, cap reduction and trace length | `03_followup/posthoc_checks/*_output.txt` |
+| Section 3.5, energy after the 24 trace slots | `03_followup/posthoc_checks/energy_after_trace_output.txt` |
+| Section 6.4, cap reduction and trace length | `03_followup/posthoc_checks/review_check_output.txt`, `cap_reduction_extended_output.txt`, `independent_recount_output.txt` |
+| Section 6.6, level of the cap cuts | `03_followup/posthoc_checks/cap_cut_level_output.txt` |
 | Figs. 1 to 5 | `06_figures/make_corrected_figs.py` |
 | Fig. 6 | `06_figures/make_fig_f7.py` |
 | Fig. 7 | `06_figures/make_fig_f8.py` |
 
 Tables 1, 2, 3 and 8 describe the literature, settings and designs and hold no computed results.
 
-Figures and the independent recount can be regenerated from the archive root (create the folder `out` first):
+Figures and the checks can be regenerated from the archive root (create the folder `out` first):
 
 ```
 python 06_figures/make_corrected_figs.py 01_frozen_protocol/m4c/results/M4C_RQ3_CONFIRMATORY_PAIRED_450.csv out
 python 06_figures/make_fig_f7.py 03_followup/R5 out/fig6.pdf
 python 06_figures/make_fig_f8.py 03_followup/R6 out/fig7.pdf
 python 03_followup/posthoc_checks/independent_recount.py 03_followup/posthoc_checks/review_check_rows.csv.gz
+python 03_followup/posthoc_checks/energy_after_trace.py
+python 03_followup/posthoc_checks/cap_cut_level.py
 ```
 
 `make_corrected_figs.py` reads the M4C pairs from the file above; the values of its other panels are written in the script and come from the result files listed for Tables 4 to 7.
 
 ## Conventions
 
-- Regret is strict (missed caps are penalised by the size of the miss) for R1 to R6, and fixed-penalty (a missed cap counts as 1) as the primary measure of R7. Lower is better.
+- Regret is strict for R1 to R6: a schedule that misses its cap is scored as if it had used the whole cap and taken an upper bound on the finish time, however small or large the miss is. The primary measure of R7 is fixed-penalty regret, where a missed cap counts as 1. Lower is better.
 - Signs differ between files. In `M4C_RQ3_CONFIRMATORY_PAIRED_450.csv`, `deltaE` is greedy minus CarbonLGMH. In `M4D_PRIMARY_PAIRED.csv`, `DeltaE` is CarbonLGMH minus greedy. The article uses CarbonLGMH minus greedy throughout.
-- Columns of `04_replication_R7/final/rows_csv/*.csv.gz`: `wf` workflow, `w` window, `D` deadline factor, `gamma` cap slack, `fc` forecaster, `kind` treatment (raw, margin, cut), `par` its parameter, `seed`, `r` strict regret, `feas` cap met under actual carbon, `mk` makespan, `co2` realised emissions, `start` start hour, `B` cap, `week`. File names ending in `_F` are the final period and `_S` the selection period.
+- Columns of `04_replication_R7/final/rows_csv/*.csv.gz`: `wf` workflow, `w` window, `D` longest allowed start delay in hours (0, 6 or 24), `gamma` cap slack, `fc` forecaster, `kind` treatment (raw, margin, cut), `par` its parameter (margin: error level alpha; cut: share of the cap that is kept, 0.2 for Ridge, 0.1 for the LSTM, 0.4 for persistence; raw: 1), `seed`, `r` strict regret, `feas` cap met under actual carbon, `mk` makespan, `co2` realised emissions, `start` start hour, `B` cap, `week`. All files in `rows_csv` are from the final period (`_F`). The same rows as pickles, and those of the selection period (`_S`), are in `final/rows` and `locked/rows`.
 
 ## Full rebuild
 
@@ -75,7 +79,7 @@ A full rebuild retrains the models and reruns the schedulers. It is much more ex
 
 ## Integrity
 
-- `SHA256SUMS.txt` in this folder covers every file of the archive. Check with `sha256sum -c SHA256SUMS.txt`.
+- `SHA256SUMS.txt` in this folder covers every file of the archive. Check with `sha256sum -c SHA256SUMS.txt`. In a clone from GitHub, one line fails because the file is too large for GitHub: `03_followup/R5/results/r5_train/predictions.npz` (116 MB). It is in the archive attached to the release `v1.0.0`. No command in this README needs it.
 - `04_replication_R7/locked/LOCK.sha256` was written on 23 December 2026 (22:38 UTC), before the final R7 period was downloaded for scoring. The plan, code and model files listed there are unchanged in this archive. Entries that start with `../` refer to the server layout; those files are in `pilot1` and `pilot2`.
 - User-specific folder paths were replaced by `/home/user` in 50 text files, listed in `REDACTED_PATHS.txt`. No result value was changed. Checksum lists inside subfolders were written before this step and also name files that are not included, so they do not match in full. Use the top-level list.
 

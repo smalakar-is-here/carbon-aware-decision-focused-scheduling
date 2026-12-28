@@ -1,0 +1,2 @@
+EVAL: 99180 schedules (45995 distinct) | outlast the trace 0.7983 | mean share of energy after it 0.2722 | share of the total energy 0.2546
+TEST: 86400 schedules (37162 distinct) | outlast the trace 0.7382 | mean share of energy after it 0.2405 | share of the total energy 0.2239

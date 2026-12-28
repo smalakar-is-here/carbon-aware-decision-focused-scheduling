@@ -27,7 +27,8 @@
     },
     {
       "name": "Omi, Md. Mushfiqul Haque",
-      "affiliation": "United International University"
+      "affiliation": "United International University",
+      "orcid": "0009-0006-3017-6463"
     }
   ],
   "description": "<p>Code, configurations and result files for the article \"When Does Decision-Focused Learning Pay Off in Carbon-Aware Workflow Scheduling?\": the frozen-protocol study, its diagnostics, the follow-up runs R1 to R6 and the locked replication R7. A quick-start script recomputes 38 published values in about one minute.</p><p>Code is under the MIT licence and our result files under CC BY 4.0. Third-party data keep their own terms (see THIRD_PARTY.md).</p>",
