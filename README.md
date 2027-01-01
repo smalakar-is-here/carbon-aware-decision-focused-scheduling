@@ -1,9 +1,24 @@
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/smalakar-is-here/smalakar-is-here/main/assets/repo-carbon-aware-decision-focused-scheduling-dark.svg"><img alt="Carbon-aware scheduling: When decision-focused learning pays off" src="https://raw.githubusercontent.com/smalakar-is-here/smalakar-is-here/main/assets/repo-carbon-aware-decision-focused-scheduling-light.svg" width="100%"></picture>
+
+[Research profile](https://github.com/smalakar-is-here) &emsp; [Website](https://smalakar-is-here.github.io/)
+
+</div>
+
 # Code and data for "When Does Decision-Focused Learning Pay Off in Carbon-Aware Workflow Scheduling? Binding-Budget Regimes, Feasibility Collapse, and Hardware-Induced Tie-Flipping"
 
 Swagotam Malakar, Goutom Malakar, Toma Dey, Toukir Ahamed, Md. Mushfiqul Haque Omi.
 Manuscript prepared for IEEE Transactions on Sustainable Computing, December 2026. It has not been peer reviewed yet.
 
 This archive holds the code, configurations and result files behind the article: the frozen-protocol study (`v4.1-FRZ`), its diagnostics, the follow-up runs R1 to R6, and the locked replication R7.
+
+| At a glance | |
+|:--|:--|
+| **Question** | When does decision-focused learning pay off in carbon-aware workflow scheduling? |
+| **Evidence** | A frozen-protocol study with 750 models, follow-up runs, and a locked replication |
+| **Check it** | `python reproduce_key_results.py` recomputes 38 values of the article |
+| **Companion** | [Price or Cap?](https://github.com/smalakar-is-here/price-or-cap-carbon-workflow-scheduling) |
 
 ## Quick start (about one minute, no GPU)
 
